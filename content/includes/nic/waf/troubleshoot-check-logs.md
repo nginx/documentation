@@ -5,7 +5,7 @@ f5-files:
 - content/nic/integrations/waf/legacy/troubleshoot.md
 ---
 
-F5 WAF for NGINX logs are part of NGINX Ingress Controller logs when the module is turned on. To check NGINX Ingress Controller logs, follow the steps in [Check NGINX Ingress Controller logs]({{< ref "/nic/troubleshooting/troubleshoot-common#check-nginx-ingress-controller-logs" >}}) of the Troubleshooting guide.
+F5 WAF for NGINX logs appear in the NGINX Ingress Controller logs when the F5 WAF for NGINX module is on. To view them, follow the steps in [Check NGINX Ingress Controller logs]({{< ref "/nic/troubleshooting/troubleshoot-common.md#check-nginx-ingress-controller-logs" >}}).
 
 For F5 WAF for NGINX logs, look for messages starting with `APP_PROTECT`, for example:
 

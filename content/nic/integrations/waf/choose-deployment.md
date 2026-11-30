@@ -35,7 +35,7 @@ Each NGINX Ingress Controller deployment uses one integration. NGINX Ingress Con
 | --- | --- | --- |
 | Formerly | F5 WAF for NGINX v5 | F5 WAF for NGINX v4 |
 | Status | Recommended | Supported, but not recommended for new deployments |
-| What runs in the pod | The `nginx-ingress` container, plus the `waf-enforcer` and `waf-config-mgr` containers. When you turn on IP intelligence, the `waf-ip-intelligence` container also runs. | The `nginx-ingress` container, which includes the WAF engine and the policy compiler |
+| What runs in the pod | The `nginx-ingress` container, plus the `waf-enforcer` and `waf-config-mgr` containers. When you turn on IP intelligence, the `waf-ip-intelligence` container also runs. | The `nginx-ingress` container, which includes the WAF engine and the policy compiler as binaries |
 | Image in the F5 registry | `nginx-ic-nap-v5/nginx-plus-ingress` | `nginx-ic-nap/nginx-plus-ingress` |
 | Bundle folder | `/etc/app_protect/bundles/`, on the `app-protect-bundles` volume | `/etc/nginx/waf/bundles/`, on a volume that you mount |
 | Helm values | `controller.appprotect.enable=true` and `controller.appprotect.v5=true` | `controller.appprotect.enable=true` and `controller.appprotect.v5=false` |

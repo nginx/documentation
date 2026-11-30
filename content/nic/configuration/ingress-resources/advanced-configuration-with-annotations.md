@@ -255,7 +255,7 @@ The table below summarizes the available annotations.
 
 {{< call-out class="note" >}} The `appprotect.f5.com` annotations require an NGINX Ingress Controller deployment with F5 WAF for NGINX turned on. To find the installation guide for your integration, see [Choose an F5 WAF for NGINX deployment]({{< ref "/nic/integrations/waf/choose-deployment.md" >}}).
 
-The `app-protect-policy` and `app-protect-security-log` annotations reference `APPolicy` and `APLogConf` resources, so they need in-pod compilation. Only the legacy F5 WAF for NGINX integration supports in-pod compilation. When you use Policy Lifecycle Management (PLM), NGINX Ingress Controller ignores these two annotations and reports a warning on the Ingress resource. Instead, reference a Policy resource with the `nginx.com/policies` annotation, as shown in [Install F5 WAF for NGINX with Policy Lifecycle Management]({{< ref "/nic/integrations/waf/current/plm-installation.md#attach-to-an-ingress" >}}). {{< /call-out >}}
+The `app-protect-policy` and `app-protect-security-log` annotations use in-pod compilation, which only the legacy F5 WAF for NGINX integration supports. When you use Policy Lifecycle Management (PLM), NGINX Ingress Controller ignores these two annotations and reports a warning on the Ingress resource. Instead, reference a Policy resource with the `nginx.com/policies` annotation, as shown in [Install F5 WAF for NGINX with Policy Lifecycle Management]({{< ref "/nic/integrations/waf/current/plm-installation.md#attach-to-an-ingress" >}}). {{< /call-out >}}
 
 {{< table >}}
 

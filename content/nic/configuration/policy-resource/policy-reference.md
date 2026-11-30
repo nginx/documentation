@@ -1489,7 +1489,7 @@ A `Cache` policy with `cacheBackgroundUpdate` also uses subrequests. These subre
 
 The WAF policy configures NGINX Plus to secure client requests using F5 WAF for NGINX policies.
 
-Which fields you use depends on your F5 WAF for NGINX integration and policy-management method. Each field lists the combinations it applies to. For the options and supported combinations, see [Choose an F5 WAF for NGINX deployment]({{< ref "/nic/integrations/waf/choose-deployment.md" >}}).
+The fields you use depend on how you integrate F5 WAF for NGINX and how you manage policies. Each field lists the combinations it applies to. For the options and supported combinations, see [Choose an F5 WAF for NGINX deployment]({{< ref "/nic/integrations/waf/choose-deployment.md" >}}).
 
 For example, the following policy turns on the referenced APPolicy. You can configure multiple APLogConfs with log destinations. This example uses CRD-based policy management: Policy Lifecycle Management (PLM) on the current F5 WAF for NGINX integration, or in-pod compilation on the legacy F5 WAF for NGINX integration.
 
