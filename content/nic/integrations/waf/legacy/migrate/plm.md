@@ -9,8 +9,6 @@ f5-product: F5 NGINX Ingress Controller
 f5-description: >
   Upgrade an existing F5 NGINX Ingress Controller deployment from the legacy F5 WAF for NGINX integration with in-pod policy compilation (v1beta1 CRDs) to the current F5 WAF for NGINX integration with Policy Lifecycle Management (PLM).
 f5-audience: operator
-aliases:
-  - /nginx-ingress-controller/install/plm-upgrade/
 ---
 
 **Applies to:** From the legacy F5 WAF for NGINX integration, CRD-based (in-pod compilation), to the current F5 WAF for NGINX integration, CRD-based (PLM)

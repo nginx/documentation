@@ -6,8 +6,6 @@ weight: 100
 toc: true
 f5-content-type: how-to
 f5-product: F5 NGINX Ingress Controller
-aliases:
-  - /nginx-ingress-controller/integrations/app-protect-waf/installation/
 ---
 
 **Applies to:** Legacy F5 WAF for NGINX integration, CRD-based (in-pod compilation) and bundle-based (local bundles)

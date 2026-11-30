@@ -6,8 +6,6 @@ weight: 700
 toc: true
 f5-content-type: how-to
 f5-product: F5 NGINX Ingress Controller
-aliases:
-  - /nginx-ingress-controller/integrations/app-protect-waf-v5/troubleshoot-app-protect-waf/
 ---
 
 This document describes how to troubleshoot problems when using NGINX Ingress Controller with F5 WAF for NGINX. For the legacy F5 WAF for NGINX integration, see [Troubleshoot the legacy F5 WAF for NGINX integration]({{< ref "/nic/integrations/waf/legacy/troubleshoot.md" >}}).

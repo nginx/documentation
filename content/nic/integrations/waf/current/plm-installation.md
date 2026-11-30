@@ -11,8 +11,6 @@ f5-description: >
   Lifecycle Management (PLM). Deploy WAF-protected traffic using either a
   VirtualServer or an Ingress resource.
 f5-audience: operator
-aliases:
-  - /nginx-ingress-controller/install/plm-installation/
 ---
 
 **Applies to:** Current F5 WAF for NGINX integration, CRD-based (PLM)
