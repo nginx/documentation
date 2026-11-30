@@ -348,7 +348,7 @@ Upload the security log bundle binary file to the NGINX Ingress Controller pods.
 {{%tab name="Helm"%}}
 
 ```shell
-kubectl cp /your/local/path/secops_dashboard.tgz  <NAMESPACE>/<POD_NAME>:etc/app_protect/bundles/secops_dashboard.tgz -c nginx-ingress
+kubectl cp /your/local/path/secops_dashboard.tgz  <NAMESPACE>/<POD_NAME>:/etc/app_protect/bundles/secops_dashboard.tgz -c nginx-ingress
 ```
 
 Replace `<NAMESPACE>` with the Kubernetes namespace where NGINX Ingress Controller is installed and `<POD_NAME>` with the name of the pod.
@@ -358,7 +358,7 @@ Replace `<NAMESPACE>` with the Kubernetes namespace where NGINX Ingress Controll
 {{%tab name="Manifests"%}}
 
 ```shell
-kubectl cp /your/local/path/secops_dashboard.tgz  <NAMESPACE>/<POD_NAME>:etc/app_protect/bundles/secops_dashboard.tgz -c nginx-plus-ingress
+kubectl cp /your/local/path/secops_dashboard.tgz  <NAMESPACE>/<POD_NAME>:/etc/app_protect/bundles/secops_dashboard.tgz -c nginx-plus-ingress
 ```
 
 {{% /tab %}}
@@ -374,7 +374,7 @@ Upload the binary file to the NGINX Ingress Controller pods.
 {{%tab name="Helm"%}}
 
 ```shell
-kubectl cp /your/local/path/<BUNDLE_NAME>.tgz  <NAMESPACE>/<POD_NAME>:etc/app_protect/bundles/<BUNDLE_NAME>.tgz -c nginx-ingress
+kubectl cp /your/local/path/<BUNDLE_NAME>.tgz  <NAMESPACE>/<POD_NAME>:/etc/app_protect/bundles/<BUNDLE_NAME>.tgz -c nginx-ingress
 ```
 
 Replace `<BUNDLE_NAME>` with the name of your bundle.
@@ -384,7 +384,7 @@ Replace `<BUNDLE_NAME>` with the name of your bundle.
 {{%tab name="Manifests"%}}
 
 ```shell
-kubectl cp /your/local/path/<BUNDLE_NAME>.tgz  <NAMESPACE>/<POD_NAME>:etc/app_protect/bundles/<BUNDLE_NAME>.tgz -c nginx-plus-ingress
+kubectl cp /your/local/path/<BUNDLE_NAME>.tgz  <NAMESPACE>/<POD_NAME>:/etc/app_protect/bundles/<BUNDLE_NAME>.tgz -c nginx-plus-ingress
 ```
 
 {{% /tab %}}
