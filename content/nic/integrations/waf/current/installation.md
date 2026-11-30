@@ -106,7 +106,7 @@ The `v5` in these target names refers to the current F5 WAF for NGINX integratio
 
 {{< call-out class="note" >}} For the complete list of _Makefile_ targets and customizable variables, see the [Build NGINX Ingress Controller]({{< ref "/nic/install/build.md#makefile-details" >}}) guide. {{< /call-out>}}
 
-If you intend to use [external references](/nginx-app-protect-waf/v5/configuration-guide/configuration/#external-references) in F5 WAF for NGINX policies, you may want to provide a custom CA certificate to authenticate with the hosting server.
+If you intend to use [external references]({{< ref "/waf/policies/external-references.md" >}}) in F5 WAF for NGINX policies, you may want to provide a custom CA certificate to authenticate with the hosting server.
 
 To do so, place the `*.crt` file in the build folder and uncomment the lines following this comment:
 `#Uncomment the lines below if you want to install a custom CA certificate`

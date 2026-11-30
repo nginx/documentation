@@ -20,10 +20,10 @@ Two choices shape how F5 WAF for NGINX works with F5 NGINX Ingress Controller: t
 
 Every deployment makes two choices:
 
-- **Integration**: How NGINX Ingress Controller runs F5 WAF for NGINX in the pod. There's a current integration and a legacy integration. Only the integration is legacy, not F5 WAF for NGINX.
+- **Integration**: How NGINX Ingress Controller runs F5 WAF for NGINX in the pod. The current integration runs it in separate containers. The legacy integration runs it inside the NGINX Ingress Controller container. "Legacy" describes the integration, not F5 WAF for NGINX itself.
 - **Policy-management method**: How a compiled policy gets to the pod.
 
-Older versions of these guides used v4 and v5 to describe both choices at once. Don't rely on that. For example, Policy Lifecycle Management (PLM) uses Kubernetes resources for policies, but it runs only on the current integration.
+Treat these two choices separately, rather than relying on the v4 and v5 labels from older guides. For example, Policy Lifecycle Management (PLM) and in-pod compilation both use Kubernetes resources for policies. However, PLM runs only on the current integration, and in-pod compilation runs only on the legacy integration.
 
 ### Integration
 

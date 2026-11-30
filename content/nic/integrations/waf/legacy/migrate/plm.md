@@ -220,9 +220,8 @@ Under PLM, NGINX Ingress Controller doesn't support these Ingress annotations, w
 
 - `appprotect.f5.com/app-protect-policy`
 - `appprotect.f5.com/app-protect-security-log`
-- `appprotect.f5.com/app-protect-security-log-enable`
 
-An Ingress that uses these annotations is accepted but produces a warning after the upgrade. WAF isn't applied to that route. Before you turn on PLM storage, migrate every such Ingress to a `k8s.nginx.org/v1` Policy resource.
+An Ingress that uses these annotations is accepted but produces a warning after the upgrade. NGINX Ingress Controller ignores these annotations, so the referenced `APPolicy` and `APLogConf` resources aren't applied to that route. Before you turn on PLM storage, migrate every such Ingress to a `k8s.nginx.org/v1` Policy resource.
 
 ### Upgrade NGINX Ingress Controller with PLM storage
 

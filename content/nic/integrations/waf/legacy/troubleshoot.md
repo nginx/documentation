@@ -10,7 +10,7 @@ f5-product: F5 NGINX Ingress Controller
 
 **Applies to:** Legacy F5 WAF for NGINX integration, CRD-based (in-pod compilation) and bundle-based (local bundles)
 
-This document describes how to troubleshoot problems when using NGINX Ingress Controller with the legacy F5 WAF for NGINX integration. For F5 WAF for NGINX, see [Troubleshoot the current F5 WAF for NGINX integration]({{< ref "/nic/integrations/waf/current/troubleshoot.md" >}}).
+This document describes how to troubleshoot problems when using NGINX Ingress Controller with the legacy F5 WAF for NGINX integration. For the current F5 WAF for NGINX integration, see [Troubleshoot the current F5 WAF for NGINX integration]({{< ref "/nic/integrations/waf/current/troubleshoot.md" >}}).
 
 For general troubleshooting of NGINX Ingress Controller, check the general [troubleshooting]({{< ref "/nic/troubleshooting/troubleshoot-common" >}}) documentation.
 
@@ -76,7 +76,7 @@ The events section has a *Normal* event with the *AddedOrUpdated reason*, indica
 
 ### Replace the policy
 
-{{< call-out class="note" >}} This method only applies if using [external references](/nginx-app-protect/v4/configuration/#external-references) {{< /call-out >}}
+{{< call-out class="note" >}} This method only applies if using [external references]({{< ref "/waf/policies/external-references.md" >}}) {{< /call-out >}}
 
 If items on the external reference change but the spec of the APPolicy remains unchanged (even when re-applying the policy), Kubernetes will not detect the update.
 In this case you can force-replace the resource. This will remove the resource and add it again, triggering a reload. For example:
@@ -87,7 +87,7 @@ kubectl replace appolicy -f your-policy-manifest.yaml --force
 
 ### Check the availability of APPolicy external references
 
-{{< call-out class="note" >}} This method only applies if you're using [external references](/nginx-app-protect/v4/configuration/#external-references) in F5 WAF for NGINX policies. {{< /call-out >}}
+{{< call-out class="note" >}} This method only applies if you're using [external references]({{< ref "/waf/policies/external-references.md" >}}) in F5 WAF for NGINX policies. {{< /call-out >}}
 
 To check which servers host the external references of a policy:
 
