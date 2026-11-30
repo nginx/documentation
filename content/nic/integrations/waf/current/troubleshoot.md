@@ -10,8 +10,6 @@ aliases:
   - /nginx-ingress-controller/integrations/app-protect-waf-v5/troubleshoot-app-protect-waf/
 ---
 
-**Applies to:** Current F5 WAF for NGINX integration, all policy-management methods
-
 This document describes how to troubleshoot problems when using NGINX Ingress Controller with F5 WAF for NGINX. For the legacy F5 WAF for NGINX integration, see [Troubleshoot the legacy F5 WAF for NGINX integration]({{< ref "/nic/integrations/waf/legacy/troubleshoot.md" >}}).
 
 For general troubleshooting of NGINX Ingress Controller, check the general [troubleshooting]({{< ref "/nic/troubleshooting/troubleshoot-common" >}}) documentation. For Policy Lifecycle Management (PLM), see [Troubleshooting]({{< ref "/nic/integrations/waf/current/plm-installation.md#troubleshooting" >}}) in the PLM installation guide.
