@@ -8,7 +8,6 @@ f5-content-type: how-to
 f5-product: F5 NGINX Ingress Controller
 ---
 
-**Applies to:** Legacy F5 WAF for NGINX integration, CRD-based (in-pod compilation) and bundle-based (local bundles)
 
 This document describes how to troubleshoot problems when using NGINX Ingress Controller with the legacy F5 WAF for NGINX integration. For the current F5 WAF for NGINX integration, see [Troubleshoot the current F5 WAF for NGINX integration]({{< ref "/nic/integrations/waf/current/troubleshoot.md" >}}).
 
