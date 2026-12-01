@@ -7,8 +7,8 @@ f5-content-type: how-to
 f5-product: F5 NGINX Gateway Fabric
 f5-summary: >
   The ClientSettingsPolicy API configures connection behavior between clients and NGINX.
-  Apply the policy to a Gateway, HTTPRoute, or GRPCRoute to set client body size, timeouts, and keepalive directives.
-f5-keywords: "NGINX Gateway Fabric, ClientSettingsPolicy, client_max_body_size, keepalive, client timeout, PolicyAttachment"
+  Apply the policy to a Gateway, Listener, ListenerSet, HTTPRoute, or GRPCRoute to set client body size, timeouts, and keepalive directives.
+f5-keywords: "NGINX Gateway Fabric, ClientSettingsPolicy, client_max_body_size, keepalive, client timeout, PolicyAttachment, Listener, ListenerSet, sectionName"
 f5-audience: any
 ---
 
@@ -28,12 +28,21 @@ The settings in `ClientSettingsPolicy` correspond to the following NGINX directi
 - [`keepalive_timeout`](https://nginx.org/en/docs/http/ngx_http_core_module.html#keepalive_timeout)
 - [`keepalive_min_timeout`](https://nginx.org/en/docs/http/ngx_http_core_module.html#keepalive_min_timeout)
 
-`ClientSettingsPolicy` is an [Inherited PolicyAttachment](https://gateway-api.sigs.k8s.io/reference/policy-attachment/) that can be applied to a Gateway, HTTPRoute, or GRPCRoute in the same namespace as the `ClientSettingsPolicy`.
+`ClientSettingsPolicy` is an [Inherited PolicyAttachment](https://gateway-api.sigs.k8s.io/reference/policy-attachment/) that can be applied to a Gateway, HTTPRoute, GRPCRoute, or ListenerSet in the same namespace as the `ClientSettingsPolicy`.
 
-When applied to a Gateway, the settings specified in the `ClientSettingsPolicy` affect all HTTPRoutes and GRPCRoutes attached to the Gateway. This allows Cluster Operators to set defaults for all applications using the Gateway.
+When you target a Gateway, the settings affect all Listeners and Routes attached to the Gateway. This lets Cluster Operators set defaults for all applications using the Gateway.
 
-When applied to an HTTPRoute or GRPCRoute, the settings in the `ClientSettingsPolicy` affect only the route they are applied to. This allows Application Developers to set values for their applications based on their application's behavior or requirements.
-Settings applied to an HTTPRoute or GRPCRoute take precedence over settings applied to a Gateway. See the [custom policies]({{< ref "/ngf/overview/custom-policies.md" >}}) document for more information on policies.
+When you target a specific Listener on a Gateway or ListenerSet, include the optional `sectionName` field in the `targetRef`. Listener-level settings override Gateway-level defaults for the same directive. You can only use `sectionName` when the `targetRef` kind is `Gateway` or `ListenerSet`.
+
+When you target an HTTPRoute or GRPCRoute, the settings affect only that Route. Route-level settings take the highest precedence.
+
+The full precedence order, from highest to lowest:
+
+1. **Route** (HTTPRoute or GRPCRoute)
+1. **Listener** (Gateway or ListenerSet with `sectionName`)
+1. **Gateway**
+
+See the [custom policies]({{< ref "/ngf/overview/custom-policies.md" >}}) document for more information on policies.
 
 This guide will show you how to use the `ClientSettingsPolicy` API to configure the client max body size for your applications.
 
@@ -217,6 +226,82 @@ Server name: coffee-56b44d4c55-7ldjc
 ```
 
 You can repeat this test with the tea application to confirm that the policy affects both HTTPRoutes.
+
+### Set client settings for a specific Listener
+
+To apply different client settings to a specific Listener on the Gateway, create a `ClientSettingsPolicy` with a `sectionName` in the `targetRef`. This targets only the named Listener and overrides the Gateway-level defaults for that Listener.
+
+The following `ClientSettingsPolicy` targets the `http` Listener on the Gateway created during setup. It sets the max body size to 100 bytes for only that Listener:
+
+```yaml
+kubectl apply -f - <<EOF
+apiVersion: gateway.nginx.org/v1alpha1
+kind: ClientSettingsPolicy
+metadata:
+  name: listener-client-settings
+spec:
+  targetRef:
+    group: gateway.networking.k8s.io
+    kind: Gateway
+    name: gateway
+    sectionName: http
+  body:
+    maxSize: "100"
+EOF
+```
+
+This policy overrides the Gateway-level `gateway-client-settings` policy (50 bytes) for the `http` Listener, raising the limit to 100 bytes.
+
+Verify that the `ClientSettingsPolicy` is Accepted:
+
+```shell
+kubectl describe clientsettingspolicies.gateway.nginx.org listener-client-settings
+```
+
+You should see the following status:
+
+```text
+Status:
+  Ancestors:
+    Ancestor Ref:
+      Group:        gateway.networking.k8s.io
+      Kind:         Gateway
+      Name:         gateway
+      Namespace:    default
+      Section Name: http
+    Conditions:
+      Last Transition Time:  2026-05-30T19:57:18Z
+      Message:               Policy is accepted
+      Observed Generation:   1
+      Reason:                Accepted
+      Status:                True
+      Type:                  Accepted
+    Controller Name:         gateway.nginx.org/nginx-gateway-controller
+Events:                      <none>
+```
+
+Routes attached to the `http` Listener now have a max body size of 100 bytes instead of the Gateway-level default of 50 bytes.
+
+You can also target a Listener on a `ListenerSet`. For example:
+
+```yaml
+kubectl apply -f - <<EOF
+apiVersion: gateway.nginx.org/v1alpha1
+kind: ClientSettingsPolicy
+metadata:
+  name: listenerset-client-settings
+spec:
+  targetRef:
+    group: gateway.networking.k8s.io
+    kind: ListenerSet
+    name: my-listener-set
+    sectionName: my-listener
+  body:
+    maxSize: "8000"
+EOF
+```
+
+{{< call-out class="note" >}} You can only use `sectionName` when `kind` is `Gateway` or `ListenerSet`. Setting `sectionName` on an HTTPRoute or GRPCRoute target isn't supported and will be rejected by the CRD validation. {{< /call-out >}}
 
 ### Set a different client max body size for a route
 
