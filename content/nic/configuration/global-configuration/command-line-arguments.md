@@ -70,6 +70,20 @@ Format: `[1024 - 65535]` (default `443`)
 
 Requires [-enable-custom-resources](#cmdoption-enable-custom-resources).
 
+### -tls-passthrough-hashed-socket-names {#cmdoption-tls-passthrough-hashed-socket-names}
+
+Name each TLS Passthrough Unix socket file after the SHA-256 hash of the TransportServer namespace and name.
+Default `true`.
+
+Hashed names give every socket path a fixed length of 96 characters, within the Linux limit of 107 characters.
+When set to `false`, NGINX Ingress Controller uses `<NAMESPACE>_<NAME>` file names and logs a warning at startup.
+It also rejects TLS Passthrough TransportServers whose namespace and name together exceed 74 characters.
+
+If a stream snippet refers to a socket file by its `<NAMESPACE>_<NAME>` path, set this argument to `false`.
+For more information, see [TLS Passthrough socket files]({{< ref "/nic/configuration/transportserver-resource.md#tls-passthrough-socket-files" >}}).
+
+Requires [-enable-tls-passthrough](#cmdoption-enable-tls-passthrough).
+
 ### -enable-cert-manager {#cmdoption-enable-cert-manager}
 
 Enable x509 automated certificate management for VirtualServer resources using cert-manager (cert-manager.io).
