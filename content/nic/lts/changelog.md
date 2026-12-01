@@ -30,7 +30,7 @@ This changelog lists all of the information for F5 NGINX Ingress Controller LTS.
 
 23 Nov 2026
 
-### {{% icon arrow-up %}} Dependencies
+### {{< icon arrow-up >}} Dependencies
 
 - Update NGINX Plus to 37.0.9.1 LTS
 
@@ -38,7 +38,7 @@ This changelog lists all of the information for F5 NGINX Ingress Controller LTS.
 
 18 Nov 2026
 
-### {{% icon arrow-up %}} Dependencies
+### {{< icon arrow-up >}} Dependencies
 
 - Update NGINX Plus to 37.0.8.1 LTS
 
@@ -46,7 +46,7 @@ This changelog lists all of the information for F5 NGINX Ingress Controller LTS.
 
 05 Nov 2026
 
-### {{% icon arrow-up %}} Dependencies
+### {{< icon arrow-up >}} Dependencies
 
 - Update go to 1.27.3
 - Update CA certificate packages
@@ -55,7 +55,7 @@ This changelog lists all of the information for F5 NGINX Ingress Controller LTS.
 
 14 Oct 2026
 
-### {{% icon arrow-up %}} Dependencies
+### {{< icon arrow-up >}} Dependencies
 
 - Update NGINX Plus to 37.0.7.1 LTS
 
@@ -63,7 +63,7 @@ This changelog lists all of the information for F5 NGINX Ingress Controller LTS.
 
 16 Sept 2026
 
-### {{% icon arrow-up %}} Dependencies
+### {{< icon arrow-up >}} Dependencies
 
 - Update NGINX Plus to 37.0.6.2 LTS
 
@@ -71,7 +71,7 @@ This changelog lists all of the information for F5 NGINX Ingress Controller LTS.
 
 15 Sept 2026
 
-### {{% icon arrow-up %}} Dependencies
+### {{< icon arrow-up >}} Dependencies
 
 - Update NGINX Plus to 37.0.6.1 LTS
 
@@ -79,7 +79,7 @@ This changelog lists all of the information for F5 NGINX Ingress Controller LTS.
 
 04 Sept 2026
 
-### {{% icon arrow-up %}} Fixes
+### {{< icon arrow-up >}} Fixes
 
 - [10795](https://github.com/nginx/kubernetes-ingress/pull/10795) Fix path quoting on v1 ingress
 
@@ -87,7 +87,7 @@ This changelog lists all of the information for F5 NGINX Ingress Controller LTS.
 
 02 Sept 2026
 
-### {{% icon arrow-up %}} Dependencies
+### {{< icon arrow-up >}} Dependencies
 
 - Update NGINX Plus to 37.0.5.1 LTS
 
@@ -95,7 +95,7 @@ This changelog lists all of the information for F5 NGINX Ingress Controller LTS.
 
 15 Jul 2026
 
-### {{% icon arrow-up %}} Dependencies
+### {{< icon arrow-up >}} Dependencies
 
 - Update NGINX Plus to 37.0.3.1 LTS
 
@@ -107,11 +107,11 @@ This changelog lists all of the information for F5 NGINX Ingress Controller LTS.
 
 18 Jun 2026
 
-### {{% icon bug %}} Fixes
+### {{< icon bug >}} Fixes
 
 - [10162](https://github.com/nginx/kubernetes-ingress/pull/10162) Update oidc njs code
 
-### {{% icon arrow-up %}} Dependencies
+### {{< icon arrow-up >}} Dependencies
 
 - Update NGINX Plus to 37.0.2.1 LTS
 
