@@ -65,7 +65,7 @@ Before you install NGINX Agent for the first time on your system, you need to se
 
 ### Installing NGINX Agent on Amazon Linux 2023
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 1. Create the `/etc/ssl/nginx` directory:
 
@@ -113,7 +113,7 @@ Before you install NGINX Agent for the first time on your system, you need to se
     sudo nginx-agent -v
     ```
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on Amazon Linux 2
 
@@ -125,7 +125,7 @@ Before you install NGINX Agent for the first time on your system, you need to se
 
 ### Installing NGINX Agent on FreeBSD
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 1. Create the `/etc/ssl/nginx` directory:
 
@@ -177,4 +177,4 @@ Before you install NGINX Agent for the first time on your system, you need to se
     sudo nginx-agent -v
     ```
 
-{{< /details >}}
+{{% /details %}}

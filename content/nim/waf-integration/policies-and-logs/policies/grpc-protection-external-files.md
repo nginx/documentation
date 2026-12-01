@@ -80,7 +80,7 @@ including supported proto3 syntax requirements and import resolution, see
 
 To upload many `.proto` files in one entry, package them with their directory structure in a `.tgz` bundle. The following steps use these sample files. Save each file to the path shown:
 
-{{< details summary="Sample files" >}}
+{{% details summary="Sample files" %}}
 
 `payment_service.proto` is the primary gRPC service definition:
 
@@ -139,7 +139,7 @@ paths:
           description: Payment details
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 1. Create a directory structure that matches the import paths:
 

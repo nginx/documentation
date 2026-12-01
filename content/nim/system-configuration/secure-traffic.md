@@ -34,7 +34,7 @@ Starting with NGINX Plus R33, you must also enable `ssl_verify` to verify the SS
 
 The example below shows how to set up SSL termination for NGINX Instance Manager:
 
-{{< details summary="/etc/nginx/conf.d/nms-http.conf" >}}
+{{% details summary="/etc/nginx/conf.d/nms-http.conf" %}}
 
 ```nginx
 # Main external HTTPS server, needs port 443
@@ -55,7 +55,7 @@ server {
     ssl_client_certificate  /etc/nms/certs/ca.pem;
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Mutual Client Certificate Authentication Setup (mTLS)
 
@@ -241,7 +241,7 @@ To generate the necessary certificates, follow these steps. You can modify these
 
     {{< /details >}}
 
-    {{< details summary="server.cnf" >}}
+    {{% details summary="server.cnf" %}}
 
     ``` yaml
     [req]
@@ -274,7 +274,7 @@ To generate the necessary certificates, follow these steps. You can modify these
 
     Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX Instance Manager host and `<NIM_IP>` with the IP address of your NGINX Instance Manager host.
 
-    {{< /details >}}
+    {{% /details %}}
 
     {{< details summary="agent.cnf" >}}
 

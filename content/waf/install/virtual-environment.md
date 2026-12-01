@@ -63,7 +63,7 @@ sudo apk update
 sudo apk add openssl ca-certificates app-protect
 ```
 
-{{< details summary="Installing a specific version of F5 WAF for NGINX" >}}
+{{% details summary="Installing a specific version of F5 WAF for NGINX" %}}
 
 If you need to install a specific version of F5 WAF for NGINX, you can use `apk info` to list available versions, then append it to the package name:
 
@@ -74,7 +74,7 @@ sudo apk add openssl ca-certificates app-protect=<DESIRED_VERSION>
 
 Replace `<DESIRED_VERSION>` with the F5 WAF for NGINX package version you want to install.
 
-{{< /details >}}
+{{% /details %}}
 
 ### Amazon Linux
 
@@ -96,7 +96,7 @@ Install the F5 WAF for NGINX package and its dependencies:
 sudo dnf install app-protect
 ```
 
-{{< details summary="Installing a specific version of F5 WAF for NGINX" >}}
+{{% details summary="Installing a specific version of F5 WAF for NGINX" %}}
 
 If you need to install a specific version of F5 WAF for NGINX, you can use `--showduplicates list` to list available versions, then append it to the package name:
 
@@ -105,7 +105,7 @@ sudo dnf --showduplicates list app-protect
 sudo dnf install app-protect-=<DESIRED_VERSION>
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ### Debian
 
@@ -135,7 +135,7 @@ sudo apt-get update
 sudo apt-get install app-protect
 ```
 
-{{< details summary="Installing a specific version of F5 WAF for NGINX" >}}
+{{% details summary="Installing a specific version of F5 WAF for NGINX" %}}
 
 If you need to install a specific version of F5 WAF for NGINX, you can use `apt-cache` to list available versions, then append it to the package name:
 
@@ -154,7 +154,7 @@ findDeps () { local pkgs=$(apt show $1 2>/dev/null | grep Depends: | grep -oE "(
 findDeps app-protect=<DESIRED_VERSION>
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ### Oracle Linux / RHEL / Rocky Linux
 
@@ -194,7 +194,7 @@ Install the F5 WAF for NGINX package and its dependencies:
 sudo dnf install app-protect
 ```
 
-{{< details summary="Installing a specific version of F5 WAF for NGINX" >}}
+{{% details summary="Installing a specific version of F5 WAF for NGINX" %}}
 
 If you need to install a specific version of F5 WAF for NGINX, you can use `--showduplicates list` to list available versions, then append it to the package name:
 
@@ -203,7 +203,7 @@ sudo dnf --showduplicates list app-protect
 sudo dnf install app-protect-=<DESIRED_VERSION>
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ### Ubuntu
 
@@ -233,7 +233,7 @@ sudo apt-get update
 sudo apt-get install app-protect
 ```
 
-{{< details summary="Installing a specific version of F5 WAF for NGINX" >}}
+{{% details summary="Installing a specific version of F5 WAF for NGINX" %}}
 
 If you need to install a specific version of F5 WAF for NGINX, you can use `apt-cache` to list available versions, then append it to the package name:
 
@@ -252,7 +252,7 @@ findDeps () { local pkgs=$(apt show $1 2>/dev/null | grep Depends: | grep -oE "(
 findDeps app-protect=<DESIRED_VERSION>
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Install NGINX Plus license
 

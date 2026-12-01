@@ -50,7 +50,7 @@ To add your Secret Manager certificate and key to an NGINX configuration in the 
 
     {{< /table >}}
 
-{{< call-out "tip" "Enable automatic rotation with latest" >}}
+{{< call-out class="note" title="Enable automatic rotation with latest" >}}
 If you set `$VERSION` to `latest`, F5 Application Delivery Service automatically picks up any new secret version you add to Secret Manager without a configuration change. F5 Application Delivery Service applies new versions within four hours. See [Rotate a Secret Manager certificate (automatic)](#rotate-a-secret-manager-certificate-automatic) for details.
 {{< /call-out >}}
 
