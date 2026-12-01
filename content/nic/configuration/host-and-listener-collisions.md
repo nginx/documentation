@@ -1,5 +1,6 @@
 ---
 title: Host and Listener collisions
+canonical: /nginx-ingress-controller/configuration/host-and-listener-collisions/
 toc: true
 weight: 800
 f5-product: NGINX Ingress Controller

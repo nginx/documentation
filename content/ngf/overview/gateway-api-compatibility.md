@@ -1,5 +1,6 @@
 ---
 title: Gateway API compatibility
+canonical: /nginx-gateway-fabric/overview/gateway-api-compatibility/
 description: "See which Gateway API resources and features NGINX Gateway Fabric supports."
 weight: 200
 toc: true

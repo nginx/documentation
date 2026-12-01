@@ -3,6 +3,7 @@ title: Setting up JWT authentication
 weight: 200
 toc: true
 url: /nginxaas-azure/quickstart/security-controls/jwt/
+canonical: /nginxaas-azure/quickstart/security-controls/jwt/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

@@ -1,5 +1,6 @@
 ---
 title: Configure API key authentication
+canonical: /nginx-gateway-fabric/traffic-security/api-key-authentication/
 description: "Send API keys in a header or a query parameter to protect your apps with the AuthenticationFilter CRD in F5 NGINX Gateway Fabric."
 weight: 450
 toc: true

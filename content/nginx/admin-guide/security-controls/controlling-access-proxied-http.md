@@ -2,6 +2,7 @@
 description: Protect your upstream web and application servers by limiting connections,
   rate of requests, or bandwidth, based on client IP address or other variables.
 title: Limiting Access to Proxied HTTP Resources
+canonical: /nginx/admin-guide/security-controls/controlling-access-proxied-http/
 toc: true
 weight: 600
 f5-content-type: how-to

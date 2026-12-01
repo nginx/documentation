@@ -1,5 +1,6 @@
 ---
 title: Create a gRPC security policy with external files
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/policies/grpc-protection-external-files/
 description: Upload .proto files with an F5 WAF for NGINX policy in F5 NGINX Instance Manager so the policy can protect your gRPC services.
 toc: true
 weight: 800

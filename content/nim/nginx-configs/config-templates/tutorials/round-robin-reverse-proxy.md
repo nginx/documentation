@@ -1,5 +1,6 @@
 ---
 title: Round-robin reverse proxy with an augment template
+canonical: /nginx-instance-manager/nginx-configs/config-templates/tutorials/round-robin-reverse-proxy/
 description: Learn how to set up a round-robin reverse proxy using NGINX Instance
   Manager with base and augment templates.
 weight: 100

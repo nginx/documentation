@@ -3,6 +3,7 @@ title: Configure alerts
 weight: 300
 toc: true
 url: /nginxaas-azure/monitoring/configure-alerts/
+canonical: /nginxaas-azure/monitoring/configure-alerts/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

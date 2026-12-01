@@ -1,5 +1,6 @@
 ---
 title: "GraphQL protection"
+canonical: /waf/policies/graphql-protection/
 weight: 1190
 toc: true
 f5-content-type: reference

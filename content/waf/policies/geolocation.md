@@ -1,5 +1,6 @@
 ---
 title: "Geolocation"
+canonical: /waf/policies/geolocation/
 weight: 1150
 toc: true
 f5-content-type: reference

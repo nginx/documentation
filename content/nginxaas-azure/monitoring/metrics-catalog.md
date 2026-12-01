@@ -3,6 +3,7 @@ title: Metrics catalog
 weight: 400
 toc: false
 url: /nginxaas-azure/monitoring/metrics-catalog/
+canonical: /nginxaas-azure/monitoring/metrics-catalog/
 f5-content-type: concept
 f5-product: NGINXaaS for Azure
 ---

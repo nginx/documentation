@@ -1,5 +1,6 @@
 ---
 title: Configure Cross-Origin Request Sharing (CORS)
+canonical: /nginx-gateway-fabric/traffic-security/cors/
 description: "Configure Cross-Origin Resource Sharing (CORS) with HTTPCORSFilter in NGINX Gateway Fabric."
 weight: 700
 toc: true

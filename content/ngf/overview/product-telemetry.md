@@ -1,5 +1,6 @@
 ---
 title: Product telemetry
+canonical: /nginx-gateway-fabric/overview/product-telemetry/
 description: "Learn why, what, and how NGINX Gateway Fabric collects product telemetry."
 weight: 600
 f5-content-type: reference

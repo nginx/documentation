@@ -1,5 +1,6 @@
 ---
 title: Single Sign-On with Microsoft Active Directory FS
+canonical: /nginx/deployment-guides/single-sign-on/active-directory-federation-services/
 description: Enable OpenID Connect-based single sign-on (SSO) for applications proxied by NGINX Plus, using Microsoft AD FS as the identity provider (IdP).
 toc: true
 weight: 300

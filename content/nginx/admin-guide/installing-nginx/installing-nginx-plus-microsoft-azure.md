@@ -2,6 +2,7 @@
 description: Install F5 NGINX Plus as a virtual machine image on Microsoft Azure,
   to provide sophisticated Layer 7 load balancing for your apps.
 title: Installing NGINX Plus on Microsoft Azure
+canonical: /nginx/admin-guide/installing-nginx/installing-nginx-plus-microsoft-azure/
 toc: true
 weight: 500
 f5-content-type: how-to

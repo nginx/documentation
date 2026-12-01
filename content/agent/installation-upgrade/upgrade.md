@@ -1,5 +1,6 @@
 ---
 title: Upgrade NGINX Agent package
+canonical: /nginx-agent/installation-upgrade/upgrade/
 weight: 600
 toc: true
 f5-content-type: how-to

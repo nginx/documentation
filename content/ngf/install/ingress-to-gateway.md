@@ -1,5 +1,6 @@
 ---
 title: Migrate from NGINX Ingress Controller to NGINX Gateway Fabric
+canonical: /nginx-gateway-fabric/install/ingress-to-gateway/
 description: "Migrate from F5 NGINX Ingress Controller to NGINX Gateway Fabric."
 weight: 800
 toc: true

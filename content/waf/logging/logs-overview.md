@@ -1,5 +1,6 @@
 ---
 title: Log types
+canonical: /waf/logging/logs-overview/
 toc: true
 weight: 100
 f5-content-type: reference

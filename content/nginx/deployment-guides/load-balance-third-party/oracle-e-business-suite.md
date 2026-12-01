@@ -2,6 +2,7 @@
 description: Load balance Oracle E-Business Suite applications with the advanced features
   in F5 NGINX Plus, following our step-by-step setup instructions.
 title: Load Balancing Oracle E-Business Suite with NGINX Plus
+canonical: /nginx/deployment-guides/load-balance-third-party/oracle-e-business-suite/
 toc: true
 weight: 100
 f5-content-type: how-to

@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Find a security event by Support ID
+canonical: /nginx-one-console/waf-integration/waf-security-dashboard/find-event-by-support-id/
 description: "Look up an F5 WAF for NGINX security event in NGINX One Console using its Support ID."
 weight: 500
 toc: true

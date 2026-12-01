@@ -1,5 +1,6 @@
 ---
 title: Configure Request Mirroring
+canonical: /nginx-gateway-fabric/traffic-management/mirror/
 description: "Mirror HTTP or gRPC traffic to additional backends with NGINX Gateway Fabric."
 toc: true
 weight: 700

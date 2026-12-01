@@ -1,5 +1,6 @@
 ---
 title: Connect NGINX Ingress Controller
+canonical: /nginx-one-console/k8s/add-nic/
 toc: true
 weight: 200
 f5-content-type: how-to

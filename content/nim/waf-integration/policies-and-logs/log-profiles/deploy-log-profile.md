@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX Instance Manager
 title: Deploy log profiles
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/log-profiles/deploy-log-profile/
 description: "Deploy an F5 WAF for NGINX security log profile to NGINX instances or instance groups in F5 NGINX Instance Manager."
 weight: 300
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: Control plane configuration
+canonical: /nginx-gateway-fabric/how-to/control-plane-configuration/
 description: "Dynamically update the NGINX Gateway Fabric control plane configuration."
 weight: 400
 toc: true

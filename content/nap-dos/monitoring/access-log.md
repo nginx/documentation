@@ -1,6 +1,7 @@
 ---
 description: Learn about the F5 DoS for NGINX Request Log Mechanism.
 title: Access Log Request Mechanism
+canonical: /nginx-app-protect-dos/monitoring/access-log/
 toc: true
 weight: 160
 f5-content-type: how-to

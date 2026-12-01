@@ -1,6 +1,7 @@
 ---
 description: Learn about the F5 DoS for NGINX Security Log.
 title: Security Log
+canonical: /nginx-app-protect-dos/monitoring/security-log/
 toc: true
 weight: 140
 f5-content-type: how-to

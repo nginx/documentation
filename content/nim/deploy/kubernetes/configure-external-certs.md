@@ -1,5 +1,6 @@
 ---
 title: Use external TLS certificates
+canonical: /nginx-instance-manager/deploy/kubernetes/configure-external-certs/
 toc: true
 weight: 500
 f5-content-type: how-to

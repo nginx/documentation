@@ -1,5 +1,6 @@
 ---
 title: OS Metrics
+canonical: /nginx-amplify/metrics-metadata/os-metrics/
 description: List of OS Metrics
 weight: 20
 toc: true

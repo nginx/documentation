@@ -1,5 +1,6 @@
 ---
 title: Overview
+canonical: /nginx-instance-manager/deploy/infrastructure-as-code/overview/
 toc: true
 weight: 100
 f5-content-type: how-to

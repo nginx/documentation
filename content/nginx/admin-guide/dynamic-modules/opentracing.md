@@ -5,6 +5,7 @@ description: Instrument NGINX with OpenTracing-compliant requests for a range of
   a service-specific tracing module.  This module (“tracer”) pushes traces to the
   collector and analyser provided by that service.
 title: OpenTracing
+canonical: /nginx/admin-guide/dynamic-modules/opentracing/
 toc: true
 weight: 100
 f5-content-type: how-to

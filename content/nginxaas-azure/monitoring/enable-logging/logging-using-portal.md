@@ -3,6 +3,7 @@ title: Enable NGINX logs using Azure Portal
 weight: 100
 toc: true
 url: /nginxaas-azure/monitoring/enable-logging/logging-using-portal/
+canonical: /nginxaas-azure/monitoring/enable-logging/logging-using-portal/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Add signature sets and exceptions"
+canonical: /nginx-one-console/waf-integration/policy/add-signature-sets/
 weight: 300
 toc: true
 f5-content-type: how-to

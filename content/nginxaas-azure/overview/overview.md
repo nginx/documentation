@@ -3,6 +3,7 @@ title: Overview and architecture
 weight: 100
 toc: true
 url: /nginxaas-azure/overview/overview/
+canonical: /nginxaas-azure/overview/overview/
 f5-content-type: concept
 f5-product: NGINXaaS for Azure
 ---

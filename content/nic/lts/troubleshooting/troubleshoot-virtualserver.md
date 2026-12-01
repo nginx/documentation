@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting VirtualServer resources
+canonical: /nginx-ingress-controller/lts/troubleshooting/troubleshoot-virtualserver/
 toc: true
 weight: 600
 f5-product: NGINX Ingress Controller

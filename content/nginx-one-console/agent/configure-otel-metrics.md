@@ -1,5 +1,6 @@
 ---
 title: Export NGINX instance metrics
+canonical: /nginx-one-console/agent/configure-otel-metrics/
 weight: 500
 toc: true
 f5-content-type: how-to

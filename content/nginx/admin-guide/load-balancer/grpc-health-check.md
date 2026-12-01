@@ -2,6 +2,7 @@
 description: Monitor the health of gRPC servers in an upstream group by sending periodic
   health checks.
 title: gRPC Health Checks
+canonical: /nginx/admin-guide/load-balancer/grpc-health-check/
 toc: true
 weight: 600
 f5-content-type: how-to

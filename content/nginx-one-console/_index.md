@@ -2,6 +2,7 @@
 title: F5 NGINX One Console
 f5-subtitle: Optimize, secure, and scale your modern apps
 url: /nginx-one-console/
+canonical: /nginx-one-console/
 f5-landing-page: true
 cascade:
   logo: "NGINX-One-product-icon.svg"

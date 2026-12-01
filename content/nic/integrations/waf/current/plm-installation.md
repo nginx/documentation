@@ -1,5 +1,6 @@
 ---
 title: Install F5 WAF for NGINX with Policy Lifecycle Management
+canonical: /nginx-ingress-controller/integrations/waf/current/plm-installation/
 linkTitle: "Policy Lifecycle Management"
 description: Install NGINX Ingress Controller with F5 WAF for NGINX and Policy Lifecycle Management (PLM), then protect a VirtualServer or Ingress with an APPolicy resource.
 weight: 200

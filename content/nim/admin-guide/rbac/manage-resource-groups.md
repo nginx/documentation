@@ -1,5 +1,6 @@
 ---
 title: Manage resource groups
+canonical: /nginx-instance-manager/admin-guide/rbac/manage-resource-groups/
 toc: true
 weight: 300
 f5-content-type: tutorial

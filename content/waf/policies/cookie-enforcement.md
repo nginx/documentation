@@ -1,5 +1,6 @@
 ---
 title: "Cookie enforcement"
+canonical: /waf/policies/cookie-enforcement/
 weight: 700
 toc: true
 f5-content-type: reference

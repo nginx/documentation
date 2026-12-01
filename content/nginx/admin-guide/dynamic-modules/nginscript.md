@@ -3,6 +3,7 @@ description: Integrate [JavaScript-like](https://nginx.org/en/docs/njs/) code in
   the NGINX event-processing model for HTTP or TDP/UDP, with the NGINX njs module,
   supported by NGINX, Inc.
 title: njs Scripting Language
+canonical: /nginx/admin-guide/dynamic-modules/nginscript/
 toc: true
 weight: 100
 f5-content-type: how-to

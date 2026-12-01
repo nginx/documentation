@@ -3,6 +3,7 @@ title: "Module Changelog"
 weight: 300
 toc: true
 url: /nginxaas-azure/module-changelog/
+canonical: /nginxaas-azure/module-changelog/
 f5-content-type: reference
 f5-product: NGINXaaS for Azure
 ---

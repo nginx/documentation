@@ -3,6 +3,7 @@ description: Learn how to use F5 NGINX Instance Manager to create
   instance groups, which you can use to manage multiple NGINX instances as a single
   entity.
 title: Create and manage instance groups
+canonical: /nginx-instance-manager/nginx-instances/manage-instance-groups/
 toc: true
 weight: 600
 f5-content-type: tutorial

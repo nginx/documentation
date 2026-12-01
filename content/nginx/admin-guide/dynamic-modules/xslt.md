@@ -2,6 +2,7 @@
 description: Modify XML code in response bodies using one or more XSLT stylesheets,
   with the XSLT dynamic module, supported by NGINX, Inc.
 title: XSLT
+canonical: /nginx/admin-guide/dynamic-modules/xslt/
 toc: true
 weight: 100
 f5-content-type: how-to

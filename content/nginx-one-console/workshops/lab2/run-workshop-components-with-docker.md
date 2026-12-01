@@ -1,5 +1,6 @@
 ---
 title: "Lab 2: Run workshop components with Docker"
+canonical: /nginx-one-console/workshops/lab2/run-workshop-components-with-docker/
 weight: 200
 toc: true
 f5-content-type: tutorial

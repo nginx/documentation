@@ -7,6 +7,7 @@ f5-content-type: reference
 f5-product: Miscellaneous
 f5-landing-page: true
 url: /glossary/
+canonical: /glossary/
 ---
 
 This glossary defines terms used in F5 NGINX.

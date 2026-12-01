@@ -7,6 +7,7 @@ type: redoc
 tags:
   - api
 title: API reference guide
+canonical: /nginx-one-console/api/api-reference-guide/
 toc: false
 weight: null
 f5-api-reference: "./nginx-one-console/api/one.json"

@@ -1,5 +1,6 @@
 ---
 title: Install with Ansible
+canonical: /nginx-instance-manager/deploy/infrastructure-as-code/configuration/
 toc: true
 weight: 200
 f5-content-type: how-to

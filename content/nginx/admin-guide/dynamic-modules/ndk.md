@@ -1,6 +1,7 @@
 ---
 description: ''
 title: NGINX Developer Kit
+canonical: /nginx/admin-guide/dynamic-modules/ndk/
 toc: true
 weight: 100
 f5-content-type: how-to

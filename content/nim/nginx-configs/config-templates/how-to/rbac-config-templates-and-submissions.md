@@ -1,5 +1,6 @@
 ---
 title: RBAC for config templates and submissions
+canonical: /nginx-instance-manager/nginx-configs/config-templates/how-to/rbac-config-templates-and-submissions/
 description: "Configure role-based access control for NGINX config templates and submissions in F5 NGINX Instance Manager to control who can create, edit, and submit templates."
 weight: 300
 toc: true

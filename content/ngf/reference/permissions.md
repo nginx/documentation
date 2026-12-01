@@ -1,5 +1,6 @@
 ---
 title: Permissions
+canonical: /nginx-gateway-fabric/reference/permissions/
 description: NGINX Gateway Fabric permissions required by components.
 weight: 300
 toc: true

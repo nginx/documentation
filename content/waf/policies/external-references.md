@@ -1,5 +1,6 @@
 ---
 title: "External references"
+canonical: /waf/policies/external-references/
 weight: 200
 toc: true
 f5-content-type: reference

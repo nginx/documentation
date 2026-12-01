@@ -1,5 +1,6 @@
 ---
 title: View the NGINX status page
+canonical: /nginx-ingress-controller/lts/logging-and-monitoring/status-page/
 toc: true
 weight: 200
 f5-content-type: how-to

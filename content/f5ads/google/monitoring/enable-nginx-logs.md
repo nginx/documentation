@@ -1,5 +1,6 @@
 ---
 title: Enable NGINX logs
+canonical: /app-delivery/google/monitoring/enable-nginx-logs/
 description: "Export NGINX access, error, and F5 WAF for NGINX security logs from F5 Application Delivery Service for Google Cloud to Cloud Logging."
 weight: 350
 toc: true

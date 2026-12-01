@@ -1,5 +1,6 @@
 ---
 title: F5 DoS for NGINX 4.5
+canonical: /nginx-app-protect-dos/releases/about-4.5/
 toc: true
 weight: 70
 f5-content-type: reference

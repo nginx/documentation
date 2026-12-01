@@ -3,6 +3,7 @@ title: F5 Application Delivery Service
 linkTitle: F5 Application Delivery Service
 description: Learn how to deliver, manage, and protect your applications using F5 Application Delivery Service.
 url: /app-delivery/
+canonical: /app-delivery/
 f5-landing-page: true
 f5-content-type: landing-page
 cascade:

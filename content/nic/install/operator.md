@@ -1,5 +1,6 @@
 ---
 title: Install NGINX Ingress Controller with NGINX Ingress Operator
+canonical: /nginx-ingress-controller/install/operator/
 toc: true
 weight: 600
 f5-content-type: how-to

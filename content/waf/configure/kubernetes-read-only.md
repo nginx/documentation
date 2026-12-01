@@ -1,5 +1,6 @@
 ---
 title: "Add a read-only filesystem for Kubernetes  "
+canonical: /waf/configure/kubernetes-read-only/
 weight: 600
 toc: true
 f5-content-type: how-to

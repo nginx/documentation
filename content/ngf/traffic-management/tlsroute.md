@@ -1,5 +1,6 @@
 ---
 title: Configure TLS routing with TLSRoute
+canonical: /nginx-gateway-fabric/traffic-management/tlsroute/
 description: "Forward end-to-end TLS traffic through NGINX Gateway Fabric either TLS passthrough or terminate"
 weight: 600
 toc: true

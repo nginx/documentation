@@ -4,6 +4,7 @@ weight: 300
 description: Compare NGINXaaS for Azure with other NGINX offerings.
 toc: false
 url: /nginxaas-azure/overview/feature-comparison/
+canonical: /nginxaas-azure/overview/feature-comparison/
 f5-content-type: concept
 f5-product: NGINXaaS for Azure
 ---

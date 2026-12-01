@@ -1,6 +1,7 @@
 ---
 # We use sentence case and present imperative tone
 title: "Deploy policy"
+canonical: /nginx-one-console/waf-integration/policy/deploy-policy/
 # Weights are assigned in increments of 100: determines sorting order
 weight: 600
 # Creates a table of contents and sidebar, useful for large documents

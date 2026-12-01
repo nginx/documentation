@@ -1,6 +1,7 @@
 ---
 description: ''
 title: Deploy using Docker Compose
+canonical: /nginx-instance-manager/deploy/docker/deploy-nginx-instance-manager-docker-compose/
 toc: true
 weight: 100
 f5-content-type: how-to

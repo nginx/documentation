@@ -1,5 +1,6 @@
 ---
 title: View NGINX Gateway Fabric security events
+canonical: /nginx-instance-manager/security-monitoring/ngf-security-events/
 weight: 150
 toc: true
 f5-content-type: concept

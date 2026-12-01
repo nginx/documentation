@@ -1,5 +1,6 @@
 ---
 title: Snippets
+canonical: /nginx-gateway-fabric/traffic-management/snippets/
 description: "Insert advanced NGINX configuration into generated configs using SnippetsFilter and SnippetsPolicy."
 weight: 800
 toc: true

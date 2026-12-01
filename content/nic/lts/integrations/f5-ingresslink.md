@@ -1,5 +1,6 @@
 ---
 title: F5 BIG-IP
+canonical: /nginx-ingress-controller/lts/integrations/f5-ingresslink/
 toc: true
 weight: 400
 f5-content-type: how-to

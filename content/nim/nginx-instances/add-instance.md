@@ -1,5 +1,6 @@
 ---
 title: "Add an NGINX instance"
+canonical: /nginx-instance-manager/nginx-instances/add-instance/
 weight: 100
 toc: false
 f5-content-type: how-to

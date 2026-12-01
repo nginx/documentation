@@ -1,5 +1,6 @@
 ---
 title: Create and manage roles
+canonical: /nginx-instance-manager/admin-guide/rbac/create-roles/
 toc: true
 weight: 200
 f5-content-type: how-to

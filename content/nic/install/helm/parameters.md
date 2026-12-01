@@ -1,5 +1,6 @@
 ---
 title: NGINX Ingress Controller Helm chart parameters
+canonical: /nginx-ingress-controller/install/helm/parameters/
 linkTitle: Helm chart parameters
 toc: true
 weight: 400

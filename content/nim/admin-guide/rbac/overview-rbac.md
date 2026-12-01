@@ -1,5 +1,6 @@
 ---
 title: "Overview: RBAC"
+canonical: /nginx-instance-manager/admin-guide/rbac/overview-rbac/
 weight: 1
 toc: true
 f5-content-type: concept

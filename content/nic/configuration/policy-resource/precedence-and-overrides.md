@@ -1,5 +1,6 @@
 ---
 title: Policy precedence and override rules
+canonical: /nginx-ingress-controller/configuration/policy-resource/precedence-and-overrides/
 weight: 500
 toc: true
 f5-content-type: concept

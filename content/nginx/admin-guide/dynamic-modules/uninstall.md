@@ -1,6 +1,7 @@
 ---
 description: This section describes how to uninstall an F5 NGINX Plus dynamic module.
 title: Uninstalling a dynamic module
+canonical: /nginx/admin-guide/dynamic-modules/uninstall/
 toc: true
 weight: 100
 f5-content-type: how-to

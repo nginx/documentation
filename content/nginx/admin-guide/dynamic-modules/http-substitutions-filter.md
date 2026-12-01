@@ -2,6 +2,7 @@
 description: Replace text in response bodies, using regular expressions and fixed
   strings, with the HTTP Substitutions Filter dynamic module supported by NGINX, Inc.
 title: HTTP Substitutions Filter
+canonical: /nginx/admin-guide/dynamic-modules/http-substitutions-filter/
 toc: true
 weight: 100
 f5-content-type: how-to

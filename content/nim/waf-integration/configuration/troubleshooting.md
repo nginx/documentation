@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting
+canonical: /nginx-instance-manager/waf-integration/configuration/troubleshooting/
 description: Resolve common issues with F5 WAF for NGINX and F5 NGINX Instance Manager by verifying installation, configuration, and connectivity.
 toc: true
 weight: 1000

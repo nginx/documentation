@@ -1,5 +1,6 @@
 ---
 title: Install NGINX Amplify Agent
+canonical: /nginx-amplify/nginx-amplify-agent/install/installing-amplify-agent/
 description: Learn how to install F5 NGINX Amplify Agent.
 weight: 100
 toc: true

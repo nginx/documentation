@@ -1,5 +1,6 @@
 ---
 title: F5 DoS for NGINX 4.9
+canonical: /nginx-app-protect-dos/releases/about-4.9/
 description: "Release notes for F5 DoS for NGINX 4.9, including new platform support for Debian 13, RHEL 10, Rocky Linux 10, and NGINX Plus R37.0."
 keywords: "F5 DoS for NGINX, release notes, 4.9, Debian 13, RHEL 10, Rocky Linux 10, NGINX Plus R37.0"
 toc: true

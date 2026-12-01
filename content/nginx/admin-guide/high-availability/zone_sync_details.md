@@ -2,6 +2,7 @@
 description: Design and limitations of the zone synchronization feature that allows
   synchronizing data in an nginx cluster.
 title: How NGINX Plus Performs Zone Synchronization
+canonical: /nginx/admin-guide/high-availability/zone_sync_details/
 toc: true
 weight: 500
 f5-content-type: how-to

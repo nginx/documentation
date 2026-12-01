@@ -1,5 +1,6 @@
 ---
 title: Time-based signature staging
+canonical: /waf/policies/time-based-signature-staging/
 weight: 1950
 toc: true
 f5-content-type: reference

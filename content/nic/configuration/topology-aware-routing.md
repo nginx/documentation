@@ -1,5 +1,6 @@
 ---
 title: Set up topology-aware routing
+canonical: /nginx-ingress-controller/configuration/topology-aware-routing/
 description: "Turn on topology-aware routing so that NGINX Ingress Controller prefers endpoints in its own node or zone when a Service sets trafficDistribution."
 weight: 875
 toc: true

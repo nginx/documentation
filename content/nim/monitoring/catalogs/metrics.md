@@ -1,6 +1,7 @@
 ---
 description: Information about all of the Metrics collected by NGINX Agent
 title: Metrics Catalog
+canonical: /nginx-instance-manager/monitoring/catalogs/metrics/
 toc: true
 weight: 20
 f5-content-type: reference

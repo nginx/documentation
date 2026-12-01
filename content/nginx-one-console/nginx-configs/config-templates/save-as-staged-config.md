@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Save rendered config as staged config
+canonical: /nginx-one-console/nginx-configs/config-templates/save-as-staged-config/
 toc: true
 weight: 300
 ---

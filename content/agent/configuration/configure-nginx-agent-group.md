@@ -1,5 +1,6 @@
 ---
 title: "Add NGINX users to nginx-agent group"
+canonical: /nginx-agent/configuration/configure-nginx-agent-group/
 weight: 300
 toc: true
 f5-content-type: how-to

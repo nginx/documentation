@@ -2,6 +2,7 @@
 description: Install F5 NGINX Plus on Amazon Web Services (AWS), to provide sophisticated
   Layer 7 load balancing for your apps running on Amazon Linux, RHEL, and Ubuntu.
 title: Installing NGINX Plus AMIs on Amazon EC2
+canonical: /nginx/admin-guide/installing-nginx/installing-nginx-plus-amazon-web-services/
 toc: true
 weight: 300
 f5-content-type: how-to

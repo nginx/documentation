@@ -1,5 +1,6 @@
 ---
 title: Manage NGINX configs with templates
+canonical: /nginx-instance-manager/nginx-configs/config-templates/how-to/manage-nginx-configs-with-templates/
 description: "Create and deploy NGINX config templates in F5 NGINX Instance Manager to predefine and standardize configurations across your NGINX instances."
 weight: 200
 toc: true

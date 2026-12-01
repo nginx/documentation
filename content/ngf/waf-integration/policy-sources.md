@@ -1,5 +1,6 @@
 ---
 title: Configure policy sources
+canonical: /nginx-gateway-fabric/waf-integration/policy-sources/
 weight: 300
 toc: true
 f5-content-type: how-to

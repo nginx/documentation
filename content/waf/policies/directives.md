@@ -1,5 +1,6 @@
 ---
 title: "Directives"
+canonical: /waf/policies/directives/
 weight: 150
 toc: true
 f5-content-type: reference

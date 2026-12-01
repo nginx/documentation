@@ -1,5 +1,6 @@
 ---
 title: Compile policy bundles with NGINX Instance Manager
+canonical: /nginx-ingress-controller/integrations/waf/current/compile-waf-policies/
 linkTitle: "Local bundles with NGINX Instance Manager"
 description: Use the NGINX Instance Manager API to compile an F5 WAF for NGINX policy bundle, then copy it to NGINX Ingress Controller as a local bundle.
 weight: 600

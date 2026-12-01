@@ -3,6 +3,7 @@ description: ''
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Authentication
+canonical: /nginx-one-console/api/authentication/
 toc: true
 weight: 10
 ---

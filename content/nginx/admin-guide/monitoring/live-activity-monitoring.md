@@ -3,6 +3,7 @@ description: Track the performance of F5 NGINX Plus and your apps in real time, 
   the built-in live activity monitoring dashboard or by feeding the JSON to other
   tools.
 title: Live Activity Monitoring
+canonical: /nginx/admin-guide/monitoring/live-activity-monitoring/
 toc: true
 weight: 100
 f5-content-type: how-to

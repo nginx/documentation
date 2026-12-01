@@ -1,5 +1,6 @@
 ---
 title: Ingresses Path Matching Using Path-Regex Annotation
+canonical: /nginx-ingress-controller/tutorials/ingress-path-regex-annotation/
 toc: true
 weight: 1800
 f5-content-type: how-to

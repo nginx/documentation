@@ -1,5 +1,6 @@
 ---
 title: Single Sign-On with OneLogin
+canonical: /nginx/deployment-guides/single-sign-on/onelogin/
 description: Enable OpenID Connect-based single sign-on (SSO) for applications proxied by NGINX Plus, using OneLogin as the identity provider (IdP).
 toc: true
 weight: 600

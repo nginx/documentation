@@ -1,6 +1,7 @@
 ---
 linkTitle: "Instructional videos"
 title: "NGINX Plus subscription licensing videos"
+canonical: /solutions/about-subscription-licenses/instructional-videos/
 weight: 300
 toc: false
 f5-content-type: reference

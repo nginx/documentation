@@ -1,5 +1,6 @@
 ---
 title: "Filetypes"
+canonical: /waf/policies/filetypes/
 weight: 1125
 toc: true
 f5-content-type: reference

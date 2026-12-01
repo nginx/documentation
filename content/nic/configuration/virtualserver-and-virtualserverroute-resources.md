@@ -1,5 +1,6 @@
 ---
 title: VirtualServer and VirtualServerRoute resources
+canonical: /nginx-ingress-controller/configuration/virtualserver-and-virtualserverroute-resources/
 toc: true
 weight: 700
 f5-content-type: reference

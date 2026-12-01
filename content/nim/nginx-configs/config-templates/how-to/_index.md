@@ -3,6 +3,7 @@ description: "Step-by-step guides for managing NGINX configurations with templat
 title: How To
 weight: 20
 url: /nginx-instance-manager/nginx-configs/config-templates/how-to/
+canonical: /nginx-instance-manager/nginx-configs/config-templates/how-to/
 f5-product: NGINX Instance Manager
 f5-content-type: landing-page
 f5-summary: >

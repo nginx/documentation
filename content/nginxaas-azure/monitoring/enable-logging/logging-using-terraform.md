@@ -3,6 +3,7 @@ title: Enable NGINX logs using Terraform
 weight: 100
 toc: true
 url: /nginxaas-azure/monitoring/enable-logging/logging-using-terraform/
+canonical: /nginxaas-azure/monitoring/enable-logging/logging-using-terraform/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Review log profiles"
+canonical: /nginx-one-console/waf-integration/log-profiles/review-log-profiles/
 weight: 655
 toc: false
 f5-content-type: how-to

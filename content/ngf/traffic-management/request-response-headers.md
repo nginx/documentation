@@ -1,5 +1,6 @@
 ---
 title: Modify HTTP request and response headers
+canonical: /nginx-gateway-fabric/traffic-management/request-response-headers/
 description: "Add, set, or remove HTTP request and response headers with NGINX Gateway Fabric."
 weight: 500
 toc: true

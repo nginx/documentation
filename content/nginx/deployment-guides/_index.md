@@ -5,6 +5,7 @@ description: Deployment guides for deploying F5 NGINX Plus in cloud environments
   single sign-on for proxied applications.
 title: Deployment Guides
 url: /nginx/deployment-guides/
+canonical: /nginx/deployment-guides/
 weight: 200
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: NGINX Amplify User Interface
+canonical: /nginx-amplify/faq/user-interface/
 description: Questions about F5 NGINX Amplify's User Interface
 weight: 30
 toc: true

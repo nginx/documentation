@@ -1,5 +1,6 @@
 ---
 title: Import and export configurations
+canonical: /app-delivery/platform/nginx-configuration/import-export-configuration/
 description: "Import an NGINX configuration from a tar.gz archive, or export a configuration version as a tar.gz archive, in the F5 ADS Console."
 weight: 120
 toc: true

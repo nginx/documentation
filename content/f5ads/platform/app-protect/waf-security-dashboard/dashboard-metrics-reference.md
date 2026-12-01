@@ -3,6 +3,7 @@ f5-content-type: reference
 f5-docs: DOCS-000
 f5-product: F5 Application Delivery Service
 title: Security dashboard reference
+canonical: /app-delivery/platform/app-protect/waf-security-dashboard/dashboard-metrics-reference/
 description: "Tabs, global controls, and widget-to-dimension mapping for the F5 WAF for NGINX security monitoring dashboard."
 weight: 400
 toc: true

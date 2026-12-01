@@ -1,5 +1,6 @@
 ---
 title: Configuration examples
+canonical: /nginx-ingress-controller/configuration/configuration-examples/
 toc: true
 weight: 400
 f5-content-type: reference

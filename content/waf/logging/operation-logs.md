@@ -1,5 +1,6 @@
 ---
 title: Operation logs
+canonical: /waf/logging/operation-logs/
 toc: false
 weight: 400
 f5-content-type: reference

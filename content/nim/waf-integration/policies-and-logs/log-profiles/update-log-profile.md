@@ -1,5 +1,6 @@
 ---
 title: Update log profiles (REST API)
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/log-profiles/update-log-profile/
 description: Update an existing F5 WAF for NGINX security log profile or create a new revision using the F5 NGINX Instance Manager REST API.
 toc: true
 weight: 700

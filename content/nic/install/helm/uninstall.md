@@ -1,5 +1,6 @@
 ---
 title: Use Helm to uninstall NGINX Ingress Controller
+canonical: /nginx-ingress-controller/install/helm/uninstall/
 linkTitle: Uninstall
 toc: true
 weight: 400

@@ -2,6 +2,7 @@
 description: Deploy global server load balancing (GSLB) for domains registered with
   DNS services provider NS1 and proxied by F5 NGINX Plus.
 title: Global Server Load Balancing with NS1 and NGINX Plus
+canonical: /nginx/deployment-guides/global-server-load-balancing/ns1-global-server-load-balancing/
 toc: true
 weight: 100
 f5-content-type: how-to

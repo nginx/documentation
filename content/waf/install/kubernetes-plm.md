@@ -1,5 +1,6 @@
 ---
 title: "Kubernetes Policy Lifecycle Management"
+canonical: /waf/install/kubernetes-plm/
 description: "Use Policy Lifecycle Management (PLM) to automate F5 WAF policy compilation and signature updates in Kubernetes."
 weight: 300
 toc: false

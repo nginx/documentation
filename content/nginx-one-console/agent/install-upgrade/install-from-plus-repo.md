@@ -1,5 +1,6 @@
 ---
 title: Install from NGINX Plus repo
+canonical: /nginx-one-console/agent/install-upgrade/install-from-plus-repo/
 toc: true
 weight: 200
 f5-content-type: how-to

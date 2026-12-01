@@ -3,6 +3,7 @@ description: ''
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Manage NGINX configurations with API requests
+canonical: /nginx-one-console/api/nginx_configuration/
 toc: true
 weight: 100
 ---

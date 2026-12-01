@@ -1,5 +1,6 @@
 ---
 title: Server technology signatures
+canonical: /waf/policies/server-technology-signatures/
 weight: 1900
 toc: true
 f5-content-type: reference

@@ -2,6 +2,7 @@
 title: F5 NGINXaaS
 description: Learn how to deliver, manage, and protect your applications using F5 NGINXaaS.
 url: /nginxaas/
+canonical: /nginxaas/
 f5-landing-page: true
 f5-content-type: landing-page
 ---

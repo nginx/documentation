@@ -1,5 +1,6 @@
 ---
 title: Policy parameter reference
+canonical: /waf/policies/parameter-reference/
 toc: true
 weight: 300
 f5-content-type: reference

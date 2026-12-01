@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Submit and copy templates from the Templates list
+canonical: /nginx-one-console/nginx-configs/config-templates/submit-and-copy-templates/
 description: "Use the Submit and Make a Copy row actions on the Templates list to submit or copy config templates without API calls."
 toc: true
 weight: 150

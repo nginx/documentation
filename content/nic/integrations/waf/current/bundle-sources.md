@@ -1,5 +1,6 @@
 ---
 title: Fetch policy bundles from a remote source
+canonical: /nginx-ingress-controller/integrations/waf/current/bundle-sources/
 linkTitle: "Bundle sources"
 description: "Configure NGINX Ingress Controller to fetch F5 WAF for NGINX policy bundles from NGINX One Console, NGINX Instance Manager, or an HTTPS server."
 f5-keywords: "F5 WAF for NGINX, WAF policy bundle, bundle sources, apBundleSource, apLogBundleSource, NGINX One Console, NGINX Instance Manager, HTTPS bundle source, waf-bundle Secret, NGINX Ingress Controller, VirtualServer, Policy resource, bundle polling"

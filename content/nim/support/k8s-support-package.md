@@ -1,5 +1,6 @@
 ---
 title: Create a support package from a Helm installation
+canonical: /nginx-instance-manager/support/k8s-support-package/
 toc: true
 weight: 200
 f5-content-type: how-to

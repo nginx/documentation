@@ -1,5 +1,6 @@
 ---
 title: Custom policies
+canonical: /nginx-gateway-fabric/overview/custom-policies/
 description: "Understand custom policies that expose NGINX data plane features beyond the Gateway API."
 weight: 700
 toc: true

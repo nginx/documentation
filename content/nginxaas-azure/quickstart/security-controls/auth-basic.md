@@ -3,6 +3,7 @@ title: Restricting access with HTTP basic authentication
 weight: 100
 toc: true
 url: /nginxaas-azure/security-controls/auth-basic/
+canonical: /nginxaas-azure/security-controls/auth-basic/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

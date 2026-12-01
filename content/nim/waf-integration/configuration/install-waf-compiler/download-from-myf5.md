@@ -1,5 +1,6 @@
 ---
 title: Manually update the WAF compiler
+canonical: /nginx-instance-manager/waf-integration/configuration/install-waf-compiler/download-from-myf5/
 description: Download and install the WAF compiler manually from MyF5 when your system can’t access the public NGINX repository.
 toc: true
 weight: 400

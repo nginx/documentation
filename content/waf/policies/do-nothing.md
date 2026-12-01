@@ -1,5 +1,6 @@
 ---
 title: "Do-nothing"
+canonical: /waf/policies/do-nothing/
 weight: 1050
 toc: true
 f5-content-type: reference

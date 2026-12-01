@@ -1,5 +1,6 @@
 ---
 title: Installation from GitHub release
+canonical: /nginx-agent/installation-upgrade/installation-github/
 weight: 200
 toc: true
 f5-content-type: how-to

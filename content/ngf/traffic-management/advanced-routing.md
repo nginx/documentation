@@ -1,5 +1,6 @@
 ---
 title: Application routes using HTTP matching conditions
+canonical: /nginx-gateway-fabric/traffic-management/advanced-routing/
 description: "Route applications with HTTP matching conditions such as paths, methods, headers, and query parameters."
 weight: 200
 toc: true

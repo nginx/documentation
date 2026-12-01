@@ -1,5 +1,6 @@
 ---
 title: Install NGINX Agent
+canonical: /nginx-instance-manager/waf-integration/configuration/onboard-instances/install-nginx-agent/
 description: Install NGINX Agent on each F5 WAF for NGINX instance to connect it to F5 NGINX Instance Manager.
 toc: true
 weight: 100

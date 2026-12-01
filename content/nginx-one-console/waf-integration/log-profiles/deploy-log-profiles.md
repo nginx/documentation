@@ -1,5 +1,6 @@
 ---
 title: "Deploy log profiles"
+canonical: /nginx-one-console/waf-integration/log-profiles/deploy-log-profiles/
 weight: 660
 toc: false
 f5-content-type: how-to

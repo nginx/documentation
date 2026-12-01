@@ -1,5 +1,6 @@
 ---
 title: Prerequisites
+canonical: /app-delivery/aws/deploy/prerequisites/
 description: "Subscribe to F5 Application Delivery Service for AWS in the AWS Marketplace and link the subscription to an F5 ADS organization."
 weight: 100
 toc: false

@@ -2,6 +2,7 @@
 f5-content-type: concept
 f5-product: NGINX One Console
 title: Unmanaged certificates in Config Sync Groups
+canonical: /nginx-one-console/nginx-configs/certificates/csg-unmanaged-certificates/
 toc: true
 weight: 200
 ---

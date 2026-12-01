@@ -2,6 +2,7 @@
 description: Load balance HTTP traffic across web or application server groups, with
   several algorithms and advanced features like slow-start and session persistence.
 title: HTTP Load Balancing
+canonical: /nginx/admin-guide/load-balancer/http-load-balancer/
 toc: true
 weight: 100
 f5-content-type: how-to

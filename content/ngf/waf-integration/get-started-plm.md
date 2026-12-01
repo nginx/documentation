@@ -1,5 +1,6 @@
 ---
 title: Get started with F5 WAF for NGINX (PLM)
+canonical: /nginx-gateway-fabric/waf-integration/get-started-plm/
 weight: 199
 toc: true
 f5-content-type: tutorial

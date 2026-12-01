@@ -1,5 +1,6 @@
 ---
 title: Configure NGINX Agent
+canonical: /nginx-instance-manager/waf-integration/configuration/onboard-instances/configure-nginx-agent/
 description: Update the NGINX Agent configuration to enable F5 WAF for NGINX.
 toc: true
 weight: 200

@@ -1,5 +1,6 @@
 ---
 title: Create a security policy
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/policies/create-policy/
 description: Create and customize F5 WAF for NGINX security policies in F5 NGINX Instance Manager using the web interface or REST API.
 toc: true
 weight: 100

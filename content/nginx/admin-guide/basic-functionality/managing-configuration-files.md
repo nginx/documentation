@@ -2,6 +2,7 @@
 description: Understand the basic elements in an NGINX or F5 NGINX Plus configuration
   file, including directives and contexts.
 title: Create NGINX Plus and NGINX Configuration Files
+canonical: /nginx/admin-guide/basic-functionality/managing-configuration-files/
 toc: true
 weight: 100
 f5-content-type: how-to

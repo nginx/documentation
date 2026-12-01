@@ -3,6 +3,7 @@ title: Usage and cost estimator
 weight: 200
 toc: true
 url: /nginxaas-azure/billing/usage-and-cost-estimator/
+canonical: /nginxaas-azure/billing/usage-and-cost-estimator/
 f5-content-type: concept
 f5-product: NGINXaaS for Azure
 ---

@@ -1,5 +1,6 @@
 ---
 title: "User-defined URLs and parameters"
+canonical: /waf/policies/user-urls-parameters/
 weight: 2150
 toc: true
 f5-content-type: reference

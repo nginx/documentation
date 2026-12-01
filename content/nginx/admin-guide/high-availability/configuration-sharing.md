@@ -2,6 +2,7 @@
 description: Sychronize configuration across a cluster of F5 NGINX Plus instances.
   Though designed for high-availability deployments, the solution works for any cluster.
 title: Synchronizing NGINX Configuration in a Cluster
+canonical: /nginx/admin-guide/high-availability/configuration-sharing/
 toc: true
 weight: 300
 f5-content-type: how-to

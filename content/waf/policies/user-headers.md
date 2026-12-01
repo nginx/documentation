@@ -1,5 +1,6 @@
 ---
 title: "User-defined HTTP headers"
+canonical: /waf/policies/user-headers/
 weight: 2100
 toc: true
 f5-content-type: reference

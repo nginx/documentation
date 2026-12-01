@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting Policy resources
+canonical: /nginx-ingress-controller/troubleshooting/troubleshoot-configmap-policy/
 toc: true
 weight: 300
 f5-product: NGINX Ingress Controller

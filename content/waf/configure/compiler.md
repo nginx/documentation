@@ -1,5 +1,6 @@
 ---
 title: "Build and use the compiler tool"
+canonical: /waf/configure/compiler/
 weight: 200
 toc: true
 f5-content-type: how-to

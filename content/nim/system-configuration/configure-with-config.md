@@ -1,6 +1,7 @@
 ---
 description: ''
 title: Configure settings with nms.conf
+canonical: /nginx-instance-manager/system-configuration/configure-with-config/
 toc: true
 weight: 1
 f5-content-type: how-to

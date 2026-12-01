@@ -2,6 +2,7 @@
 description: Set and clear input and output headers to extend the NGINX core [Headers](https://nginx.org/en/docs/http/ngx_http_headers_module.html)
   module, with the Headers-More dynamic module supported by NGINX, Inc.
 title: Headers-More
+canonical: /nginx/admin-guide/dynamic-modules/headers-more/
 toc: true
 weight: 100
 f5-content-type: how-to

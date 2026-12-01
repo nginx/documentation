@@ -1,5 +1,6 @@
 ---
 title: Uninstall NGINX Amplify Agent
+canonical: /nginx-amplify/nginx-amplify-agent/install/uninstalling-amplify-agent/
 description: Learn how to uninstall F5 NGINX Amplify Agent.
 weight: 400
 toc: true

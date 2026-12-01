@@ -3,6 +3,7 @@ description: This article describes how to use F5 NGINX Plus to synchronize shar
   memory zones across NGINX cluster nodes including sticky learn session persistence,
   requests limiting, and key-value store data.
 title: Runtime State Sharing in a Cluster
+canonical: /nginx/admin-guide/high-availability/zone_sync/
 toc: true
 weight: 400
 f5-content-type: how-to

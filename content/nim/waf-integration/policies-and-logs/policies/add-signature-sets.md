@@ -1,5 +1,6 @@
 ---
 title: "Add signature sets and exceptions"
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/policies/add-signature-sets/
 description: Configure attack signature sets and exceptions in F5 WAF for NGINX policies to fine-tune protection and reduce false positives.
 weight: 400
 toc: true

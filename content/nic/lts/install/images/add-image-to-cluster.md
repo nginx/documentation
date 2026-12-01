@@ -1,5 +1,6 @@
 ---
 title: Add an NGINX Ingress Controller LTS image to your cluster
+canonical: /nginx-ingress-controller/lts/install/images/add-image-to-cluster/
 toc: true
 weight: 150
 f5-content-type: how-to

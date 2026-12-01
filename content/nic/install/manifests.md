@@ -1,5 +1,6 @@
 ---
 title: Install NGINX Ingress Controller with Manifests
+canonical: /nginx-ingress-controller/install/manifests/
 toc: true
 weight: 500
 f5-content-type: how-to

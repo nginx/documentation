@@ -2,6 +2,7 @@
 description: Dynamically reconfigure the servers in an F5 NGINX Plus upstream group
   using the NGINX Plus API, without reloading configuration or restarting processes.
 title: Dynamic Configuration of Upstreams with the NGINX Plus API
+canonical: /nginx/admin-guide/load-balancer/dynamic-configuration-api/
 toc: true
 weight: 700
 f5-content-type: how-to

@@ -3,6 +3,7 @@ description: ''
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Clean up unavailable NGINX instances
+canonical: /nginx-one-console/nginx-configs/clean-up-unavailable-instances/
 toc: true
 weight: 1000
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Changelog"
 url: /waf/changelog/
+canonical: /waf/changelog/
 weight: 600
 f5-landing-page: true
 f5-content-type: reference

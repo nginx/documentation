@@ -1,5 +1,6 @@
 ---
 title: "Overview"
+canonical: /waf/fundamentals/overview/
 weight: 100
 toc: false
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: Assign roles to users or user groups
+canonical: /nginx-instance-manager/admin-guide/rbac/assign-roles/
 toc: true
 weight: 210
 f5-content-type: how-to

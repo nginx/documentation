@@ -1,5 +1,6 @@
 ---
 title: Install NGINX Gateway Fabric with Helm
+canonical: /nginx-gateway-fabric/install/helm/
 description: "Install, upgrade, and uninstall NGINX Gateway Fabric in Kubernetes using Helm."
 weight: 200
 toc: true

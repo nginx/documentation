@@ -1,5 +1,6 @@
 ---
 title: Single Sign-On with Amazon Cognito
+canonical: /nginx/deployment-guides/single-sign-on/cognito/
 description: Enable OpenID Connect-based single sign-on (SSO) for applications proxied by NGINX Plus, using Amazon Cognito as the identity provider (IdP).
 toc: true
 weight: 200

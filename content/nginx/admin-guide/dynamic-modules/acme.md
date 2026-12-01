@@ -1,6 +1,7 @@
 ---
 description: Automates SSL/TLS certificate lifecycle management by enabling direct communication between clients and certificate authorities.
 title: ACME
+canonical: /nginx/admin-guide/dynamic-modules/acme/
 toc: true
 weight: 100
 f5-content-type: how-to

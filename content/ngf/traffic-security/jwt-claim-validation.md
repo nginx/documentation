@@ -1,5 +1,6 @@
 ---
 title: Configure JSON Web Token (JWT) claim validation
+canonical: /nginx-gateway-fabric/traffic-security/jwt-claim-validation/
 description: "How to configure JSON Web Token (JWT) claim validation in F5 NGINX Gateway Fabric using the `AuthenticationFilter` custom resource definition (CRD)."
 weight: 650
 toc: true

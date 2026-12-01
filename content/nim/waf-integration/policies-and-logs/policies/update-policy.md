@@ -1,5 +1,6 @@
 ---
 title: Update a security policy
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/policies/update-policy/
 description: Update an existing F5 WAF for NGINX policy using the F5 NGINX Instance Manager web interface or REST API.
 toc: true
 weight: 200

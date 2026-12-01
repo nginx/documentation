@@ -1,5 +1,6 @@
 ---
 title: Manage configurations using the Console
+canonical: /app-delivery/platform/nginx-configuration/nginx-configuration-console/
 description: "Create, upload, update, and delete NGINX configurations for F5 Application Delivery Service using the F5 ADS Console."
 weight: 100
 toc: true

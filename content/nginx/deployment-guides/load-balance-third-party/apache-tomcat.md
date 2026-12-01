@@ -2,6 +2,7 @@
 description: Load balance Apache Tomcat application servers with NGINX Open Source
   or the advanced features in F5 NGINX Plus, following our step-by-step setup instructions.
 title: Load Balancing Apache Tomcat Servers with NGINX Open Source and NGINX Plus
+canonical: /nginx/deployment-guides/load-balance-third-party/apache-tomcat/
 toc: true
 weight: 100
 f5-content-type: how-to

@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Author templates
+canonical: /nginx-one-console/nginx-configs/config-templates/author-templates/
 toc: true
 weight: 10
 ---

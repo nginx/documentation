@@ -1,6 +1,7 @@
 ---
 description: Follow the steps in this guide to create tags for organizing your instances.
 title: Organize instances with tags
+canonical: /nginx-instance-manager/nginx-instances/add-tags/
 toc: true
 weight: 650
 f5-content-type: tutorial

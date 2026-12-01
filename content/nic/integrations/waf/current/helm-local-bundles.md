@@ -1,5 +1,6 @@
 ---
 title: Install F5 WAF for NGINX with Helm and local bundles
+canonical: /nginx-ingress-controller/integrations/waf/current/helm-local-bundles/
 linkTitle: "Local bundles with Helm"
 description: Compile an F5 WAF for NGINX policy bundle with the compiler image, install NGINX Ingress Controller with Helm, and copy the bundle into the pod.
 toc: true

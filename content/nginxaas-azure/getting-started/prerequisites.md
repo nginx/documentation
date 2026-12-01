@@ -3,6 +3,7 @@ title: Overview and prerequisites
 weight: 100
 toc: true
 url: /nginxaas-azure/getting-started/prerequisites/
+canonical: /nginxaas-azure/getting-started/prerequisites/
 f5-content-type: concept
 f5-product: NGINXaaS for Azure
 ---

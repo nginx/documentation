@@ -1,5 +1,6 @@
 ---
 title: List security policy bundles
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/bundles/list-bundles/
 description: View and filter the list of compiled F5 WAF for NGINX security bundles in F5 NGINX Instance Manager, including their status, version, and associated policies.
 toc: true
 weight: 300

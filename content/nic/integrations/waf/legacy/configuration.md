@@ -1,5 +1,6 @@
 ---
 title: Configure the legacy F5 WAF for NGINX integration
+canonical: /nginx-ingress-controller/integrations/waf/legacy/configuration/
 linkTitle: "Configure policies"
 description: Configure the legacy F5 WAF for NGINX integration in NGINX Ingress Controller with APPolicy, APLogConf, and APUserSig resources, or with local policy bundles.
 weight: 200

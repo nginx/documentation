@@ -2,6 +2,7 @@
 doctypes:
 - concept
 title: Customizing NGINX Ingress Controller Ports
+canonical: /nginx-ingress-controller/tutorials/custom-listen-ports/
 toc: true
 weight: 1800
 f5-product: NGINX Ingress Controller

@@ -1,5 +1,6 @@
 ---
 title: Installing NGINX Open Source
+canonical: /nginx/admin-guide/installing-nginx/installing-nginx-open-source/
 description: Install NGINX Open Source either as a prebuilt package or from source, following step-by-step instructions for all supported Linux distributions.
 toc: true
 weight: 200

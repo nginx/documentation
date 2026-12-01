@@ -1,5 +1,6 @@
 ---
 title: JWT protection
+canonical: /waf/policies/jwt-protection/
 weight: 1700
 toc: true
 f5-content-type: reference

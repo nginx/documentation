@@ -1,5 +1,6 @@
 ---
 title: Upgrade NGINX Gateway Fabric
+canonical: /nginx-gateway-fabric/install/upgrade-version/
 description: "Upgrade NGINX Gateway Fabric to a new release version."
 weight: 700
 toc: true

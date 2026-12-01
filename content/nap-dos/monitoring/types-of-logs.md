@@ -1,6 +1,7 @@
 ---
 description: Learn about the F5 DoS for NGINX Logs Overview.
 title: Logs Overview
+canonical: /nginx-app-protect-dos/monitoring/types-of-logs/
 toc: true
 weight: 130
 f5-content-type: how-to

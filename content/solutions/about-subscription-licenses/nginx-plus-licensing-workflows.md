@@ -1,5 +1,6 @@
 ---
 title: NGINX Plus licensing workflows
+canonical: /solutions/about-subscription-licenses/nginx-plus-licensing-workflows/
 toc: true
 weight: 100
 f5-content-type: reference

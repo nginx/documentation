@@ -1,5 +1,6 @@
 ---
 title: Management ConfigMap resource
+canonical: /nginx-ingress-controller/lts/configuration/global-configuration/mgmt-configmap-resource/
 toc: true
 weight: 300
 f5-content-type: how-to

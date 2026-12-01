@@ -2,6 +2,7 @@
 description: Load balance Microsoft Exchange servers with the advanced features in
   F5 NGINX Plus, following our step-by-step setup instructions.
 title: Load Balancing Microsoft Exchange Servers with NGINX Plus
+canonical: /nginx/deployment-guides/load-balance-third-party/microsoft-exchange/
 toc: true
 weight: 100
 f5-content-type: how-to

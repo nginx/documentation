@@ -1,5 +1,6 @@
 ---
 title: Securing backend traffic using mutual TLS
+canonical: /nginx-gateway-fabric/traffic-security/secure-backend/
 description: "Encrypt traffic between NGINX Gateway Fabric and backend pods using mutual TLS."
 weight: 300
 toc: true

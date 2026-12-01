@@ -1,5 +1,6 @@
 ---
 title: Manage NGINX configurations using Terraform
+canonical: /app-delivery/aws/deploy/nginx-configuration/configuration-terraform/
 description: "Create NGINX configurations and link managed certificates to them using Terraform."
 weight: 200
 toc: true

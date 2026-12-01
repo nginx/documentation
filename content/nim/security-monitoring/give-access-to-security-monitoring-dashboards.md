@@ -1,5 +1,6 @@
 ---
 title: Add user access to Security Monitoring dashboards
+canonical: /nginx-instance-manager/security-monitoring/give-access-to-security-monitoring-dashboards/
 weight: 200
 toc: true
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: Glossary
+canonical: /nginx-one-console/glossary/
 toc: true
 weight: 1000
 f5-content-type: reference

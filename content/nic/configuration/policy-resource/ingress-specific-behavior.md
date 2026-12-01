@@ -1,5 +1,6 @@
 ---
 title: Ingress-specific policy behavior
+canonical: /nginx-ingress-controller/configuration/policy-resource/ingress-specific-behavior/
 weight: 400
 toc: true
 f5-content-type: concept

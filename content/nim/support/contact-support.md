@@ -1,5 +1,6 @@
 ---
 title: Where to go for support
+canonical: /nginx-instance-manager/support/contact-support/
 toc: true
 weight: 300
 f5-content-type: concept

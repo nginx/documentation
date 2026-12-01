@@ -1,5 +1,6 @@
 ---
 title: "Automate access with client credentials"
+canonical: /app-delivery/platform/client-credentials/
 description: "Learn how to set up OAuth2 client credentials for automating access to F5 Application Delivery Service."
 weight: 400
 toc: true

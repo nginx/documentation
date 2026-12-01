@@ -1,5 +1,6 @@
 ---
 title: Single Sign-On with Ping Identity
+canonical: /nginx/deployment-guides/single-sign-on/ping-identity/
 description: Enable OpenID Connect-based single sign-on (SSO) for applications proxied by NGINX Plus, using Ping Identity as the identity provider (IdP).
 toc: true
 weight: 800

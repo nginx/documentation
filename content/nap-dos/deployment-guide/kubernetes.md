@@ -1,5 +1,6 @@
 ---
 title: "Kubernetes"
+canonical: /nginx-app-protect-dos/deployment-guide/kubernetes/
 description: "Install F5 DoS for NGINX on Kubernetes using manifests to deploy DoS protection as a sidecar container alongside NGINX Plus."
 keywords: "F5 DoS for NGINX, Kubernetes, install, container, Docker, manifest"
 weight: 100

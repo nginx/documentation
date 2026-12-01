@@ -1,5 +1,6 @@
 ---
 title: Deploy a Policy for access control
+canonical: /nginx-ingress-controller/configuration/access-control/
 weight: 900
 toc: true
 f5-content-type: how-to

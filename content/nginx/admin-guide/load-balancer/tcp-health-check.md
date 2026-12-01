@@ -2,6 +2,7 @@
 description: Monitor the health of TCP servers in an upstream group by sending periodic
   health checks, including customizable active health checks in F5 NGINX Plus.
 title: TCP Health Checks
+canonical: /nginx/admin-guide/load-balancer/tcp-health-check/
 toc: true
 weight: 400
 f5-content-type: how-to

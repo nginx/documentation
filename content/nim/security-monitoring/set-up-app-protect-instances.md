@@ -1,5 +1,6 @@
 ---
 title: Set up F5 WAF for NGINX instances for Security Monitoring
+canonical: /nginx-instance-manager/security-monitoring/set-up-app-protect-instances/
 weight: 100
 toc: true
 f5-content-type: how-to

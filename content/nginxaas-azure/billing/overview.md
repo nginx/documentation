@@ -3,6 +3,7 @@ title: Billing overview
 weight: 100
 toc: true
 url: /nginxaas-azure/billing/overview/
+canonical: /nginxaas-azure/billing/overview/
 f5-content-type: concept
 f5-product: NGINXaaS for Azure
 ---

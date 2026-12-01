@@ -1,5 +1,6 @@
 ---
 title: Add WAF configuration
+canonical: /nginx-instance-manager/waf-integration/configuration/manage-waf-configurations/add-configuration/
 description: Add default or custom WAF policies to your NGINX instances.
 toc: true
 weight: 100

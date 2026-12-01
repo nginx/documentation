@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: View template details
+canonical: /nginx-one-console/nginx-configs/config-templates/template-detail-view/
 description: "View metadata, submissions and version history for a config template on the Template Detail page in NGINX One Console."
 toc: true
 weight: 110

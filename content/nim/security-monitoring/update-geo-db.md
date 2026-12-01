@@ -1,5 +1,6 @@
 ---
 title: Update the geolocation database used in dashboards
+canonical: /nginx-instance-manager/security-monitoring/update-geo-db/
 weight: 400
 toc: true
 f5-content-type: how-to

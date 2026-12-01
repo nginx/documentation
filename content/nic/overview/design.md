@@ -1,5 +1,6 @@
 ---
 title: The design of NGINX Ingress Controller
+canonical: /nginx-ingress-controller/overview/design/
 toc: true
 weight: 200
 f5-content-type: concept

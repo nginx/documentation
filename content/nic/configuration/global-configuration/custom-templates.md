@@ -1,5 +1,6 @@
 ---
 title: Custom templates
+canonical: /nginx-ingress-controller/configuration/global-configuration/custom-templates/
 toc: true
 weight: 500
 ---

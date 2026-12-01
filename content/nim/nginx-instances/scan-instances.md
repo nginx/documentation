@@ -1,5 +1,6 @@
 ---
 title: Scan and discover NGINX instances
+canonical: /nginx-instance-manager/nginx-instances/scan-instances/
 description: Follow the steps in this guide to scan for and discover NGINX instances.
 toc: true
 weight: 110

@@ -1,5 +1,6 @@
 ---
 title: Manually install NGINX Instance Manager
+canonical: /nginx-instance-manager/deploy/vm-bare-metal/install-nim-manual/
 toc: true
 weight: 10
 noindex: true

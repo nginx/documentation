@@ -5,6 +5,7 @@ toc: true
 f5-content-type: reference
 f5-product: NGINXaaS for Azure
 url: /nginxaas-azure/known-issues/
+canonical: /nginxaas-azure/known-issues/
 
 ---
 

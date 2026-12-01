@@ -1,5 +1,6 @@
 ---
 title: Manage Policy resources with kubectl
+canonical: /nginx-ingress-controller/lts/configuration/policy-resource/using-policy/
 weight: 300
 toc: true
 f5-content-type: how-to

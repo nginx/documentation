@@ -1,5 +1,6 @@
 ---
 title: Automate OIDC with Microsoft Entra
+canonical: /nginx-instance-manager/admin-guide/authentication/oidc/microsoft-entra-automation/
 toc: true
 weight: 300
 f5-content-type: tutorial

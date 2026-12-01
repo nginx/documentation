@@ -2,6 +2,7 @@
 description: Load balance Node.js application servers with NGINX Open Source or the
   advanced features in F5 NGINX Plus, following our step-by-step setup instructions.
 title: Load Balancing Node.js Application Servers with NGINX Open Source and NGINX
+canonical: /nginx/deployment-guides/load-balance-third-party/node-js/
   Plus
 toc: true
 weight: 100

@@ -1,5 +1,6 @@
 ---
 title: Use Manifests to uninstall NGINX Gateway Fabric
+canonical: /nginx-gateway-fabric/install/manifests/uninstall/
 description: "Uninstall a manifests-based NGINX Gateway Fabric deployment and related resources."
 linkTitle: Uninstall
 weight: 500

@@ -1,5 +1,6 @@
 ---
 title: Technical specifications
+canonical: /nginx-instance-manager/fundamentals/tech-specs/
 toc: true
 weight: 20
 f5-content-type: reference

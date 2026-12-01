@@ -1,5 +1,6 @@
 ---
 title: Client Settings Policy API
+canonical: /nginx-gateway-fabric/traffic-management/client-settings/
 description: "Use ClientSettingsPolicy to configure client-to-NGINX connection behavior such as body size and keepalive."
 toc: true
 weight: 900

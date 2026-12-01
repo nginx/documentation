@@ -1,5 +1,6 @@
 ---
 title: "IP intelligence"
+canonical: /waf/policies/ip-intelligence/
 weight: 1600
 toc: true
 f5-content-type: reference

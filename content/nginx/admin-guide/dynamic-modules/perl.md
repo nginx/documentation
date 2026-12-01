@@ -3,6 +3,7 @@ description: Implement location and variable handlers in Perl and insert Perl ca
   into Server Side Includes (SSI), with the Perl dynamic module, supported by NGINX,
   Inc.
 title: Perl
+canonical: /nginx/admin-guide/dynamic-modules/perl/
 toc: true
 weight: 100
 f5-content-type: how-to

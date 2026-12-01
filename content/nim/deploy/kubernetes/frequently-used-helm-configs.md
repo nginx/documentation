@@ -1,5 +1,6 @@
 ---
 title: Frequently used Helm configurations
+canonical: /nginx-instance-manager/deploy/kubernetes/frequently-used-helm-configs/
 toc: true
 weight: 400
 f5-content-type: how-to

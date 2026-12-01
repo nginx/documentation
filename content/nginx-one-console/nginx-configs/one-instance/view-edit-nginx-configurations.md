@@ -1,5 +1,6 @@
 ---
 title: View and edit an NGINX instance
+canonical: /nginx-one-console/nginx-configs/one-instance/view-edit-nginx-configurations/
 weight: 200
 toc: true
 f5-content-type: tutorial

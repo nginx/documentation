@@ -1,5 +1,6 @@
 ---
 title: Run without root privileges
+canonical: /nginx-agent/installation-upgrade/installation-unprivileged/
 weight: 450
 toc: true
 f5-content-type: how-to

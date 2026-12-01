@@ -1,5 +1,6 @@
 ---
 title: "Changelog"
+canonical: /app-delivery/platform/changelog/
 description: "Latest updates, new features, and resolved bugs for F5 Application Delivery Service platform features shared across cloud providers."
 weight: 1000
 toc: true

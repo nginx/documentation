@@ -3,6 +3,7 @@ title: Securing upstream traffic
 weight: 300
 toc: true
 url: /nginxaas-azure/quickstart/security-controls/securing-upstream-traffic/
+canonical: /nginxaas-azure/quickstart/security-controls/securing-upstream-traffic/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

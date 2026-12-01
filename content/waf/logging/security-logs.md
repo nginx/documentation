@@ -1,5 +1,6 @@
 ---
 title: Security logs
+canonical: /waf/logging/security-logs/
 toc: true
 weight: 300
 f5-content-type: reference

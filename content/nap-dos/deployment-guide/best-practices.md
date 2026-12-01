@@ -1,6 +1,7 @@
 ---
 description:  F5 DoS for NGINX Best Practices Deployment.
 title: Best Practices
+canonical: /nginx-app-protect-dos/deployment-guide/best-practices/
 toc: true
 weight: 100
 f5-content-type: how-to

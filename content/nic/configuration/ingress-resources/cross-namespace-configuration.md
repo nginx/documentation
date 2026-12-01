@@ -1,5 +1,6 @@
 ---
 title: Cross-namespace configuration
+canonical: /nginx-ingress-controller/configuration/ingress-resources/cross-namespace-configuration/
 toc: true
 weight: 500
 f5-content-type: how-to

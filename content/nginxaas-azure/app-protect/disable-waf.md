@@ -3,6 +3,7 @@ title: Turn off F5 WAF for NGINX
 weight: 400
 toc: true
 url: /nginxaas-azure/app-protect/disable-waf/
+canonical: /nginxaas-azure/app-protect/disable-waf/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

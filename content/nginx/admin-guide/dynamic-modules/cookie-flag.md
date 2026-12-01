@@ -3,6 +3,7 @@ description: Set `HttpOnly`, `SameSite`, and `secure` flags on cookies in `Set-C
   upstream response headers with the **Cookie-Flag** dynamic module, community-authored
   and supported by NGINX, Inc.
 title: Cookie-Flag
+canonical: /nginx/admin-guide/dynamic-modules/cookie-flag/
 toc: true
 weight: 100
 f5-content-type: how-to

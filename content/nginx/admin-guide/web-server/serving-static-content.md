@@ -2,6 +2,7 @@
 description: Configure NGINX and F5 NGINX Plus to serve static content, with type-specific
   root directories, checks for file existence, and performance optimizations.
 title: Serve Static Content
+canonical: /nginx/admin-guide/web-server/serving-static-content/
 toc: true
 weight: 200
 f5-content-type: how-to

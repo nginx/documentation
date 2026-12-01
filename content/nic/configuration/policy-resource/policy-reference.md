@@ -1,5 +1,6 @@
 ---
 title: Policy type reference
+canonical: /nginx-ingress-controller/configuration/policy-resource/policy-reference/
 weight: 600
 toc: true
 f5-content-type: reference

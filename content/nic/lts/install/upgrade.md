@@ -1,5 +1,6 @@
 ---
 title: "Upgrade NGINX Ingress Controller LTS"
+canonical: /nginx-ingress-controller/lts/install/upgrade/
 weight: 900
 toc: true
 f5-content-type: how-to

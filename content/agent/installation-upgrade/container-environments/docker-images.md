@@ -1,5 +1,6 @@
 ---
 title: Build container images
+canonical: /nginx-agent/installation-upgrade/container-environments/docker-images/
 weight: 100
 toc: true
 f5-content-type: how-to

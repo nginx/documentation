@@ -1,5 +1,6 @@
 ---
 title: Configure Docker Compose
+canonical: /nginx-instance-manager/waf-integration/configuration/onboard-instances/configure-docker-compose/
 description: Update your Docker Compose file to run F5 WAF for NGINX.
 toc: true
 weight: 400

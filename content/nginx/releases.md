@@ -2,6 +2,7 @@
 description: Release information for F5 NGINX Plus, a complete application delivery
   platform, including new features and a list of supported platforms.
 title: Releases
+canonical: /nginx/releases/
 toc: true
 weight: 300
 f5-content-type: reference

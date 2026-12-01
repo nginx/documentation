@@ -1,6 +1,7 @@
 ---
 description: ''
 title: NGINX Plus FIPS Compliance
+canonical: /nginx/fips-compliance-nginx-plus/
 toc: true
 weight: 600
 f5-content-type: concept

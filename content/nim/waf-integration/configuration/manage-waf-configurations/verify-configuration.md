@@ -1,5 +1,6 @@
 ---
 title: Verify WAF configuration
+canonical: /nginx-instance-manager/waf-integration/configuration/manage-waf-configurations/verify-configuration/
 description: Confirm that F5 WAF for NGINX is active and running correctly on your instances.
 toc: true
 weight: 300

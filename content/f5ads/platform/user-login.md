@@ -1,5 +1,6 @@
 ---
 title: Log in to the Console and manage account access
+canonical: /app-delivery/platform/user-login/
 description: "Learn about F5 Application Delivery Service login methods, how to reset your password, and how to grant Entra admin consent for social login."
 weight: 300
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: "Bot signatures"
+canonical: /waf/policies/bot-signatures/
 weight: 550
 toc: true
 f5-content-type: reference

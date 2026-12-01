@@ -1,5 +1,6 @@
 ---
 title: Single Sign-On With Auth0
+canonical: /nginx/deployment-guides/single-sign-on/auth0/
 description: Enable OpenID Connect-based single sign-on (SSO) for applications proxied by NGINX Plus, using Auth0 as the identity provider (IdP).
 toc: true
 weight: 100

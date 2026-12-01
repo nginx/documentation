@@ -1,5 +1,6 @@
 ---
 title: Onboard custom security policies
+canonical: /nginx-instance-manager/waf-integration/configuration/manage-waf-configurations/onboard-custom-security-policies/
 description: Add your own custom security policies to F5 NGINX Instance Manager using the JSON editor or REST API.
 toc: true
 weight: 400

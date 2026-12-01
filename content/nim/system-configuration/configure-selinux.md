@@ -1,5 +1,6 @@
 ---
 title: Configure SELinux
+canonical: /nginx-instance-manager/system-configuration/configure-selinux/
 toc: true
 weight: 250
 f5-content-type: how-to

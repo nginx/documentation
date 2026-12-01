@@ -1,5 +1,6 @@
 ---
 title: Resource validation
+canonical: /nginx-gateway-fabric/overview/resource-validation/
 description: "Learn how NGINX Gateway Fabric validates Gateway API and product custom resources."
 weight: 500
 toc: true

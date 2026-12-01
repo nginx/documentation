@@ -2,6 +2,7 @@
 description: Control access using HTTP Basic authentication, and optionally in combination
   with IP address-based access control.
 title: Restricting Access with HTTP Basic Authentication
+canonical: /nginx/admin-guide/security-controls/configuring-http-basic-authentication/
 toc: true
 weight: 300
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: Configure WAF settings
+canonical: /nginx-gateway-fabric/waf-integration/configuration/
 weight: 400
 toc: true
 f5-content-type: how-to

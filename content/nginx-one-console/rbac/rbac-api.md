@@ -1,5 +1,6 @@
 ---
 title: "Set up custom roles with API groups"
+canonical: /nginx-one-console/rbac/rbac-api/
 weight: 500
 toc: true
 f5-content-type: reference

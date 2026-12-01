@@ -2,6 +2,7 @@
 description: Create a highly available active-active deployment of F5 NGINX Plus on
   AWS in combination with AWS Network Load Balancer (NLB).
 title: Active-Active HA for NGINX Plus on AWS Using AWS Network Load Balancer
+canonical: /nginx/deployment-guides/amazon-web-services/high-availability-network-load-balancer/
 toc: true
 weight: 100
 f5-content-type: how-to

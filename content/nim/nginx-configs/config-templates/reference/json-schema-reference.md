@@ -1,5 +1,6 @@
 ---
 title: JSON Schemas for Dynamic Web Forms
+canonical: /nginx-instance-manager/nginx-configs/config-templates/reference/json-schema-reference/
 description: "Reference for the JSON schemas used by F5 NGINX Instance Manager to define and validate user inputs in the template web form builder."
 weight: 300
 toc: true

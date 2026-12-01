@@ -1,5 +1,6 @@
 ---
 title: Encrypt communication
+canonical: /nginx-agent/configuration/encrypt-communication/
 toc: true
 weight: 200
 f5-product: NGINX Agent

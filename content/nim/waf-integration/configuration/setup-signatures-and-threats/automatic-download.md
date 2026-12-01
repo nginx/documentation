@@ -1,5 +1,6 @@
 ---
 title: Automatically update security packages
+canonical: /nginx-instance-manager/waf-integration/configuration/setup-signatures-and-threats/automatic-download/
 description: Enable automatic updates in F5 NGINX Instance Manager to keep F5 WAF for NGINX packages current.
 toc: true
 weight: 100

@@ -1,6 +1,7 @@
 ---
 description: Deploy NGINX and F5 NGINX Plus as the Docker container.
 title: Deploying NGINX and NGINX Plus with Docker
+canonical: /nginx/admin-guide/installing-nginx/installing-nginx-docker/
 toc: true
 weight: 600
 f5-content-type: how-to

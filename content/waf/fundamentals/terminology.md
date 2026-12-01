@@ -1,5 +1,6 @@
 ---
 title: "Terminology"
+canonical: /waf/fundamentals/terminology/
 weight: 300
 toc: false
 f5-content-type: reference

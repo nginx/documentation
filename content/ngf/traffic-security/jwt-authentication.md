@@ -1,5 +1,6 @@
 ---
 title: Configure JSON Web Token (JWT) authentication
+canonical: /nginx-gateway-fabric/traffic-security/jwt-authentication/
 weight: 600
 toc: true
 f5-content-type: how-to

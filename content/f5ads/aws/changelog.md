@@ -1,5 +1,6 @@
 ---
 title: "Changelog"
+canonical: /app-delivery/aws/changelog/
 description: "Latest updates, new features, and resolved bugs in F5 Application Delivery Service for AWS."
 weight: 1000
 toc: true

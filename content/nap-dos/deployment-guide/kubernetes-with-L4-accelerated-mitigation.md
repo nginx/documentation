@@ -1,5 +1,6 @@
 ---
 title: Kubernetes with L4 accelerated mitigation
+canonical: /nginx-app-protect-dos/deployment-guide/kubernetes-with-l4-accelerated-mitigation/
 description: "Install F5 DoS for NGINX on Kubernetes with L4 accelerated mitigation using eBPF to offload DoS blocking to the Linux kernel."
 keywords: "F5 DoS for NGINX, Kubernetes, L4, eBPF, accelerated mitigation, install, Linux kernel"
 weight: 110

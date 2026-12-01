@@ -1,6 +1,7 @@
 ---
 description: Information about all of the Events collected by NGINX Agent
 title: Events Catalog
+canonical: /nginx-instance-manager/monitoring/catalogs/events/
 toc: true
 weight: 20
 f5-content-type: reference

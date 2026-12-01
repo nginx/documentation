@@ -1,5 +1,6 @@
 ---
 title: "Uninstall F5 WAF for NGINX"
+canonical: /waf/install/uninstall/
 weight: 800
 toc: false
 f5-content-type: how-to

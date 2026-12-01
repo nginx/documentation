@@ -1,5 +1,6 @@
 ---
 title: Use Manifests to install NGINX Gateway Fabric (experimental) with NGINX Open Source
+canonical: /nginx-gateway-fabric/install/manifests/open-source-experimental/
 description: "Install NGINX Gateway Fabric with experimental features using manifests and NGINX Open Source."
 linkTitle: NGINX Open Source (experimental)
 weight: 300

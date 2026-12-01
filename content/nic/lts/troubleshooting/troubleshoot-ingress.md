@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting Ingress resources
+canonical: /nginx-ingress-controller/lts/troubleshooting/troubleshoot-ingress/
 toc: true
 weight: 300
 f5-product: NGINX Ingress Controller

@@ -1,5 +1,6 @@
 ---
 title: Download NGINX Ingress Controller from the F5 Registry
+canonical: /nginx-ingress-controller/install/images/registry-download/
 toc: true
 weight: 100
 f5-content-type: how-to

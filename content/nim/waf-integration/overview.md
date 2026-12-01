@@ -1,6 +1,7 @@
 ---
 description: Learn how to use F5 NGINX Instance Manager to set up and manage F5 WAF for NGINX security policies.
 title: "How WAF policy management works"
+canonical: /nginx-instance-manager/waf-integration/overview/
 toc: true
 weight: 100
 f5-content-type: reference

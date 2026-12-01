@@ -1,6 +1,7 @@
 ---
 description: ''
 title: 'Overview: NGINX Instance Manager REST API'
+canonical: /nginx-instance-manager/fundamentals/api-overview/
 toc: true
 weight: 400
 f5-content-type: reference

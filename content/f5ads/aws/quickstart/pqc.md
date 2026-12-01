@@ -1,5 +1,6 @@
 ---
 title: Enable post-quantum cryptography
+canonical: /app-delivery/aws/quickstart/pqc/
 description: "Configure F5 Application Delivery Service for AWS to use hybrid ML-KEM key exchange or ML-DSA certificates for post-quantum TLS protection."
 weight: 100
 toc: true

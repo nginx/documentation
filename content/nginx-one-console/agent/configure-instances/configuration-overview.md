@@ -1,5 +1,6 @@
 ---
 title: Configuration overview
+canonical: /nginx-one-console/agent/configure-instances/configuration-overview/
 toc: true
 weight: 300
 f5-content-type: how-to

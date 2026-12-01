@@ -1,5 +1,6 @@
 ---
 title: "Data guard"
+canonical: /waf/policies/data-guard/
 weight: 800
 toc: true
 f5-content-type: reference

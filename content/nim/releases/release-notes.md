@@ -1,5 +1,6 @@
 ---
 title: Release notes overview
+canonical: /nginx-instance-manager/releases/release-notes/
 weight: 1
 toc: true
 f5-content-type: reference

@@ -1,6 +1,7 @@
 ---
 description: Understanding how the NGINX Agent collects and reports metrics
 title: 'Overview: NGINX instance metrics'
+canonical: /nginx-instance-manager/monitoring/overview-metrics/
 toc: true
 weight: 100
 f5-content-type: reference

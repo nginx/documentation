@@ -1,5 +1,6 @@
 ---
 title: "Attack signatures"
+canonical: /waf/policies/attack-signatures/
 weight: 500
 toc: true
 f5-content-type: reference

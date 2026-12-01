@@ -1,5 +1,6 @@
 ---
 title: Path matching
+canonical: /nginx-ingress-controller/configuration/path-matching/
 toc: true
 weight: 750
 f5-content-type: reference

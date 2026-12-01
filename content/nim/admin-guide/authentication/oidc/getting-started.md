@@ -1,5 +1,6 @@
 ---
 title: Get started with OIDC
+canonical: /nginx-instance-manager/admin-guide/authentication/oidc/getting-started/
 toc: true
 weight: 1
 f5-content-type: how-to

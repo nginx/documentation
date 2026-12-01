@@ -1,6 +1,7 @@
 ---
 # We use sentence case and present imperative tone
 title: View and edit a Staged Configuration
+canonical: /nginx-one-console/nginx-configs/staged-configs/edit-staged-config/
 # Weights are assigned in increments of 100: determines sorting order
 weight: 200
 # Creates a table of contents and sidebar, useful for large documents

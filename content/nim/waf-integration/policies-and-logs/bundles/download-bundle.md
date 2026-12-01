@@ -1,5 +1,6 @@
 ---
 title: Download a security policy bundle
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/bundles/download-bundle/
 description: Download a compiled F5 WAF for NGINX security bundle from F5 NGINX Instance Manager as a `.tgz` file for reuse or offline deployment.
 toc: true
 weight: 200

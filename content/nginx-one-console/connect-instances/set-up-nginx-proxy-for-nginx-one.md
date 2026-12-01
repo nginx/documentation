@@ -3,6 +3,7 @@ description: ''
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Prepare - Set up NGINX as a proxy
+canonical: /nginx-one-console/connect-instances/set-up-nginx-proxy-for-nginx-one/
 toc: true
 weight: 200
 ---

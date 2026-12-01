@@ -1,5 +1,6 @@
 ---
 title: Publish NGINX configs
+canonical: /nginx-instance-manager/nginx-configs/publish-configs/
 toc: true
 weight: 2
 f5-content-type: tutorial

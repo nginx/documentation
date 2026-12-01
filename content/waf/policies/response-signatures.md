@@ -1,5 +1,6 @@
 ---
 title: Response signatures
+canonical: /waf/policies/response-signatures/
 weight: 1850
 toc: true
 f5-content-type: reference

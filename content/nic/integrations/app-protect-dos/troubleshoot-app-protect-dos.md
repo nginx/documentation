@@ -1,5 +1,6 @@
 ---
 title: Troubleshoot F5 DoS for NGINX
+canonical: /nginx-ingress-controller/integrations/app-protect-dos/troubleshoot-app-protect-dos/
 toc: true
 weight: 400
 f5-content-type: how-to

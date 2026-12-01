@@ -3,6 +3,7 @@ title: Overview
 weight: 50
 toc: true
 url: /nginxaas-azure/getting-started/nginx-configuration/overview/
+canonical: /nginxaas-azure/getting-started/nginx-configuration/overview/
 f5-content-type: concept
 f5-product: NGINXaaS for Azure
 ---

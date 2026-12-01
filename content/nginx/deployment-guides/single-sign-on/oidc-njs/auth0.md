@@ -4,6 +4,7 @@ description: Learn how to enable single sign-on (SSO) with [Auth0](https://auth0
 type:
 - tutorial
 title: Single Sign-On With Auth0 and njs
+canonical: /nginx/deployment-guides/single-sign-on/oidc-njs/auth0/
 toc: false
 weight: 100
 f5-product: NGINX Plus

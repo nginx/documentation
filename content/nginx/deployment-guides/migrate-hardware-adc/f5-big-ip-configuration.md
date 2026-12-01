@@ -2,6 +2,7 @@
 description: Migrate load-balancing configuration from F5 BIG-IP LTM to NGINX Plus,
   using our syntax conversion examples.
 title: Migrating Load Balancer Configuration from F5 BIG-IP LTM to F5 NGINX Plus
+canonical: /nginx/deployment-guides/migrate-hardware-adc/f5-big-ip-configuration/
 toc: true
 weight: 100
 f5-content-type: how-to

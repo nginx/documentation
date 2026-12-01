@@ -1,5 +1,6 @@
 ---
 title: Template resource files
+canonical: /nginx-instance-manager/nginx-configs/config-templates/concepts/template-resources/
 description: "Reference guide for template resource files in F5 NGINX Instance Manager: the Go templates and JSON schemas that define reusable NGINX configuration components."
 weight: 200
 toc: true

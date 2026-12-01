@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting common issues
+canonical: /nginx-ingress-controller/troubleshooting/troubleshoot-common/
 toc: true
 weight: 200
 f5-content-type: how-to

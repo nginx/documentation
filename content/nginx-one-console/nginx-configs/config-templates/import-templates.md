@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Import templates
+canonical: /nginx-one-console/nginx-configs/config-templates/import-templates/
 toc: true
 weight: 100
 ---

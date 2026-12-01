@@ -1,5 +1,6 @@
 ---
 title: Set up basic authentication
+canonical: /nginx-instance-manager/admin-guide/authentication/basic-auth/set-up-basic-authentication/
 description: Learn how to manage user access in F5 NGINX Instance Manager using basic authentication with NGINX as a front-end proxy. This guide covers first-time login, creating additional users, and setting passwords.
 toc: true
 weight: 10

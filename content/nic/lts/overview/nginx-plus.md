@@ -2,6 +2,7 @@
 doctypes:
 - concept
 title: Extensibility with NGINX Plus
+canonical: /nginx-ingress-controller/lts/overview/nginx-plus/
 weight: 300
 f5-product: NGINX Ingress Controller
 f5-content-type: reference

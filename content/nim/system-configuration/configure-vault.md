@@ -1,5 +1,6 @@
 ---
 title: Use Vault for storing secrets
+canonical: /nginx-instance-manager/system-configuration/configure-vault/
 toc: true
 weight: 200
 f5-content-type: tutorial

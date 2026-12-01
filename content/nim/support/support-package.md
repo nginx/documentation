@@ -1,5 +1,6 @@
 ---
 title: Create a support package
+canonical: /nginx-instance-manager/support/support-package/
 toc: true
 weight: 200
 f5-content-type: how-to

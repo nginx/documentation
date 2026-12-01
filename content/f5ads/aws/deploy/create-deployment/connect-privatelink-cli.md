@@ -1,5 +1,6 @@
 ---
 title: Connect to a Private Endpoint deployment using the AWS CLI
+canonical: /app-delivery/aws/deploy/create-deployment/connect-privatelink-cli/
 description: "Use the AWS CLI to connect an F5 Application Delivery Service for AWS deployment to an AWS VPC Endpoint"
 weight: 110
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: Gateway API Inference Extension
+canonical: /nginx-gateway-fabric/how-to/gateway-api-inference-extension/
 description: "Use the Gateway API Inference Extension with NGINX Gateway Fabric to route traffic to self-hosted AI models."
 weight: 800
 toc: true

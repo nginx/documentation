@@ -1,5 +1,6 @@
 ---
 title: Stage NGINX configs
+canonical: /nginx-instance-manager/nginx-configs/stage-configs/
 toc: true
 weight: 1
 f5-content-type: how-to

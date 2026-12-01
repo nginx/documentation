@@ -1,5 +1,6 @@
 ---
 title: Session Persistence
+canonical: /nginx-gateway-fabric/traffic-management/session-persistence/
 description: "Configure session persistence so related client requests reach the same backend pod."
 weight: 1100
 toc: true

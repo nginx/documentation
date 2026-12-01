@@ -6,6 +6,7 @@ f5-content-type: landing-page
 f5-landing-page: true
 f5-product: NGINX Instance Manager
 url: /nginx-instance-manager/waf-integration/configuration/
+canonical: /nginx-instance-manager/waf-integration/configuration/
 f5-summary: >
   Set up F5 WAF for NGINX configuration management in F5 NGINX Instance Manager.
   This section covers installing the WAF compiler, onboarding WAF instances, managing configurations on those instances, and updating attack signatures and threat campaigns.

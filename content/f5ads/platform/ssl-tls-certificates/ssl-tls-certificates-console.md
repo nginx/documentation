@@ -1,5 +1,6 @@
 ---
 title: Add certificates using the Console
+canonical: /app-delivery/platform/ssl-tls-certificates/ssl-tls-certificates-console/
 description: "Add, update, and delete SSL/TLS certificates for F5 Application Delivery Service using the F5 ADS Console."
 weight: 100
 toc: true

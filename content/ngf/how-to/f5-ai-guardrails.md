@@ -1,5 +1,6 @@
 ---
 title: Secure LLM traffic with F5 AI Guardrails
+canonical: /nginx-gateway-fabric/how-to/f5-ai-guardrails/
 description: Deploy F5 AI Guardrails with NGINX Gateway Fabric using PayloadProcessor to inspect and block LLM traffic
 weight: 900
 toc: true

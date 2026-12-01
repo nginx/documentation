@@ -1,5 +1,6 @@
 ---
 title: Manually update security packages
+canonical: /nginx-instance-manager/waf-integration/configuration/setup-signatures-and-threats/manual-update/
 description: Manually download and upload F5 WAF for NGINX security packages to F5 NGINX Instance Manager.
 toc: true
 weight: 200

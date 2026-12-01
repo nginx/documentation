@@ -1,5 +1,6 @@
 ---
 title: Access the NGINX Plus dashboard
+canonical: /nginx-gateway-fabric/monitoring/dashboard/
 description: "Access the NGINX Plus dashboard for real-time NGINX Gateway Fabric metrics."
 weight: 300
 toc: true

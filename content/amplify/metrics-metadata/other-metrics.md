@@ -1,5 +1,6 @@
 ---
 title: Other Metrics
+canonical: /nginx-amplify/metrics-metadata/other-metrics/
 description: Learn about other metrics used by F5 NGINX Amplify
 weight: 40
 toc: true

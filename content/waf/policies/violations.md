@@ -1,5 +1,6 @@
 ---
 title: "Violations"
+canonical: /waf/policies/violations/
 weight: 250
 toc: true
 f5-content-type: reference

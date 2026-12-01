@@ -1,6 +1,7 @@
 ---
 description: Deploy F5 NGINX Instance Manager using an official, F5-maintained rootless Docker image and Docker Compose.
 title: Deploy rootless using Docker Compose
+canonical: /nginx-instance-manager/deploy/docker/deploy-nim-rootless-docker-compose/
 toc: true
 weight: 150
 f5-content-type: how-to

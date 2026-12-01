@@ -2,6 +2,7 @@
 description: Verify compliance with [FIPS 140-2](https://csrc.nist.gov/publications/detail/fips/140/2/final)
   security requirements for cryptographic modules.
 title: FIPS Status Check
+canonical: /nginx/admin-guide/dynamic-modules/fips/
 toc: true
 weight: 100
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: Get started
+canonical: /nginx-one-console/getting-started/
 toc: true
 weight: 100
 f5-content-type: how-to

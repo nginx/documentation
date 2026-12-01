@@ -2,6 +2,7 @@
 description: Cache both static and dynamic content from your proxied web and application
   servers, to speed delivery to clients and reduce the load on the servers.
 title: NGINX Content Caching
+canonical: /nginx/admin-guide/content-cache/content-caching/
 toc: true
 weight: 100
 f5-content-type: how-to

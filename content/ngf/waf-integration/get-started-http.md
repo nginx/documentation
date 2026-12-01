@@ -1,5 +1,6 @@
 ---
 title: Get started with F5 WAF for NGINX (HTTP)
+canonical: /nginx-gateway-fabric/waf-integration/get-started-http/
 weight: 200
 toc: true
 f5-content-type: how-to

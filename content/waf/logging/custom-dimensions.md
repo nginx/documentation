@@ -1,5 +1,6 @@
 ---
 title: Custom dimensions for log entries
+canonical: /waf/logging/custom-dimensions/
 toc: false
 weight: 200
 f5-content-type: reference

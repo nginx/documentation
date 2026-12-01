@@ -1,5 +1,6 @@
 ---
 title: Container support and troubleshooting
+canonical: /nginx-agent/installation-upgrade/container-environments/docker-support/
 toc: true
 weight: 200
 f5-content-type: reference

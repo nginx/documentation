@@ -1,5 +1,6 @@
 ---
 title: Install NGINX Gateway Fabric on OpenShift
+canonical: /nginx-gateway-fabric/install/openshift/
 description: Deploy F5 NGINX Gateway Fabric on Red Hat OpenShift through OperatorHub and configure it using the NginxGatewayFabric custom resource.
 weight: 400
 toc: true

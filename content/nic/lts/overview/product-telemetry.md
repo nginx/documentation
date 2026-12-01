@@ -1,5 +1,6 @@
 ---
 title: Product telemetry
+canonical: /nginx-ingress-controller/lts/overview/product-telemetry/
 toc: true
 weight: 500
 f5-product: NGINX Ingress Controller

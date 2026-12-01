@@ -1,5 +1,6 @@
 ---
 title: Configure tracing
+canonical: /nginx-gateway-fabric/monitoring/tracing/
 description: "Enable OpenTelemetry tracing on HTTPRoutes in NGINX Gateway Fabric with the Collector and Jaeger."
 weight: 100
 toc: true

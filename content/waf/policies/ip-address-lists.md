@@ -1,5 +1,6 @@
 ---
 title: IP address lists
+canonical: /waf/policies/ip-address-lists/
 weight: 1500
 toc: true
 f5-content-type: reference

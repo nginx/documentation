@@ -1,5 +1,6 @@
 ---
 title: Configure basic authentication
+canonical: /nginx-gateway-fabric/traffic-security/basic-authentication/
 description: "Configure HTTP basic authentication with the AuthenticationFilter CRD in NGINX Gateway Fabric."
 weight: 400
 toc: true

@@ -2,6 +2,7 @@
 description: This page describes how to trigger the automatic collection of data required
   to troubleshoot issues in a NGINX or F5 NGINX Plus deployment.
 title: NGINX Diagnostic Package
+canonical: /nginx/admin-guide/monitoring/diagnostic-package/
 toc: true
 weight: 400
 f5-content-type: how-to

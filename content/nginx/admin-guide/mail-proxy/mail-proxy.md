@@ -2,6 +2,7 @@
 description: Simplify your email service and improve its performance with NGINX or
   F5 NGINX Plus as a proxy for the IMAP, POP3, and SMTP protocols
 title: Configure NGINX as a Mail Proxy Server
+canonical: /nginx/admin-guide/mail-proxy/mail-proxy/
 toc: true
 weight: 100
 f5-content-type: how-to

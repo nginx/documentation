@@ -1,5 +1,6 @@
 ---
 title: Deploy using the Terraform provider
+canonical: /app-delivery/aws/deploy/create-deployment/deploy-terraform/
 description: "Create an F5 Application Delivery Service for AWS deployment using the Terraform provider."
 weight: 200
 toc: true

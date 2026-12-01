@@ -1,5 +1,6 @@
 ---
 title: Override rules
+canonical: /waf/policies/override-rules/
 weight: 1800
 toc: true
 f5-content-type: reference

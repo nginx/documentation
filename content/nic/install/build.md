@@ -1,5 +1,6 @@
 ---
 title: Build NGINX Ingress Controller
+canonical: /nginx-ingress-controller/install/build/
 toc: true
 weight: 700
 f5-content-type: how-to

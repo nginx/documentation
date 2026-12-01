@@ -1,5 +1,6 @@
 ---
 title: Community and contribution
+canonical: /nginx-one-console/agent/community/
 toc: true
 weight: 600
 f5-content-type: reference

@@ -1,5 +1,6 @@
 ---
 title: Explore configurations with Config Explorer
+canonical: /nginx-one-console/nginx-configs/explore-configurations/
 description: "Use Config Explorer to browse and search your NGINX configurations as an interactive node graph."
 f5-product: NGINX One Console
 f5-content-type: how-to

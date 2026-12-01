@@ -1,5 +1,6 @@
 ---
 title: "Brute force attack preventions"
+canonical: /waf/policies/brute-force-attacks/
 weight: 600
 toc: true
 f5-content-type: reference

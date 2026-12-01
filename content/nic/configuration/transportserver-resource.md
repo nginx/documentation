@@ -1,5 +1,6 @@
 ---
 title: TransportServer resources
+canonical: /nginx-ingress-controller/configuration/transportserver-resource/
 toc: true
 weight: 600
 f5-content-type : reference

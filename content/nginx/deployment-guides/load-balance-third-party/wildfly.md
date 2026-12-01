@@ -2,6 +2,7 @@
 description: Load balance Wildfly (JBoss) application servers with NGINX Open Source
   or the advanced features in F5 NGINX Plus, following our step-by-step setup instructions.
 title: Load Balancing Wildfly and JBoss Application Servers with NGINX Open Source
+canonical: /nginx/deployment-guides/load-balance-third-party/wildfly/
   and NGINX Plus
 toc: true
 weight: 100

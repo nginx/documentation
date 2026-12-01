@@ -2,6 +2,7 @@
 title: F5 NGINX Instance Manager
 description: Track and control NGINX Open Source and NGINX Plus instances.
 url: /nginx-instance-manager/
+canonical: /nginx-instance-manager/
 f5-landing-page: true
 cascade:
   logo: "NGINX-Instance-Manager-product-icon.svg"

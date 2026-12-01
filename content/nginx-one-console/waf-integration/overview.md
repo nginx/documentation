@@ -1,6 +1,7 @@
 ---
 # We use sentence case and present imperative tone
 title: "F5 WAF for NGINX integration overview"
+canonical: /nginx-one-console/waf-integration/overview/
 # Weights are assigned in increments of 100: determines sorting order
 weight: 100
 # Creates a table of contents and sidebar, useful for large documents

@@ -1,5 +1,6 @@
 ---
 title: Configure OpenID Connect (OIDC) authentication
+canonical: /nginx-gateway-fabric/traffic-security/oidc-authentication/
 weight: 500
 toc: true
 f5-content-type: how-to

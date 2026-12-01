@@ -4,6 +4,7 @@ weight: 1
 f5-content-type: landing-page
 f5-landing-page: true
 url: /solutions/about-subscription-licenses/
+canonical: /solutions/about-subscription-licenses/
 ---
 
 ## Overview

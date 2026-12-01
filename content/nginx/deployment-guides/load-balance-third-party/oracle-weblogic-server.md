@@ -1,5 +1,6 @@
 ---
 title: Load Balancing Oracle WebLogic Server with NGINX Open Source and NGINX Plus
+canonical: /nginx/deployment-guides/load-balance-third-party/oracle-weblogic-server/
 description: Load balance Oracle WebLogic Servers with NGINX Open Source and the advanced
   features in F5 NGINX Plus, following our step-by-step setup instructions.
 toc: true

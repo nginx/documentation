@@ -3,6 +3,7 @@ title: Migrate to new plans
 weight: 100
 toc: true
 url: /nginxaas-azure/billing/change-plan/migrate-between-plans/
+canonical: /nginxaas-azure/billing/change-plan/migrate-between-plans/
 type:
 - how-to
 ---

@@ -3,6 +3,7 @@ title: Assign Managed Identities
 weight: 300
 toc: true
 url: /nginxaas-azure/getting-started/managed-identity-portal/
+canonical: /nginxaas-azure/getting-started/managed-identity-portal/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

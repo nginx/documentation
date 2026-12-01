@@ -2,6 +2,7 @@
 description: This module adds [SPNEGO](https://tools.ietf.org/html/rfc4178) support
   to F5 NGINX Plus. Currently, only Kerberos authentication via GSSAPI is supported.
 title: SPNEGO
+canonical: /nginx/admin-guide/dynamic-modules/spnego/
 toc: true
 weight: 100
 f5-content-type: how-to

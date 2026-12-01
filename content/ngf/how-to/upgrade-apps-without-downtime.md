@@ -1,5 +1,6 @@
 ---
 title: Upgrade applications without downtime
+canonical: /nginx-gateway-fabric/how-to/upgrade-apps-without-downtime/
 description: "Upgrade Kubernetes applications without downtime using NGINX Gateway Fabric routing."
 weight: 600
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: Custom annotations
+canonical: /nginx-ingress-controller/configuration/ingress-resources/custom-annotations/
 toc: true
 weight: 300
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: NGINX Amplify Metrics and Metadata
+canonical: /nginx-amplify/faq/metrics-and-metadata/
 description: Questions about F5 NGINX Amplify's Metrics and Metadata
 weight: 40
 toc: true

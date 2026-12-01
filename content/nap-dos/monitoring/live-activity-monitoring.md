@@ -1,6 +1,7 @@
 ---
 description: Learn about the F5 DoS for NGINX Live Activity Monitoring.
 title: Live Activity Monitoring
+canonical: /nginx-app-protect-dos/monitoring/live-activity-monitoring/
 toc: true
 weight: 140
 f5-content-type: how-to

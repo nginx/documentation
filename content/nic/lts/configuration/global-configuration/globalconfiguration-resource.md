@@ -1,5 +1,6 @@
 ---
 title: GlobalConfiguration resource
+canonical: /nginx-ingress-controller/lts/configuration/global-configuration/globalconfiguration-resource/
 toc: true
 weight: 200
 f5-content-type: reference

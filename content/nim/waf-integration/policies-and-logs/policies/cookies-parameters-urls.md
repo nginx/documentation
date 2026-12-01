@@ -1,5 +1,6 @@
 ---
 title: Add cookies, parameters, and URLs
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/policies/cookies-parameters-urls/
 description: Configure cookie, parameter, and URL protections in your F5 WAF for NGINX policies using F5 NGINX Instance Manager.
 toc: true
 weight: 500

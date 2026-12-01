@@ -1,5 +1,6 @@
 ---
 title: "Allowed methods"
+canonical: /waf/policies/allowed-methods/
 weight: 400
 toc: true
 f5-content-type: reference

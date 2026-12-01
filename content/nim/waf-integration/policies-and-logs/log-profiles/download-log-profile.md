@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX Instance Manager
 title: Download log profile bundles (REST API)
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/log-profiles/download-log-profile/
 description: "Download a compiled F5 WAF for NGINX security log profile bundle from F5 NGINX Instance Manager using the REST API."
 weight: 500
 toc: true

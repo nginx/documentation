@@ -1,5 +1,6 @@
 ---
 title: "Configure NGINX features with F5 WAF"
+canonical: /waf/configure/nginx-features/
 weight: 700
 toc: true
 f5-content-type: reference

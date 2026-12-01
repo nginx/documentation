@@ -2,6 +2,7 @@
 description: Troubleshoot problems and track down bugs in an NGINX or F5 NGINX Plus
   deployment, with the debugging binary, debug logging, and core dumps.
 title: Debugging NGINX
+canonical: /nginx/admin-guide/monitoring/debugging/
 toc: true
 weight: 300
 f5-content-type: how-to

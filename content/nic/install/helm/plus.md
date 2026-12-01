@@ -1,5 +1,6 @@
 ---
 title: Use Helm to Install NGINX Ingress Controller with NGINX Plus
+canonical: /nginx-ingress-controller/install/helm/plus/
 linkTitle: NGINX Plus
 toc: true
 weight: 200

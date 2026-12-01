@@ -1,5 +1,6 @@
 ---
 title: Get help
+canonical: /app-delivery/support/
 description: "How to contact F5 support for help with F5 Application Delivery Service."
 weight: 9999
 toc: false

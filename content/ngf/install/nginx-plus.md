@@ -1,5 +1,6 @@
 ---
 title: Install NGINX Gateway Fabric with NGINX Plus
+canonical: /nginx-gateway-fabric/install/nginx-plus/
 description: "Install NGINX Gateway Fabric with NGINX Plus using a JWT for image pull and runtime."
 weight: 300
 toc: true

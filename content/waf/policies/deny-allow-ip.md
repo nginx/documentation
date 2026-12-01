@@ -1,5 +1,6 @@
 ---
 title: "Deny and Allow IP lists"
+canonical: /waf/policies/deny-allow-ip/
 weight: 900
 toc: true
 f5-content-type: reference

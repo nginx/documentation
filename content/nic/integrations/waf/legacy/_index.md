@@ -1,6 +1,7 @@
 ---
 title: Legacy integration
 url: /nginx-ingress-controller/integrations/waf/legacy/
+canonical: /nginx-ingress-controller/integrations/waf/legacy/
 description: Integrate F5 WAF for NGINX inside the NGINX Ingress Controller container. Formerly F5 WAF for NGINX v4. Supported, but not recommended for new deployments.
 weight: 300
 menu:

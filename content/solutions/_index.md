@@ -1,6 +1,7 @@
 ---
 title: Subscription licensing & solutions
 url: /solutions/
+canonical: /solutions/
 toc: true
 weight: 1
 f5-content-type: landing-page

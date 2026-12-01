@@ -1,5 +1,6 @@
 ---
 title: About NGINX config templates
+canonical: /nginx-instance-manager/nginx-configs/config-templates/concepts/config-templates/
 description: "Learn how F5 NGINX Instance Manager uses Go templating and JSON schemas to create an abstraction layer for standardizing NGINX configurations across instances."
 weight: 100
 toc: true

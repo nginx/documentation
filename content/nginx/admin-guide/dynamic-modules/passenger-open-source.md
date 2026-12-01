@@ -3,6 +3,7 @@ description: Deploy and administer applications written in Node.js, Python, and 
   with the Passenger Open Source dynamic module from Phusion, supported by NGINX,
   Inc.
 title: Phusion Passenger Open Source
+canonical: /nginx/admin-guide/dynamic-modules/passenger-open-source/
 toc: true
 weight: 100
 f5-content-type: how-to

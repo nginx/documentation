@@ -1,5 +1,6 @@
 ---
 title: Run the NGINX Agent in a container
+canonical: /nginx-one-console/agent/containers/run-agent-container/
 weight: 100
 toc: true
 f5-content-type: how-to

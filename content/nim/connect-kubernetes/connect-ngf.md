@@ -1,5 +1,6 @@
 ---
 title: Connect NGINX Gateway Fabric to NGINX Instance Manager
+canonical: /nginx-instance-manager/connect-kubernetes/connect-ngf/
 weight: 100
 toc: true
 f5-content-type: how-to

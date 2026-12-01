@@ -1,6 +1,7 @@
 ---
 description: ''
 title: Encrypted-Session
+canonical: /nginx/admin-guide/dynamic-modules/encrypted-session/
 toc: true
 weight: 100
 f5-content-type: how-to

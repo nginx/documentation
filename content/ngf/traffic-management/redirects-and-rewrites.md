@@ -1,5 +1,6 @@
 ---
 title: HTTP redirects and rewrites
+canonical: /nginx-gateway-fabric/traffic-management/redirects-and-rewrites/
 description: "Redirect or rewrite HTTP traffic using NGINX Gateway Fabric routes and filters."
 weight: 400
 toc: true

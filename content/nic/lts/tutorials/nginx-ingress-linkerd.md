@@ -1,5 +1,6 @@
 ---
 title: NGINX Ingress Controller LTS and Linkerd
+canonical: /nginx-ingress-controller/lts/tutorials/nginx-ingress-linkerd/
 toc: true
 weight: 1800
 f5-content-type: how-to

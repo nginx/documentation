@@ -1,5 +1,6 @@
 ---
 title: F5 DoS for NGINX 4.13
+canonical: /nginx-app-protect-dos/releases/about-4.13/
 description: "Release notes for F5 DoS for NGINX 4.13, which adds support for NGINX Plus PLS.37.0.9.1 LTS and includes bug fixes."
 f5-keywords: "F5 DoS for NGINX, release notes, 4.13, NGINX Plus PLS.37.0.9.1 LTS"
 toc: true

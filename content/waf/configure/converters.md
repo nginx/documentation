@@ -1,5 +1,6 @@
 ---
 title: "Build and use the converter tools"
+canonical: /waf/configure/converters/
 weight: 300
 toc: true
 f5-content-type: how-to

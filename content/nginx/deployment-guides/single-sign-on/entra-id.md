@@ -1,5 +1,6 @@
 ---
 title: Single Sign-On with Microsoft Entra ID
+canonical: /nginx/deployment-guides/single-sign-on/entra-id/
 description: Enable OpenID Connect-based single sign-on (SSO) for applications proxied by NGINX Plus, using Microsoft Entra ID (formerly Azure Active Directory) as the identity provider (IdP).
 toc: true
 weight: 400

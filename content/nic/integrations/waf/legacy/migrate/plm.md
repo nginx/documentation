@@ -1,5 +1,6 @@
 ---
 title: Migrate from in-pod compilation to Policy Lifecycle Management
+canonical: /nginx-ingress-controller/integrations/waf/legacy/migrate/plm/
 linkTitle: "From in-pod compilation"
 description: Move an NGINX Ingress Controller deployment from the legacy F5 WAF for NGINX integration with in-pod compilation to the current F5 WAF for NGINX integration with Policy Lifecycle Management (PLM).
 weight: 100

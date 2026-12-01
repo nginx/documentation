@@ -1,5 +1,6 @@
 ---
 title: Enable Usage Reporting
+canonical: /nginx-ingress-controller/usage-reporting/
 toc: true
 weight: 1800
 noindex: true

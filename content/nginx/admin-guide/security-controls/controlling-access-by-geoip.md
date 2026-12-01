@@ -2,6 +2,7 @@
 description: Control access or forward traffic to different upstream servers based
   on the client's geographical location, using the GeoIP2 dynamic module.
 title: Restricting Access by Geographical Location
+canonical: /nginx/admin-guide/security-controls/controlling-access-by-geoip/
 toc: true
 weight: 800
 f5-content-type: how-to

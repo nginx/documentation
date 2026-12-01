@@ -1,6 +1,7 @@
 ---
 # We use sentence case and present imperative tone
 title: "Check the health of NGINX Instance Manager"
+canonical: /nginx-instance-manager/admin-guide/health-check/
 linkTitle: "Perform a system health check"
 # Weights are assigned in increments of 100: determines sorting order
 weight: 800

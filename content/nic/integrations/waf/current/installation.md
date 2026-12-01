@@ -1,5 +1,6 @@
 ---
 title: Build NGINX Ingress Controller for the current F5 WAF for NGINX integration
+canonical: /nginx-ingress-controller/integrations/waf/current/installation/
 linkTitle: "Build the image"
 description: Build an NGINX Ingress Controller image with F5 WAF for NGINX, then deploy it with Helm or manifests.
 weight: 100

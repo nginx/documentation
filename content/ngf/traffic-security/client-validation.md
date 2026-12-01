@@ -1,5 +1,6 @@
 ---
 title: Securing frontend client traffic using mutual TLS
+canonical: /nginx-gateway-fabric/traffic-security/client-validation/
 description: "Configure mutual TLS so NGINX Gateway Fabric validates client certificates on HTTPS listeners."
 weight: 200
 toc: true

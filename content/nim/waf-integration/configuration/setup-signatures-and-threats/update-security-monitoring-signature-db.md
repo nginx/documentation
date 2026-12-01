@@ -1,5 +1,6 @@
 ---
 title: Update Security Monitoring attack signature database
+canonical: /nginx-instance-manager/waf-integration/configuration/setup-signatures-and-threats/update-security-monitoring-signature-db/
 description: Keep your Security Monitoring dashboards accurate by updating the attack signature database in F5 NGINX Instance Manager.
 toc: true
 weight: 300

@@ -1,5 +1,6 @@
 ---
 title: Set up compiler resource pruning
+canonical: /nginx-instance-manager/waf-integration/configuration/compiler-resource-pruning/
 description: Automatically remove unused compiled security resources in F5 NGINX Instance Manager to keep your system clean and efficient.
 toc: true
 weight: 300

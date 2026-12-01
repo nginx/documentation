@@ -1,5 +1,6 @@
 ---
 title: High availability with keepalived
+canonical: /nginx-instance-manager/system-configuration/configure-high-availability/
 weight: 3
 toc: true
 f5-content-type: how-to

@@ -2,6 +2,7 @@
 description: Secure TCP traffic between NGINX or F5 F5 NGINX Plus and upstream servers,
   using SSL/TLS encryption.
 title: Securing TCP Traffic to Upstream Servers
+canonical: /nginx/admin-guide/security-controls/securing-tcp-traffic-upstream/
 toc: true
 weight: 1000
 f5-content-type: how-to

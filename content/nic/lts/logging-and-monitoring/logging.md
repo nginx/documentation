@@ -1,5 +1,6 @@
 ---
 title: Logs available from NGINX Ingress Controller LTS
+canonical: /nginx-ingress-controller/lts/logging-and-monitoring/logging/
 toc: true
 weight: 100
 f5-content-type: reference

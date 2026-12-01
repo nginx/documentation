@@ -1,5 +1,6 @@
 ---
 title: Install the WAF compiler
+canonical: /nginx-instance-manager/waf-integration/configuration/install-waf-compiler/install/
 description: Install the WAF compiler on the F5 NGINX Instance Manager host to precompile security configurations for F5 WAF for NGINX.
 toc: true
 weight: 100

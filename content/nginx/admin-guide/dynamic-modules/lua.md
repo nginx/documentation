@@ -1,6 +1,7 @@
 ---
 description: ''
 title: Lua
+canonical: /nginx/admin-guide/dynamic-modules/lua/
 toc: true
 weight: 100
 f5-content-type: how-to

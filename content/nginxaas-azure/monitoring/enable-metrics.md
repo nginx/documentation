@@ -3,6 +3,7 @@ title: Enable metrics
 weight: 200
 toc: true
 url: /nginxaas-azure/monitoring/enable-metrics/
+canonical: /nginxaas-azure/monitoring/enable-metrics/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

@@ -2,6 +2,7 @@
 description: License information for open source components included in the NGINX
   Plus software.
 title: Open Source Components
+canonical: /nginx/open-source-components/
 toc: true
 weight: 500
 f5-content-type: reference

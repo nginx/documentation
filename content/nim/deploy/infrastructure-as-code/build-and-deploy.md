@@ -1,5 +1,6 @@
 ---
 title: Build and deploy images
+canonical: /nginx-instance-manager/deploy/infrastructure-as-code/build-and-deploy/
 toc: true
 weight: 300
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: Create or upload using Terraform
+canonical: /app-delivery/google/deploy/nginx-configuration/nginx-configuration-terraform/
 description: "Create, upload, and update NGINX configurations for F5 Application Delivery Service for Google Cloud using Terraform."
 weight: 200
 toc: true

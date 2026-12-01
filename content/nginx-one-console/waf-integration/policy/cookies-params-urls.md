@@ -1,5 +1,6 @@
 ---
 title: "Add cookies, parameters and URLs"
+canonical: /nginx-one-console/waf-integration/policy/cookies-params-urls/
 weight: 400
 toc: true
 f5-content-type: how-to

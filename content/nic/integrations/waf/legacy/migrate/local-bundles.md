@@ -1,5 +1,6 @@
 ---
 title: Migrate local bundles to the current integration
+canonical: /nginx-ingress-controller/integrations/waf/legacy/migrate/local-bundles/
 linkTitle: "From local bundles"
 description: Move an NGINX Ingress Controller deployment that uses local policy bundles from the legacy F5 WAF for NGINX integration to the current integration.
 weight: 200

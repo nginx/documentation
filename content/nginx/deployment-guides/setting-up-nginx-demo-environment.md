@@ -2,6 +2,7 @@
 description: Configure NGINX Open Source as a web server and F5 NGINX Plus as a load
   balancer, as required for the sample deployments in NGINX deployment guides.
 title: Setting up an NGINX demo environment
+canonical: /nginx/deployment-guides/setting-up-nginx-demo-environment/
 toc: true
 weight: 100
 f5-content-type: how-to

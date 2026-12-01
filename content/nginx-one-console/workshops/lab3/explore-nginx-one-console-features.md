@@ -1,5 +1,6 @@
 ---
 title: "Lab 3: Explore NGINX One Console features"
+canonical: /nginx-one-console/workshops/lab3/explore-nginx-one-console-features/
 weight: 300
 toc: true
 f5-content-type: tutorial

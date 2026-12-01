@@ -1,5 +1,6 @@
 ---
 title: Run multiple NGINX Ingress Controllers
+canonical: /nginx-ingress-controller/install/multiple-controllers/
 toc: true
 weight: 800
 f5-content-type: how-to

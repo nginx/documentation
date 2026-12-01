@@ -3,6 +3,7 @@ description: Enable OpenID Connect-based single-sign for applications proxied by
   Plus, using Keycloak as the identity provider (IdP).
 f5-content-type: how-to
 title: Single Sign-On with Keycloak and njs
+canonical: /nginx/deployment-guides/single-sign-on/oidc-njs/keycloak/
 toc: false
 weight: 100
 f5-product: NGINX Plus

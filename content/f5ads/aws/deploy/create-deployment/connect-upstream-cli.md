@@ -1,5 +1,6 @@
 ---
 title: Connect upstream applications using the AWS CLI
+canonical: /app-delivery/aws/deploy/create-deployment/connect-upstream-cli/
 description: "Use the AWS CLI to create a VPC peering connection so an F5 Application Delivery Service for AWS deployment can reach applications in your upstream VPC."
 weight: 120
 toc: true

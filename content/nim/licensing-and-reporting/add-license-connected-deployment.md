@@ -1,5 +1,6 @@
 ---
 title: Add a license (connected)
+canonical: /nginx-instance-manager/licensing-and-reporting/add-license-connected-deployment/
 description: "Download a JWT license from MyF5 and apply it to F5 NGINX Instance Manager in a connected (internet-accessible) environment."
 toc: true
 weight: 10

@@ -2,6 +2,7 @@
 description: Configure highly available F5 NGINX Plus load balancing of application
   instances, in an all-active deployment on the Google Cloud Platform.
 title: All-Active HA for NGINX Plus on the Google Cloud Platform
+canonical: /nginx/deployment-guides/google-cloud-platform/high-availability-all-active/
 toc: true
 weight: 100
 f5-content-type: how-to

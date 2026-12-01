@@ -1,6 +1,7 @@
 ---
 # We use sentence case and present imperative tone
 title: "Integrate Kubernetes control planes"
+canonical: /nginx-one-console/k8s/overview/
 # Weights are assigned in increments of 100: determines sorting order
 weight: 100
 # Creates a table of contents and sidebar, useful for large documents

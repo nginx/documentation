@@ -1,5 +1,6 @@
 ---
 title: "Update F5 WAF for NGINX signatures"
+canonical: /waf/install/update-signatures/
 weight: 600
 toc: false
 f5-content-type: how-to

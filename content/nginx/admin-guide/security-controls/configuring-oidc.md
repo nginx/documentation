@@ -3,6 +3,7 @@ description: Enable OpenID Connect-based single sign-on (SSO) for applications p
 type:
 - task
 title: Single Sign-On with OpenID Connect and Identity Providers
+canonical: /nginx/admin-guide/security-controls/configuring-oidc/
 toc: true
 weight: 550
 f5-product: NGINX Plus

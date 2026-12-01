@@ -4,6 +4,7 @@ title: F5 NGINX Plus
 weight: 100
 f5-subtitle: Optimize, secure, and scale your modern apps
 url: /nginx/
+canonical: /nginx/
 f5-landing-page: true
 cascade:
   logo: NGINX-Plus-product-icon.svg

@@ -3,6 +3,7 @@ title: Deploy using the Azure CLI
 weight: 200
 toc: true
 url: /nginxaas-azure/getting-started/create-deployment/deploy-azure-cli/
+canonical: /nginxaas-azure/getting-started/create-deployment/deploy-azure-cli/
 f5-content-type: how-to
 f5-review-priority: high
 f5-product: NGINXaaS for Azure

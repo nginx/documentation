@@ -1,5 +1,6 @@
 ---
 title: NGINX Instance Manager dashboard
+canonical: /nginx-instance-manager/fundamentals/dashboard-overview/
 toc: true
 weight: 300
 f5-content-type: reference

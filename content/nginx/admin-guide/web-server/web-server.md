@@ -2,6 +2,7 @@
 description: Configure NGINX and F5 NGINX Plus as a web server, with support for virtual
   server multi-tenancy, URI and response rewriting, variables, and error handling.
 title: Configuring NGINX and NGINX Plus as a Web Server
+canonical: /nginx/admin-guide/web-server/web-server/
 toc: true
 weight: 100
 f5-content-type: how-to

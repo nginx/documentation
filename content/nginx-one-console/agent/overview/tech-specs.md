@@ -1,5 +1,6 @@
 ---
 title: Technical Specifications
+canonical: /nginx-one-console/agent/overview/tech-specs/
 toc: false
 weight: 200
 f5-content-type: reference

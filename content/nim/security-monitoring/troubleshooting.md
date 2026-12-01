@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting
+canonical: /nginx-instance-manager/security-monitoring/troubleshooting/
 weight: 500
 toc: true
 f5-content-type: reference

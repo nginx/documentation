@@ -1,5 +1,6 @@
 ---
 title: Add certificates using Terraform
+canonical: /app-delivery/aws/deploy/ssl-tls-certificates/ssl-tls-certificates-terraform/
 description: "Upload SSL/TLS certificates and private keys for F5 Application Delivery Service for AWS using Terraform."
 weight: 200
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: Deploy NGINX Plus in a container (data plane)
+canonical: /nginx-instance-manager/deploy/docker/deploy-nginx-plus-and-agent-docker/
 toc: true
 weight: 200
 f5-content-type: how-to

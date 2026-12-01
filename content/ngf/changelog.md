@@ -1,5 +1,6 @@
 ---
 title: Changelog
+canonical: /nginx-gateway-fabric/changelog/
 description: "Review release notes and version history for NGINX Gateway Fabric."
 toc: true
 weight: 900

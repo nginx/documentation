@@ -1,6 +1,7 @@
 ---
 description: Learn about the F5 DoS for NGINX Operation Log.
 title: Operation Log
+canonical: /nginx-app-protect-dos/monitoring/operation-log/
 toc: true
 weight: 180
 f5-content-type: how-to

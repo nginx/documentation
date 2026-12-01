@@ -1,5 +1,6 @@
 ---
 title: Proxy Buffer Configuration Auto-Adjustment
+canonical: /nginx-ingress-controller/lts/configuration/proxy-buffers-configuration/
 toc: true
 weight: 850
 f5-product: NGINX Ingress Controller

@@ -3,6 +3,7 @@ description: ''
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Prepare - Create and manage data plane keys
+canonical: /nginx-one-console/connect-instances/create-manage-data-plane-keys/
 toc: true
 weight: 100
 ---

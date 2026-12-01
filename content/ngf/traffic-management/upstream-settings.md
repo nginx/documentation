@@ -1,5 +1,6 @@
 ---
 title: Upstream Settings Policy API
+canonical: /nginx-gateway-fabric/traffic-management/upstream-settings/
 description: "Use UpstreamSettingsPolicy to configure load balancing, zone size, and keepalives between NGINX and upstreams."
 weight: 1000
 toc: true

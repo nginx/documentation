@@ -1,5 +1,6 @@
 ---
 title: Gateway architecture
+canonical: /nginx-gateway-fabric/overview/gateway-architecture/
 description: "Learn the architecture and design principles of NGINX Gateway Fabric."
 weight: 100
 toc: true

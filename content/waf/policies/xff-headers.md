@@ -1,5 +1,6 @@
 ---
 title: "XFF trusted headers"
+canonical: /waf/policies/xff-headers/
 weight: 2200
 toc: true
 f5-content-type: reference

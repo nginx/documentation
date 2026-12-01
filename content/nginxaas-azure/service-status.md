@@ -3,6 +3,7 @@ title: Service status
 weight: 710
 toc: true
 url: /nginxaas-azure/service-status/
+canonical: /nginxaas-azure/service-status/
 f5-content-type: reference
 f5-product: NGINXaaS for Azure
 ---

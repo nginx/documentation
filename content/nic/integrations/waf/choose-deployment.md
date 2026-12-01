@@ -1,5 +1,6 @@
 ---
 title: Choose an F5 WAF for NGINX deployment
+canonical: /nginx-ingress-controller/integrations/waf/choose-deployment/
 linkTitle: "Choose a deployment"
 description: "Compare the two ways NGINX Ingress Controller integrates F5 WAF for NGINX, the policy-management methods, and how to check which integration you run."
 weight: 100

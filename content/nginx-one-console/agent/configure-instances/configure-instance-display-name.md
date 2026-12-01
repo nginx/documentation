@@ -1,5 +1,6 @@
 ---
   title: Assign a display name to an instance
+  canonical: /nginx-one-console/agent/configure-instances/configure-instance-display-name/
   description: "Set a custom display name for an NGINX instance in NGINX One Console using the NGINX Agent display-name
   label."
   toc: true

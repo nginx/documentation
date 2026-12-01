@@ -1,5 +1,6 @@
 ---
 title: F5 DoS for NGINX 4.12
+canonical: /nginx-app-protect-dos/releases/about-4.12/
 description: "Release notes for F5 DoS for NGINX 4.12, which adds support for NGINX Plus R37.2 and removes Debian 11 support."
 f5-keywords: "F5 DoS for NGINX, release notes, 4.12, NGINX Plus R37.2, Debian 11"
 toc: true

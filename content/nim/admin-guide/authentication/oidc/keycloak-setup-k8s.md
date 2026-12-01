@@ -1,5 +1,6 @@
 ---
 title: 'Keycloak: Set up OIDC authentication on Kubernetes cluster'
+canonical: /nginx-instance-manager/admin-guide/authentication/oidc/keycloak-setup-k8s/
 toc: true
 weight: 450
 f5-content-type: tutorial

@@ -2,6 +2,7 @@
 description: This article explains how to control authentication of your web resources
   using JWT authentication.
 title: Setting up JWT Authentication
+canonical: /nginx/admin-guide/security-controls/configuring-jwt-authentication/
 toc: true
 weight: 500
 f5-content-type: how-to

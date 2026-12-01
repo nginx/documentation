@@ -2,6 +2,7 @@
 description: This chapter describes how to configure different types of health checks
   for UDP servers in a load‑balanced upstream server group.
 title: UDP Health Checks
+canonical: /nginx/admin-guide/load-balancer/udp-health-check/
 toc: true
 weight: 500
 f5-content-type: how-to

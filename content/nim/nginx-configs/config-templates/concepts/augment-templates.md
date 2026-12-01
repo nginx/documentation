@@ -1,5 +1,6 @@
 ---
 title: Augment templates
+canonical: /nginx-instance-manager/nginx-configs/config-templates/concepts/augment-templates/
 description: "Customize NGINX configurations in F5 NGINX Instance Manager beyond the base template using augment templates to add settings for specific instances or groups."
 weight: 120
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: Open source components
+canonical: /ossc/
 f5-content-type: reference
 nollms: true
 ---

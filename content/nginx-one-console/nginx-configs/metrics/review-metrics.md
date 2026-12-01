@@ -1,6 +1,7 @@
 ---
 # We use sentence case and present imperative tone
 title: "Review metrics on the NGINX One dashboard"
+canonical: /nginx-one-console/nginx-configs/metrics/review-metrics/
 # Weights are assigned in increments of 100: determines sorting order
 weight: i00
 # Creates a table of contents and sidebar, useful for large documents

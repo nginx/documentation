@@ -2,6 +2,7 @@
 description: Configure NGINX as a reverse proxy for HTTP and other protocols, with
   support for modifying request headers and fine-tuned buffering of responses.
 title: NGINX Reverse Proxy
+canonical: /nginx/admin-guide/web-server/reverse-proxy/
 toc: true
 weight: 300
 f5-content-type: how-to

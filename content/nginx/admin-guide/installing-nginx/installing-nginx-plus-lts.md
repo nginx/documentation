@@ -1,5 +1,6 @@
 ---
 title: Installing NGINX Plus LTS
+canonical: /nginx/admin-guide/installing-nginx/installing-nginx-plus-lts/
 description: Install F5 NGINX Plus LTS with step-by-step instructions for
   the base package on all supported distributions.
 toc: true

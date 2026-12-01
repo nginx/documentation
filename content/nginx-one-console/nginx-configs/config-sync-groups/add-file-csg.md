@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Add a file to a Config Sync Group
+canonical: /nginx-one-console/nginx-configs/config-sync-groups/add-file-csg/
 toc: true
 weight: 400
 ---

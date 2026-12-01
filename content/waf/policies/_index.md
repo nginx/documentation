@@ -1,6 +1,7 @@
 ---
 title: "Policies"
 url: /waf/policies/
+canonical: /waf/policies/
 cascade:
   f5-banner:
     enabled: true

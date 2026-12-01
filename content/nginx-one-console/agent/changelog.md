@@ -2,6 +2,7 @@
 title: Agent changelog
 toc: false
 url: /nginx-one-console/agent/changelog
+canonical: /nginx-one-console/agent/changelog/
 weight: 1200
 f5-content-type: redirect
 f5-product: NGINX Agent

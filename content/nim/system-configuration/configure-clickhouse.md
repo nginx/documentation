@@ -1,6 +1,7 @@
 ---
 description: ''
 title: Configure ClickHouse
+canonical: /nginx-instance-manager/system-configuration/configure-clickhouse/
 toc: true
 weight: 100
 f5-content-type: how-to

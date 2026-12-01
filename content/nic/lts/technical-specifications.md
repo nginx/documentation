@@ -1,5 +1,6 @@
 ---
 title: Technical specifications
+canonical: /nginx-ingress-controller/lts/technical-specifications/
 toc: true
 weight: 200
 f5-content-type: reference

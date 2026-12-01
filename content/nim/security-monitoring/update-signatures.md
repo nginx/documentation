@@ -1,5 +1,6 @@
 ---
 title: Update the attack signature database
+canonical: /nginx-instance-manager/security-monitoring/update-signatures/
 weight: 300
 toc: true
 f5-content-type: how-to

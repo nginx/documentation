@@ -1,6 +1,7 @@
 ---
 title: NGINX Directives Index
 url: /nginx/directives
+canonical: /nginx/directives/
 weight: 700
 f5-product: NGINX Plus
 f5-content-type: redirect

@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Add service-specific locations
+canonical: /nginx-one-console/nginx-configs/config-templates/add-multiple-services/
 toc: true
 weight: 400
 ---

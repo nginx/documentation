@@ -1,5 +1,6 @@
 ---
 title: Secure client access and network traffic
+canonical: /nginx-instance-manager/system-configuration/secure-traffic/
 toc: true
 weight: 600
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: "HTTP compliance"
+canonical: /waf/policies/http-compliance/
 weight: 1300
 toc: true
 f5-content-type: reference

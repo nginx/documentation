@@ -1,5 +1,6 @@
 ---
 title: Technical specifications
+canonical: /nginx-gateway-fabric/overview/technical-specifications/
 description: NGINX Gateway Fabric technical specifications.
 toc: true
 weight: 300

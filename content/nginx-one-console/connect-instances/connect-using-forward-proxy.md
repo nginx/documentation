@@ -1,5 +1,6 @@
 ---
 title: Prepare - Set up an explicit forward proxy
+canonical: /nginx-one-console/connect-instances/connect-using-forward-proxy/
 toc: true
 weight: 250
 f5-content-type: how-to

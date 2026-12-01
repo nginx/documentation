@@ -3,6 +3,7 @@ title: Turn on F5 WAF for NGINX
 weight: 200
 toc: true
 url: /nginxaas-azure/app-protect/enable-waf/
+canonical: /nginxaas-azure/app-protect/enable-waf/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

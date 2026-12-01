@@ -1,5 +1,6 @@
 ---
 title: NGINX Ingress Controller LTS and Istio Service Mesh
+canonical: /nginx-ingress-controller/lts/tutorials/nginx-ingress-istio/
 toc: true
 weight: 1800
 f5-content-type: concept

@@ -1,5 +1,6 @@
 ---
 title: Configuring VirtualServer with custom HTTP and HTTPS listener ports
+canonical: /nginx-ingress-controller/lts/tutorials/virtual-server-with-custom-listener-ports/
 toc: true
 weight: 1800
 f5-content-type: how-to

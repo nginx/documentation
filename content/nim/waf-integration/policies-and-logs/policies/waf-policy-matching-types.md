@@ -1,5 +1,6 @@
 ---
 title: "Matching types: Explicit vs. Wildcard"
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/policies/waf-policy-matching-types/
 description: Learn how explicit and wildcard matching determine how F5 WAF for NGINX identifies and protects URLs, cookies, and parameters.
 toc: true
 weight: 550

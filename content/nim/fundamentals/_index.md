@@ -1,6 +1,7 @@
 ---
 title: Fundamentals
 url: /nginx-instance-manager/fundamentals/
+canonical: /nginx-instance-manager/fundamentals/
 weight: 1
 f5-product: NGINX Instance Manager
 f5-content-type: landing-page

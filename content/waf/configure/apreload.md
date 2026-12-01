@@ -1,5 +1,6 @@
 ---
 title: "Apply security policy updates without reloading NGINX using apreload"
+canonical: /waf/configure/apreload/
 weight: 100
 toc: true
 f5-content-type: how-to

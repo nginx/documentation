@@ -1,5 +1,6 @@
 ---
 title: Installation from NGINX Plus repository
+canonical: /nginx-agent/installation-upgrade/installation-plus/
 weight: 400
 toc: true
 f5-content-type: how-to

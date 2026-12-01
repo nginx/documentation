@@ -1,5 +1,6 @@
 ---
 title: ConfigMap resources
+canonical: /nginx-ingress-controller/configuration/global-configuration/configmap-resource/
 weight: 300
 toc: true
 f5-content-type: how-to

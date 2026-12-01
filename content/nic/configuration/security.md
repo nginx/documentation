@@ -1,5 +1,6 @@
 ---
 title: Security recommendations
+canonical: /nginx-ingress-controller/configuration/security/
 toc: true
 weight: 300
 f5-content-type: reference

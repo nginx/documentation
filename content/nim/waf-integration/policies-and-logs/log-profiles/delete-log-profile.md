@@ -1,5 +1,6 @@
 ---
 title: Delete security log profiles (REST API)
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/log-profiles/delete-log-profile/
 description: Remove an existing F5 WAF for NGINX security log profile from F5 NGINX Instance Manager using the REST API.
 toc: true
 weight: 800

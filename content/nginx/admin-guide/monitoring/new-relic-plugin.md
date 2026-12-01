@@ -2,6 +2,7 @@
 description: Find what's new in version 2 of the NGINX and F5 NGINX Plus plug‑in for
   New Relic – more convenience, more metrics, richer visualization.
 title: Monitoring NGINX and NGINX Plus with the New Relic Plug-In
+canonical: /nginx/admin-guide/monitoring/new-relic-plugin/
 toc: true
 weight: 500
 f5-content-type: how-to

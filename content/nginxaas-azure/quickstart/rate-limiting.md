@@ -3,6 +3,7 @@ title: Enable rate limiting
 weight: 300
 toc: true
 url: /nginxaas-azure/quickstart/rate-limiting/
+canonical: /nginxaas-azure/quickstart/rate-limiting/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

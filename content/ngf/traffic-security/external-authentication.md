@@ -1,5 +1,6 @@
 ---
 title: Configure external authentication
+canonical: /nginx-gateway-fabric/traffic-security/external-authentication/
 weight: 600
 toc: true
 f5-content-type: how-to

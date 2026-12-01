@@ -1,5 +1,6 @@
 ---
 title: Troubleshoot the legacy F5 WAF for NGINX integration
+canonical: /nginx-ingress-controller/integrations/waf/legacy/troubleshoot/
 linkTitle: "Troubleshoot"
 description: Find and fix common problems with the legacy F5 WAF for NGINX integration in NGINX Ingress Controller, such as invalid APPolicy resources and missing bundles.
 weight: 300

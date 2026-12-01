@@ -2,6 +2,7 @@
 f5-content-type: concept
 f5-product: NGINX One Console
 title: secops_dashboard log profile
+canonical: /nginx-one-console/waf-integration/waf-security-dashboard/default-log-profile/
 description: "An immutable, pre-compiled F5 WAF for NGINX log profile that captures the security telemetry the security dashboard needs."
 weight: 200
 toc: true

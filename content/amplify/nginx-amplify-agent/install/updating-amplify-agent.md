@@ -1,5 +1,6 @@
 ---
 title: Update NGINX Amplify Agent
+canonical: /nginx-amplify/nginx-amplify-agent/install/updating-amplify-agent/
 description: Learn how to update F5 NGINX Amplify Agent.
 weight: 200
 toc: true

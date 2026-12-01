@@ -1,5 +1,6 @@
 ---
 title: Report usage data to F5 (disconnected)
+canonical: /nginx-instance-manager/licensing-and-reporting/report-usage-disconnected-deployment/
 description: "Prepare and submit usage reports from F5 NGINX Instance Manager to F5 in a disconnected (offline) environment using the provided bash script or REST API."
 weight: 300
 toc: true

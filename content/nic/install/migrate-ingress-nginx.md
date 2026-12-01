@@ -1,5 +1,6 @@
 ---
 title: Migrate from Ingress-NGINX Controller to NGINX Ingress Controller
+canonical: /nginx-ingress-controller/install/migrate-ingress-nginx/
 toc: true
 weight: 1000
 f5-content-type: how-to

@@ -3,6 +3,7 @@ description: Learn how to enable single sign-on (SSO) with [OneLogin](https://ww
   for applications proxied by F5 NGINX Plus.
 f5-content-type: tutorial
 title: Single Sign-On with OneLogin and njs
+canonical: /nginx/deployment-guides/single-sign-on/oidc-njs/onelogin/
 toc: false
 weight: 100
 f5-product: NGINX Plus

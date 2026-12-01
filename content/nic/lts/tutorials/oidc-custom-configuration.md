@@ -1,5 +1,6 @@
 ---
 title: Customize OIDC Configuration with NGINX Ingress Controller LTS
+canonical: /nginx-ingress-controller/lts/tutorials/oidc-custom-configuration/
 weight: 1800
 toc: true
 f5-content-type: how-to

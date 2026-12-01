@@ -4,6 +4,7 @@ description: Install F5 NGINX Plus, F5 WAF & DoS for NGINX Plus on Amazon Web Se
   behavioral DoS detection and mitigation that works seamlessly in DevOps environments
   for your apps running on AmazonLinux 2023, RHEL, Debian and Ubuntu Linux OS.
 title: Installing F5 WAF & DoS for NGINX AMIs on Amazon EC2
+canonical: /nginx-app-protect-dos/deployment-guide/installing-nginx-plus-with-dos-and-waf-on-amazon-web-services/
 toc: true
 weight: 110
 f5-content-type: how-to

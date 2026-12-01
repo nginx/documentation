@@ -1,5 +1,6 @@
 ---
 title: Debug logs
+canonical: /waf/logging/debug-logs/
 toc: false
 weight: 500
 f5-content-type: reference

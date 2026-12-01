@@ -1,5 +1,6 @@
 ---
 title: "Lab 1: Get started with NGINX One Console"
+canonical: /nginx-one-console/workshops/lab1/getting-started-with-nginx-one-console/
 weight: 100
 toc: true
 f5-content-type: tutorial

@@ -1,5 +1,6 @@
 ---
 title: Add certificates from Secret Manager
+canonical: /app-delivery/google/deploy/ssl-tls-certificates/ssl-tls-certificates-secret-manager/
 description: "Fetch SSL/TLS certificates for F5 Application Delivery Service for Google Cloud directly from Google Cloud Secret Manager."
 weight: 75
 toc: true

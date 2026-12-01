@@ -1,5 +1,6 @@
 ---
 title: Monitoring with Prometheus and Grafana
+canonical: /nginx-gateway-fabric/monitoring/prometheus/
 description: "Monitor NGINX Gateway Fabric with Prometheus and Grafana, including available metrics."
 weight: 200
 toc: true

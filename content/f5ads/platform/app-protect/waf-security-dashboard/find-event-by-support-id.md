@@ -3,6 +3,7 @@ f5-content-type: how-to
 f5-docs: DOCS-000
 f5-product: F5 Application Delivery Service
 title: Find a security event by Support ID
+canonical: /app-delivery/platform/app-protect/waf-security-dashboard/find-event-by-support-id/
 description: "Look up an F5 WAF for NGINX security event in the F5 ADS Console using its Support ID."
 weight: 500
 toc: true

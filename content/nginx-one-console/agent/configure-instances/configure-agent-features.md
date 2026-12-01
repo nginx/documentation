@@ -1,5 +1,6 @@
 ---
 title: Review and configure features
+canonical: /nginx-one-console/agent/configure-instances/configure-agent-features/
 weight: 350
 toc: true
 f5-content-type: how-to

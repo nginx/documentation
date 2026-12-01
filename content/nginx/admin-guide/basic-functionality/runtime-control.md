@@ -2,6 +2,7 @@
 description: Understand the NGINX processes that handle traffic, and how to control
   them at runtime.
 title: Control NGINX Processes at Runtime
+canonical: /nginx/admin-guide/basic-functionality/runtime-control/
 toc: true
 weight: 200
 f5-content-type: how-to

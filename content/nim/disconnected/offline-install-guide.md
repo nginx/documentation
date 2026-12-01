@@ -1,5 +1,6 @@
 ---
 title: Install NGINX Instance Manager using a script (disconnected)
+canonical: /nginx-instance-manager/disconnected/offline-install-guide/
 toc: true
 weight: 100
 f5-content-type: how-to

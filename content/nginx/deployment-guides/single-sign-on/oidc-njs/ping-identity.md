@@ -4,6 +4,7 @@ description: Enable OpenID Connect-based single-sign for applications proxied by
 f5-content-type: how-to
 f5-product: NGINX Plus
 title: Single Sign-On with Ping Identity and njs
+canonical: /nginx/deployment-guides/single-sign-on/oidc-njs/ping-identity/
 toc: false
 weight: 100
 ---

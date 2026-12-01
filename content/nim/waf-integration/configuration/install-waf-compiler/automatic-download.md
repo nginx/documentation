@@ -1,5 +1,6 @@
 ---
 title: Automatically update the WAF compiler
+canonical: /nginx-instance-manager/waf-integration/configuration/install-waf-compiler/automatic-download/
 description: Enable F5 NGINX Instance Manager to automatically download and install new WAF compiler versions when needed.
 toc: true
 weight: 300

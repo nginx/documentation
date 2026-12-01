@@ -2,6 +2,7 @@
 description: Tips and tricks for using the Metrics API query parameters to refine
   your data.
 title: Query the Metrics API
+canonical: /nginx-instance-manager/monitoring/metrics-api/
 toc: true
 weight: 200
 f5-content-type: tutorial

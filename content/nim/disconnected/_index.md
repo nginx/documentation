@@ -2,6 +2,7 @@
 title: Deploy (disconnected)
 weight: 30
 url: /nginx-instance-manager/disconnected/
+canonical: /nginx-instance-manager/disconnected/
 cascade:
    type: "nim-r33"
 f5-product: NGINX Instance Manager

@@ -1,5 +1,6 @@
 ---
 title: Manage users and organizations
+canonical: /app-delivery/platform/manage-users-organizations/
 description: "Learn how to manage users, organizations, and access settings in F5 Application Delivery Service using the F5 ADS Console."
 weight: 200
 toc: true

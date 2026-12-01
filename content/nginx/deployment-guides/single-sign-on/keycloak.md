@@ -1,5 +1,6 @@
 ---
 title: Single Sign-On with Keycloak
+canonical: /nginx/deployment-guides/single-sign-on/keycloak/
 description: Enable OpenID Connect-based single sign-on (SSO) for applications proxied by NGINX Plus, using Keycloak as the identity provider (IdP).
 toc: true
 weight: 500

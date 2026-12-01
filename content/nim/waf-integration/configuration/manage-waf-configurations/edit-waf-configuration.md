@@ -1,5 +1,6 @@
 ---
 title: Edit WAF configuration
+canonical: /nginx-instance-manager/waf-integration/configuration/manage-waf-configurations/edit-waf-configuration/
 description: Apply F5 WAF for NGINX directives in your NGINX configuration files.
 toc: true
 weight: 200

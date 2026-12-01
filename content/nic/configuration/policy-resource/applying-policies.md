@@ -1,5 +1,6 @@
 ---
 title: Apply policies to resources
+canonical: /nginx-ingress-controller/configuration/policy-resource/applying-policies/
 weight: 300
 toc: true
 f5-content-type: how-to

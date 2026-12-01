@@ -3,6 +3,7 @@ title: Add certificates using the Azure portal
 weight: 100
 toc: true
 url: /nginxaas-azure/getting-started/ssl-tls-certificates/ssl-tls-certificates-portal/
+canonical: /nginxaas-azure/getting-started/ssl-tls-certificates/ssl-tls-certificates-portal/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

@@ -1,5 +1,6 @@
 ---
 title: Back up and restore
+canonical: /nginx-instance-manager/admin-guide/backup-and-recovery/
 toc: true
 weight: 900
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: "Matching types: Explicit vs Wildcard"
+canonical: /nginx-one-console/waf-integration/policy/waf-policy-matching-types/
 weight: 700
 toc: true
 f5-content-type: how-to

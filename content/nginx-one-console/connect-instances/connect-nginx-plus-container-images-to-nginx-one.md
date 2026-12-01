@@ -3,6 +3,7 @@ description: ''
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Connect NGINX Plus container images
+canonical: /nginx-one-console/connect-instances/connect-nginx-plus-container-images-to-nginx-one/
 toc: true
 weight: 400
 ---

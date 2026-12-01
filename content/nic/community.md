@@ -1,5 +1,6 @@
 ---
 title: Community and contributing
+canonical: /nginx-ingress-controller/community/
 weight: 10000
 f5-content-type: reference
 f5-product: NGINX Ingress Controller

@@ -2,6 +2,7 @@
 description: Capture detailed information about errors and request processing in log
   files, either locally or via syslog.
 title: Configuring Logging
+canonical: /nginx/admin-guide/monitoring/logging/
 toc: true
 weight: 200
 f5-content-type: how-to

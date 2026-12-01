@@ -2,6 +2,7 @@
 description: Control access to your site or apps from specific client IP addresses,
   using dynamic denylists built with the F5 NGINX Plus key-value store and API.
 title: Dynamic Denylisting of IP Addresses
+canonical: /nginx/admin-guide/security-controls/denylisting-ip-addresses/
 toc: true
 weight: 1100
 f5-content-type: how-to

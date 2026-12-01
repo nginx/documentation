@@ -1,5 +1,6 @@
 ---
 title: Create Microsoft Azure virtual machines for NGINX Open Source and F5 NGINX Plus
+canonical: /nginx/deployment-guides/microsoft-azure/virtual-machines-for-nginx/
 toc: true
 weight: 100
 f5-content-type: how-to

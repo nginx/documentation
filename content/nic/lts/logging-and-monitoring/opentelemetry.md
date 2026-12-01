@@ -1,5 +1,6 @@
 ---
 title: "Enable OpenTelemetry"
+canonical: /nginx-ingress-controller/lts/logging-and-monitoring/opentelemetry/
 weight: 300
 toc: true
 f5-content-type: how-to

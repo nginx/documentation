@@ -2,6 +2,7 @@
 f5-content-type: reference
 f5-product: NGINX One Console
 title: Query security events through the API
+canonical: /nginx-one-console/api/query-events-api/
 description: "List F5 WAF for NGINX security events and run analytics queries through the NGINX One Console API."
 weight: 200
 toc: true

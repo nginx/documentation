@@ -1,5 +1,6 @@
 ---
 title: Directives and Policy
+canonical: /nginx-app-protect-dos/directives-and-policy/learn-about-directives-and-policy/
 toc: true
 weight: 120
 f5-content-type: reference

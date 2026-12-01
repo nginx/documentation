@@ -1,5 +1,6 @@
 ---
 title: Build NGINX Ingress Controller for the legacy F5 WAF for NGINX integration
+canonical: /nginx-ingress-controller/integrations/waf/legacy/installation/
 linkTitle: "Build the image"
 description: Build an NGINX Ingress Controller image with the legacy F5 WAF for NGINX integration, then deploy it with manifests.
 weight: 100

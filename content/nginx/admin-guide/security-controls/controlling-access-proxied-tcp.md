@@ -2,6 +2,7 @@
 description: Protect your upstream TCP application servers by limiting connections
   or bandwidth, based on client IP address or other variables.
 title: Restricting Access to Proxied TCP Resources
+canonical: /nginx/admin-guide/security-controls/controlling-access-proxied-tcp/
 toc: true
 weight: 700
 f5-content-type: how-to

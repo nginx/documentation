@@ -1,5 +1,6 @@
 ---
 title: "Kubernetes"
+canonical: /waf/install/kubernetes/
 weight: 200
 toc: true
 f5-content-type: how-to

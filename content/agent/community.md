@@ -1,5 +1,6 @@
 ---
 title: Community and contribution
+canonical: /nginx-agent/community/
 toc: true
 weight: 600
 f5-product: NGINX Agent

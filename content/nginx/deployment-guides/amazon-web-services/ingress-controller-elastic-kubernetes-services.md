@@ -2,6 +2,7 @@
 description: Use NGINX or F5 NGINX Plus as the Ingress Controller for Amazon Elastic
   Kubernetes Services.
 title: Using NGINX or NGINX Plus as the Ingress Controller for Amazon Elastic Kubernetes
+canonical: /nginx/deployment-guides/amazon-web-services/ingress-controller-elastic-kubernetes-services/
   Services
 toc: true
 weight: 400

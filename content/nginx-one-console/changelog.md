@@ -1,5 +1,6 @@
 ---
 title: Changelog
+canonical: /nginx-one-console/changelog/
 toc: true
 weight: 99999
 f5-content-type: reference

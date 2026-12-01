@@ -1,6 +1,7 @@
 ---
 description: HTTP traffic tunneling via the HTTP CONNECT method, enabling centralized egress control through a trusted NGINX Plus server.
 title: HTTP CONNECT forward proxy
+canonical: /nginx/admin-guide/web-server/http-connect-proxy/
 toc: true
 weight: 600
 f5-content-type: how-to

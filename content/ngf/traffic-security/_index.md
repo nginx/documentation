@@ -2,6 +2,7 @@
 title: "Traffic security"
 description: "Secure client and backend traffic with TLS, authentication, and related NGINX Gateway Fabric guides."
 url: /nginx-gateway-fabric/traffic-security
+canonical: /nginx-gateway-fabric/traffic-security/
 weight: 500
 f5-product: F5 NGINX Gateway Fabric
 f5-summary: >

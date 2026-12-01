@@ -1,5 +1,6 @@
 ---
 title: Troubleshoot WAFPolicy status
+canonical: /nginx-gateway-fabric/waf-integration/troubleshooting/
 weight: 500
 toc: true
 f5-content-type: reference

@@ -1,5 +1,6 @@
 ---
 title: Scaling the control plane and data plane
+canonical: /nginx-gateway-fabric/how-to/scaling/
 description: "Scale the NGINX Gateway Fabric control plane and data plane independently."
 weight: 700
 toc: true

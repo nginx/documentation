@@ -2,6 +2,7 @@
 description: Enable high availability of F5 NGINX Plus instances in on-premises deployments,
   with active-active pairs and multiple passive instances.
 title: Configuring Active-Active High Availability and Additional Passive Nodes with
+canonical: /nginx/admin-guide/high-availability/ha-keepalived-nodes/
   keepalived
 toc: true
 weight: 200

@@ -1,5 +1,6 @@
 ---
 title: Add a license (disconnected)
+canonical: /nginx-instance-manager/licensing-and-reporting/add-license-disconnected-deployment/
 description: "Download a JWT license from MyF5 and apply it to F5 NGINX Instance Manager in a disconnected (offline) environment."
 weight: 200
 toc: true

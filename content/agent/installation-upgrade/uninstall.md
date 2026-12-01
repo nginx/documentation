@@ -1,5 +1,6 @@
 ---
 title: Uninstall NGINX Agent package
+canonical: /nginx-agent/installation-upgrade/uninstall/
 weight: 700
 toc: true
 f5-content-type: how-to

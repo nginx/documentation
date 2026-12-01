@@ -1,5 +1,6 @@
 ---
 title: Get started
+canonical: /nginx-gateway-fabric/get-started/
 description: "Try NGINX Gateway Fabric on a kind cluster for a non-production quickstart."
 weight: 200
 toc: true

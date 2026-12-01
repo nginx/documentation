@@ -1,6 +1,7 @@
 ---
 title: Changelog
 url: /nginx-agent/changelog
+canonical: /nginx-agent/changelog/
 weight: 1200
 toc: true
 f5-product: NGINX Agent

@@ -1,5 +1,6 @@
 ---
 title: Reporting resource status
+canonical: /nginx-ingress-controller/lts/configuration/global-configuration/reporting-resources-status/
 toc: true
 weight: 600
 f5-content-type: how-to

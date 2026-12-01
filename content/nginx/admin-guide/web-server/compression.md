@@ -2,6 +2,7 @@
 description: Compress server responses, or decompress them for clients that don't
   support compression, to improve delivery speed and reduce overhead on the server.
 title: Compression and Decompression
+canonical: /nginx/admin-guide/web-server/compression/
 toc: true
 weight: 400
 f5-content-type: how-to

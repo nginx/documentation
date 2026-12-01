@@ -1,5 +1,6 @@
 ---
 title: "Configure SELinux"
+canonical: /waf/configure/selinux/
 weight: 400
 toc: true
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: Access logs
+canonical: /waf/logging/access-logs/
 toc: false
 weight: 500
 f5-content-type: reference

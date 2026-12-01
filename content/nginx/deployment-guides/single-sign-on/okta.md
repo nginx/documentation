@@ -1,5 +1,6 @@
 ---
 title: Single Sign-On with Okta
+canonical: /nginx/deployment-guides/single-sign-on/okta/
 description: Enable OpenID Connect-based single sign-on (SSO) for applications proxied by NGINX Plus, using Okta as the identity provider (IdP).
 toc: true
 weight: 700

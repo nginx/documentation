@@ -1,5 +1,6 @@
 ---
 title: Use local policy bundles with F5 WAF for NGINX
+canonical: /nginx-ingress-controller/integrations/waf/current/local-bundles/
 linkTitle: "Local bundles"
 description: Compile an F5 WAF for NGINX policy bundle, copy it to the bundle folder, and reference it from an NGINX Ingress Controller Policy resource.
 weight: 400

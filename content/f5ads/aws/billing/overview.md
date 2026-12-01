@@ -1,5 +1,6 @@
 ---
 title: Billing overview
+canonical: /app-delivery/aws/billing/overview/
 description: "How F5 Application Delivery Service for AWS is priced and billed through AWS Marketplace."
 weight: 100
 toc: true

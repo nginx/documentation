@@ -1,5 +1,6 @@
 ---
 title: Features configuration
+canonical: /nginx-agent/configuration/configure-nginx-agent-features/
 weight: 150
 toc: true
 f5-content-type: how-to

@@ -3,6 +3,7 @@ description: Learn how to enable single sign-on (SSO) with Okta for applications
   by F5 NGINX Plus.
 f5-content-type: how-to
 title: Single Sign-On with Okta and njs
+canonical: /nginx/deployment-guides/single-sign-on/oidc-njs/okta/
 toc: false
 weight: 100
 f5-product: NGINX Plus

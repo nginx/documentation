@@ -2,6 +2,7 @@
 description: Terminate HTTPS traffic from clients, relieving your upstream web and
   application servers of the computational load of SSL/TLS encryption.
 title: NGINX SSL Termination
+canonical: /nginx/admin-guide/security-controls/terminating-ssl-http/
 toc: true
 weight: 100
 f5-content-type: how-to

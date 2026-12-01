@@ -1,5 +1,6 @@
 ---
 title: F5 WAF for NGINX overview
+canonical: /nginx-gateway-fabric/waf-integration/overview/
 weight: 100
 toc: true
 f5-content-type: reference

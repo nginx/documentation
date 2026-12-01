@@ -1,5 +1,6 @@
 ---
 title: Command-line arguments
+canonical: /nginx-ingress-controller/lts/configuration/global-configuration/command-line-arguments/
 toc: true
 weight: 100
 f5-content-type: reference

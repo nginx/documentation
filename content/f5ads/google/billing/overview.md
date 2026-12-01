@@ -1,5 +1,6 @@
 ---
 title: Billing overview
+canonical: /app-delivery/google/billing/overview/
 description: "How F5 Application Delivery Service for Google Cloud is priced and billed through Google Cloud Marketplace."
 weight: 100
 toc: true

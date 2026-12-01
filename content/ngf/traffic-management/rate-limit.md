@@ -1,5 +1,6 @@
 ---
 title: Rate Limit Policy API
+canonical: /nginx-gateway-fabric/traffic-management/rate-limit/
 description: "Use RateLimitPolicy to apply NGINX rate limiting to Gateways and routes."
 toc: true
 weight: 1500

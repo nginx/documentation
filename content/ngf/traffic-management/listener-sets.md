@@ -1,5 +1,6 @@
 ---
 title: ListenerSet API
+canonical: /nginx-gateway-fabric/traffic-management/listener-sets/
 toc: true
 weight: 1500
 f5-content-type: how-to

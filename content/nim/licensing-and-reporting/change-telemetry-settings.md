@@ -1,5 +1,6 @@
 ---
 title: Change telemetry settings
+canonical: /nginx-instance-manager/licensing-and-reporting/change-telemetry-settings/
 description: "Change advanced settings in /etc/nms/nms.conf to control how F5 NGINX Instance Manager processes and reports usage data."
 weight: 400
 toc: true

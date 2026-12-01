@@ -1,5 +1,6 @@
 ---
 title: Configurable Helm settings
+canonical: /nginx-instance-manager/deploy/kubernetes/helm-config-settings/
 toc: true
 weight: 300
 f5-content-type: reference

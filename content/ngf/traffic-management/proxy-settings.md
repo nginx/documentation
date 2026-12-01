@@ -1,5 +1,6 @@
 ---
 title: Proxy Settings Policy API
+canonical: /nginx-gateway-fabric/traffic-management/proxy-settings/
 description: "Use ProxySettingsPolicy to configure proxy buffering and timeouts between NGINX and backends."
 toc: true
 weight: 1400

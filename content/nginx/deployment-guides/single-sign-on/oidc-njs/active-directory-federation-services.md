@@ -3,6 +3,7 @@ description: Enable OpenID Connect-based single-sign for applications proxied by
   Plus, using Microsoft AD FS as the identity provider (IdP).
 f5-content-type: how-to
 title: Single Sign-On with Microsoft AD FS and njs
+canonical: /nginx/deployment-guides/single-sign-on/oidc-njs/active-directory-federation-services/
 toc: false
 weight: 100
 f5-product: NGINX Plus

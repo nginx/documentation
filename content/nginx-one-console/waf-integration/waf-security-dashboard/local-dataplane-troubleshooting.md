@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Troubleshoot security monitoring on the local data plane
+canonical: /nginx-one-console/waf-integration/waf-security-dashboard/local-dataplane-troubleshooting/
 description: "Check the local NGINX Agent and OpenTelemetry Collector configuration when F5 WAF for NGINX security events do not appear in NGINX One Console."
 weight: 450
 toc: true

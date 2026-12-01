@@ -1,5 +1,6 @@
 ---
 title: F5 NGINX Product Documentation
+canonical: /
 description: Learn how to deliver, manage, and protect your applications using F5 NGINX products.
 ---
 

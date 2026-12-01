@@ -1,5 +1,6 @@
 ---
 title: Usage dashboard
+canonical: /app-delivery/platform/usage-dashboard/
 description: "View and filter hourly resource consumption and cost metrics for your F5 Application Delivery Service for Google Cloud deployments."
 weight: 500
 toc: true

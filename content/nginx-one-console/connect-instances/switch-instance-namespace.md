@@ -1,5 +1,6 @@
 ---
 title: Switch an instance to a new namespace
+canonical: /nginx-one-console/connect-instances/switch-instance-namespace/
 description: 'Move an NGINX instance from one namespace to another in NGINX One Console.'
 f5-audience: admin
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: Add certificates for secure authentication
+canonical: /nginx-gateway-fabric/install/secure-certificates/
 description: "Add or replace certificates used to secure control plane to data plane authentication."
 weight: 100
 toc: true

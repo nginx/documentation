@@ -1,5 +1,6 @@
 ---
 title: Getting started
+canonical: /nginx-agent/installation-upgrade/getting-started/
 weight: 100
 toc: true
 f5-content-type: how-to

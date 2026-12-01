@@ -1,5 +1,6 @@
 ---
 title: Use Manifests to install NGINX Gateway Fabric (experimental) with NGINX Plus
+canonical: /nginx-gateway-fabric/install/manifests/plus-experimental/
 description: "Install NGINX Gateway Fabric with experimental features using manifests and NGINX Plus."
 linkTitle: NGINX Plus (experimental)
 weight: 400

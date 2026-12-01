@@ -1,5 +1,6 @@
 ---
 title: "Support"
+canonical: /waf/support/
 weight: 700
 toc: false
 f5-content-type: how-to

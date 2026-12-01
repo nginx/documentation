@@ -2,6 +2,7 @@
 description: Authenticate clients during request processing by making a subrequest
   to an external authentication service, such as LDAP or OAuth.
 title: Authentication Based on Subrequest Result
+canonical: /nginx/admin-guide/security-controls/configuring-subrequest-authentication/
 toc: true
 weight: 400
 f5-content-type: how-to

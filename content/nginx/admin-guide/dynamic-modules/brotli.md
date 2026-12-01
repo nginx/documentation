@@ -1,6 +1,7 @@
 ---
 description: Learn how to use the Brotli module with F5 NGINX Plus
 title: Brotli
+canonical: /nginx/admin-guide/dynamic-modules/brotli/
 toc: true
 weight: 100
 f5-content-type: how-to

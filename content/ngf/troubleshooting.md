@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting
+canonical: /nginx-gateway-fabric/troubleshooting/
 description: "Diagnose common NGINX Gateway Fabric issues and apply suggested workarounds."
 toc: true
 weight: 600

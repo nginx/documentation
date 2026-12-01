@@ -2,6 +2,7 @@
 description: Stream video in multiple formats, including  Real-Time Messaging Protocol
   (RTMP), HLS, and DASH, with the RTMP dynamic module, supported by NGINX, Inc.
 title: RTMP
+canonical: /nginx/admin-guide/dynamic-modules/rtmp/
 toc: true
 weight: 100
 f5-content-type: how-to

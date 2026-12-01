@@ -1,5 +1,6 @@
 ---
 title: NGINX Ingress Controller and Open Service Mesh
+canonical: /nginx-ingress-controller/tutorials/nginx-ingress-osm/
 toc: true
 weight: 1800
 f5-content-type: how-to

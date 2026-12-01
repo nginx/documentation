@@ -1,5 +1,6 @@
 ---
 title: Service status
+canonical: /app-delivery/service-status/
 description: "How to monitor the status of the F5 Application Delivery Service."
 weight: 9900
 toc: false

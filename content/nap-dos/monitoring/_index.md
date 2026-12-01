@@ -3,5 +3,6 @@ description: Documentation explaining how to monitor, generate logs for, and deb
 title: Monitoring
 weight: 130
 url: /nginx-app-protect-dos/monitoring/
+canonical: /nginx-app-protect-dos/monitoring/
 ---
 

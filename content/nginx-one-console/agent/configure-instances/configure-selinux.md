@@ -1,5 +1,6 @@
 ---
 title: Configure SELinux
+canonical: /nginx-one-console/agent/configure-instances/configure-selinux/
 weight: 600
 toc: true
 f5-content-type: how-to

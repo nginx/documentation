@@ -1,5 +1,6 @@
 ---
 title: F5 DoS for NGINX Arbitrator 1.1.1
+canonical: /nginx-app-protect-dos/releases/about-1.1.1/
 toc: true
 weight: 115
 f5-content-type: reference

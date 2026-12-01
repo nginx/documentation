@@ -1,5 +1,6 @@
 ---
 title: "Learn about Role-based access control"
+canonical: /nginx-one-console/rbac/overview/
 weight: 400
 toc: true
 f5-content-type: reference

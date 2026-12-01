@@ -1,6 +1,7 @@
 ---
 description: Expose Prometheus metrics endpoint directly from F5 NGINX Plus.
 title: Prometheus-njs
+canonical: /nginx/admin-guide/dynamic-modules/prometheus-njs/
 toc: true
 weight: 100
 f5-content-type: how-to

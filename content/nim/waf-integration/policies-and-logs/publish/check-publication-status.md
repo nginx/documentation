@@ -1,5 +1,6 @@
 ---
 title: Check publication status
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/publish/check-publication-status/
 description: Verify the deployment status of published F5 WAF for NGINX security policies, log profiles, and related updates in F5 NGINX Instance Manager.
 toc: true
 weight: 200

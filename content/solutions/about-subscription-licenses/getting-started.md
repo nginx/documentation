@@ -1,5 +1,6 @@
 ---
 title: Getting started
+canonical: /solutions/about-subscription-licenses/getting-started/
 toc: true
 weight: 200
 f5-content-type: how-to

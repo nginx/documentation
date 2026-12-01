@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting
+canonical: /nginx-one-console/agent/support/troubleshooting/
 toc: true
 weight: 700
 f5-content-type: reference

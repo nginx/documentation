@@ -1,6 +1,7 @@
 ---
 type: reference
 title: Known issues
+canonical: /nginx-instance-manager/releases/known-issues/
 toc: true
 weight: 2
 f5-product: F5 NGINX Instance Manager

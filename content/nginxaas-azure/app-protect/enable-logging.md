@@ -2,6 +2,7 @@
 title: Enable F5 WAF for NGINX Logs
 weight: 300
 url: /nginxaas-azure/app-protect/enable-logging/
+canonical: /nginxaas-azure/app-protect/enable-logging/
 toc: true
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure

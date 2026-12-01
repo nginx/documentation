@@ -2,6 +2,7 @@
 description: Terminate SSL/TLS-encrypted traffic from clients, relieving your upstream
   TCP servers of the computational load.
 title: SSL Termination for TCP Upstream Servers
+canonical: /nginx/admin-guide/security-controls/terminating-ssl-tcp/
 toc: true
 weight: 200
 f5-content-type: how-to

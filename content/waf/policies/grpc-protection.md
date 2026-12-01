@@ -1,5 +1,6 @@
 ---
 title: "gRPC protection"
+canonical: /waf/policies/grpc-protection/
 weight: 1200
 toc: true
 f5-content-type: reference

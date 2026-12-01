@@ -1,5 +1,6 @@
 ---
 title: "Threat campaigns"
+canonical: /waf/policies/threat-campaigns/
 weight: 2000
 toc: true
 f5-content-type: reference

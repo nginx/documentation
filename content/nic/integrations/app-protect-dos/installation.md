@@ -1,5 +1,6 @@
 ---
 title: Build NGINX Ingress Controller with F5 DoS for NGINX
+canonical: /nginx-ingress-controller/integrations/app-protect-dos/installation/
 weight: 100
 toc: true
 f5-content-type: how-to

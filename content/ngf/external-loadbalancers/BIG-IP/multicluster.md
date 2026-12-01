@@ -1,5 +1,6 @@
 ---
 title: Distribute traffic across clusters with F5 BIG-IP
+canonical: /nginx-gateway-fabric/external-loadbalancers/big-ip/multicluster/
 description: Configure an ExternalLoadBalancer so F5 BIG-IP acts as the external load balancer for Gateways in two clusters, terminating and re-encrypting TLS and distributing traffic between them.
 weight: 200
 toc: true

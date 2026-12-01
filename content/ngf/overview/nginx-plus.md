@@ -1,5 +1,6 @@
 ---
 title: Advanced features with NGINX Plus
+canonical: /nginx-gateway-fabric/overview/nginx-plus/
 description: "Learn advanced capabilities available when NGINX Gateway Fabric uses NGINX Plus as the data plane."
 weight: 300
 f5-content-type: reference

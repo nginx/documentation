@@ -1,6 +1,7 @@
 ---
 description: Learn about the Dimensions collected by NGINX Agent
 title: Dimensions Catalog
+canonical: /nginx-instance-manager/monitoring/catalogs/dimensions/
 toc: true
 weight: 20
 f5-content-type: reference

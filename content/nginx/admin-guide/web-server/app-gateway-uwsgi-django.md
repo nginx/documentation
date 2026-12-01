@@ -1,6 +1,7 @@
 ---
 description: Configure NGINX and F5 NGINX Plus as an application gateway for uWSGI and Django
 title: Using NGINX and NGINX Plus as an Application Gateway with uWSGI and Django
+canonical: /nginx/admin-guide/web-server/app-gateway-uwsgi-django/
 toc: true
 weight: 500
 f5-content-type: how-to

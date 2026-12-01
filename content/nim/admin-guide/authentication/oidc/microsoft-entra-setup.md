@@ -1,5 +1,6 @@
 ---
 title: 'Microsoft Entra: Set up OIDC authentication'
+canonical: /nginx-instance-manager/admin-guide/authentication/oidc/microsoft-entra-setup/
 toc: true
 weight: 100
 f5-content-type: how-to

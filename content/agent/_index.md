@@ -1,6 +1,7 @@
 ---
 title: NGINX Agent
 url: /nginx-agent/
+canonical: /nginx-agent/
 cascade:
   logo: NGINX-Agent-product-icon.svg
   f5-banner:

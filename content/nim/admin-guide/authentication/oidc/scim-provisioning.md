@@ -1,5 +1,6 @@
 ---
 title: Provision users and groups using SCIM
+canonical: /nginx-instance-manager/admin-guide/authentication/oidc/scim-provisioning/
 toc: true
 weight: 500
 f5-content-type: how-to

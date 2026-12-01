@@ -1,5 +1,6 @@
 ---
 title: Publish NGINX configs with version control
+canonical: /nginx-instance-manager/nginx-configs/publish-configs-version-control/
 toc: true
 weight: 3
 f5-product: NGINX Instance Manager

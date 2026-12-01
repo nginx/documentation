@@ -1,5 +1,6 @@
 ---
 title: F5 Global Default base template
+canonical: /nginx-instance-manager/nginx-configs/config-templates/concepts/default-base-template/
 description: "Reference guide for the F5 Global Default base template in F5 NGINX Instance Manager, which provides the foundational elements for building NGINX configurations from templates."
 weight: 110
 toc: true

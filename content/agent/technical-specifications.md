@@ -1,5 +1,6 @@
 ---
 title: "Technical specifications"
+canonical: /nginx-agent/technical-specifications/
 weight: 100
 toc: true
 f5-content-type: reference

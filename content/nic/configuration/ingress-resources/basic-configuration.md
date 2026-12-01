@@ -1,5 +1,6 @@
 ---
 title: Basic configuration
+canonical: /nginx-ingress-controller/configuration/ingress-resources/basic-configuration/
 weight: 100
 toc: true
 f5-content-type: reference

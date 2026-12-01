@@ -1,5 +1,6 @@
 ---
 title: Manually install NGINX Instance Manager (disconnected)
+canonical: /nginx-instance-manager/disconnected/offline-install-guide-manual/
 weight: 100
 toc: true
 noindex: true

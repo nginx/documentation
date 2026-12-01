@@ -1,5 +1,6 @@
 ---
 title: "Configure policies"
+canonical: /waf/policies/configuration/
 weight: 100
 toc: true
 f5-content-type: how-to

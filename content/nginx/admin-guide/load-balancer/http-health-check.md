@@ -2,6 +2,7 @@
 description: Monitor the health of HTTP servers in an upstream group by sending periodic
   health checks, including customizable active health checks in F5 NGINX Plus.
 title: HTTP Health Checks
+canonical: /nginx/admin-guide/load-balancer/http-health-check/
 toc: true
 weight: 300
 f5-content-type: how-to

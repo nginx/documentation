@@ -2,6 +2,7 @@
 description: Create a highly available active-active deployment of F5 NGINX Plus on
   Microsoft Azure in combination with the Azure Standard Load Balancer.
 title: Active-Active HA for NGINX Plus on Microsoft Azure Using the Azure Standard
+canonical: /nginx/deployment-guides/microsoft-azure/high-availability-standard-load-balancer/
   Load Balancer
 toc: true
 weight: 100

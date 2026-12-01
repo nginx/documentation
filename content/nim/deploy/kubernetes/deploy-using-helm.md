@@ -1,5 +1,6 @@
 ---
 title: Deploy using Helm
+canonical: /nginx-instance-manager/deploy/kubernetes/deploy-using-helm/
 toc: true
 weight: 100
 f5-content-type: how-to

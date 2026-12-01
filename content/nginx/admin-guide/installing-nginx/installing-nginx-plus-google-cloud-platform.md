@@ -2,6 +2,7 @@
 description: Install F5 NGINX Plus on the Google Cloud Platform, to provide sophisticated
   Layer 7 load balancing for your apps running on Google Compute Engine.
 title: Install NGINX Plus on the Google Cloud Platform
+canonical: /nginx/admin-guide/installing-nginx/installing-nginx-plus-google-cloud-platform/
 toc: true
 weight: 400
 f5-content-type: how-to

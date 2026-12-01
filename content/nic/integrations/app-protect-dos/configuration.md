@@ -1,5 +1,6 @@
 ---
 title: Configuration
+canonical: /nginx-ingress-controller/integrations/app-protect-dos/configuration/
 toc: true
 weight: 200
 f5-content-type: how-to

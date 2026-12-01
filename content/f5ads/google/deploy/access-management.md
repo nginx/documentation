@@ -1,5 +1,6 @@
 ---
 title: Identity and access management
+canonical: /app-delivery/google/deploy/access-management/
 description: "Configure Workload Identity Federation so your F5 Application Delivery Service for Google Cloud deployment can access Google Cloud services."
 weight: 600
 toc: true

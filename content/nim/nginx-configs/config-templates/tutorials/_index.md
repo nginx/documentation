@@ -3,6 +3,7 @@ description: "Tutorials for building NGINX configurations with base and augment 
 title: Tutorials
 weight: 30
 url: /nginx-instance-manager/nginx-configs/config-templates/tutorials
+canonical: /nginx-instance-manager/nginx-configs/config-templates/tutorials/
 f5-product: NGINX Instance Manager
 f5-content-type: landing-page
 f5-summary: >

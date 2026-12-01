@@ -1,5 +1,6 @@
 ---
 title: "Secure traffic using mTLS"
+canonical: /waf/configure/secure-mtls/
 weight: 500
 toc: true
 f5-content-type: how-to

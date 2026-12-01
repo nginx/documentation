@@ -1,5 +1,6 @@
 ---
 title: Upgrading NGINX Plus
+canonical: /nginx/admin-guide/installing-nginx/upgrading-nginx-plus/
 description: Upgrade F5 NGINX Plus with step-by-step instructions for
   the base package and dynamic modules on all supported Linux distributions.
 toc: true

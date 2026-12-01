@@ -1,5 +1,6 @@
 ---
 title: Use F5 BIG-IP as an external load balancer
+canonical: /nginx-gateway-fabric/external-loadbalancers/big-ip/quickstart/
 description: Configure an ExternalLoadBalancer so F5 BIG-IP acts as the external load balancer for an NGINX Gateway Fabric Gateway in a single cluster, preserving client IP addresses with the PROXY protocol.
 weight: 100
 toc: true

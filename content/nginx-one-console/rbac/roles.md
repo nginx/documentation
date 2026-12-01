@@ -1,5 +1,6 @@
 ---
 title: "Review default roles"
+canonical: /nginx-one-console/rbac/roles/
 weight: 500
 toc: true
 f5-content-type: reference

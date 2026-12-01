@@ -1,5 +1,6 @@
 ---
 title: Create Amazon EC2 Instances for NGINX Open Source and NGINX Plus
+canonical: /nginx/deployment-guides/amazon-web-services/ec2-instances-for-nginx/
 weight: 600
 description: Create Amazon Elastic Compute Cloud (EC2) instances for running NGINX
   Open Source and F5 NGINX Plus.

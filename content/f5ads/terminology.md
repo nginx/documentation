@@ -1,5 +1,6 @@
 ---
 title: Glossary
+canonical: /app-delivery/terminology/
 description: "Definitions for terms and acronyms used throughout F5 Application Delivery Service documentation."
 weight: 9000
 toc: false

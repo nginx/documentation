@@ -1,5 +1,6 @@
 ---
 title: "Technical specifications"
+canonical: /waf/fundamentals/technical-specifications/
 weight: 200
 toc: true
 f5-content-type: reference

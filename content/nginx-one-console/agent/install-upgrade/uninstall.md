@@ -1,5 +1,6 @@
 ---
 title: Uninstall NGINX Agent
+canonical: /nginx-one-console/agent/install-upgrade/uninstall/
 toc: false
 weight: 500
 f5-content-type: how-to

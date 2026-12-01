@@ -1,5 +1,6 @@
 ---
 title: NGINX App Protect 1.0
+canonical: /nginx-app-protect-dos/releases/about-1.0/
 toc: true
 weight: 260
 f5-content-type: reference

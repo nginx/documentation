@@ -1,5 +1,6 @@
 ---
 title: Enable Prometheus metrics
+canonical: /nginx-ingress-controller/lts/logging-and-monitoring/prometheus/
 toc: true
 weight: 400
 f5-content-type: how-to

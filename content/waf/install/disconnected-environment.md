@@ -1,5 +1,6 @@
 ---
 title: "Disconnected or air-gapped environments"
+canonical: /waf/install/disconnected-environment/
 weight: 500
 toc: true
 f5-content-type: how-to

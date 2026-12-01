@@ -2,6 +2,7 @@
 title: F5 NGINXaaS for Azure
 f5-subtitle: Azure native and managed SaaS load balancer and application delivery service powered by commercial grade NGINX
 url: /nginxaas-azure/
+canonical: /nginxaas-azure/
 f5-landing-page: true
 cascade:
   logo: F5-NGINXaaS-icon.svg

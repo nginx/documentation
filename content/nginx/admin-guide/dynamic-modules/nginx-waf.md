@@ -2,6 +2,7 @@
 description: Protect against Layer 7 attacks such as SQLi, XSS, CSRF, LFI, and RFI,
   with the F5 NGINX ModSecurity WAF dynamic module, supported by NGINX.
 title: NGINX ModSecurity WAF
+canonical: /nginx/admin-guide/dynamic-modules/nginx-waf/
 toc: true
 weight: 100
 f5-content-type: how-to

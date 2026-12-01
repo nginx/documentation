@@ -3,6 +3,7 @@ f5-content-type: how-to
 f5-docs: DOCS-000
 f5-product: F5 Application Delivery Service
 title: Set up security monitoring
+canonical: /app-delivery/platform/app-protect/waf-security-dashboard/set-up-security-monitoring/
 description: "Forward F5 WAF for NGINX security events to the F5 ADS Console security monitoring dashboard."
 weight: 300
 toc: true

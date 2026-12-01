@@ -1,5 +1,6 @@
 ---
 title: "Disallowed file type extensions"
+canonical: /waf/policies/disallowed-extensions/
 weight: 1000
 toc: true
 f5-content-type: reference

@@ -1,5 +1,6 @@
 ---
 title: "Configure log profiles"
+canonical: /nginx-one-console/waf-integration/log-profiles/configure-log-profiles/
 weight: 650
 toc: true
 f5-content-type: how-to

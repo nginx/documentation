@@ -1,5 +1,6 @@
 ---
 title: Connect F5 WAF for NGINX to NGINX Security Monitoring
+canonical: /nginx-ingress-controller/tutorials/security-monitoring/
 toc: true
 weight: 1800
 f5-content-type: how-to

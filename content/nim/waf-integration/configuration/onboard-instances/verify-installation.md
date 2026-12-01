@@ -1,5 +1,6 @@
 ---
 title: Verify instance onboarding
+canonical: /nginx-instance-manager/waf-integration/configuration/onboard-instances/verify-installation/
 description: Verify that F5 WAF for NGINX instances are connected and reporting to F5 NGINX Instance Manager.
 toc: true
 weight: 300

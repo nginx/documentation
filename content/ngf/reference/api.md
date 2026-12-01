@@ -1,5 +1,6 @@
 ---
 title: API reference
+canonical: /nginx-gateway-fabric/reference/api/
 description: "API reference for NGINX Gateway Fabric custom resources under gateway.nginx.org."
 weight: 100
 f5-content-type: reference

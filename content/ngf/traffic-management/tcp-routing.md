@@ -1,5 +1,6 @@
 ---
 title: TCPRoute
+canonical: /nginx-gateway-fabric/traffic-management/tcp-routing/
 description: "Configure a TCPRoute to forward TCP connections from a Gateway listener to backend services."
 weight: 1200
 toc: true

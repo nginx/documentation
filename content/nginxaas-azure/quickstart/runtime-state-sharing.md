@@ -3,6 +3,7 @@ title: Runtime State Sharing
 weight: 100
 toc: true
 url: /nginxaas-azure/quickstart/runtime-state-sharing/
+canonical: /nginxaas-azure/quickstart/runtime-state-sharing/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

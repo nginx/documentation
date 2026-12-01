@@ -1,5 +1,6 @@
 ---
 title: Policy specification
+canonical: /nginx-ingress-controller/lts/configuration/policy-resource/policy-specification/
 weight: 200
 toc: true
 f5-content-type: reference

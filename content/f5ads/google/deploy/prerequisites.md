@@ -1,5 +1,6 @@
 ---
 title: Prerequisites
+canonical: /app-delivery/google/deploy/prerequisites/
 description: "Subscribe to F5 Application Delivery Service for Google Cloud in the Google Cloud Marketplace and link the subscription to an F5 ADS organization."
 weight: 100
 toc: false

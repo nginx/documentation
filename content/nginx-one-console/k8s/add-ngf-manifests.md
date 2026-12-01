@@ -1,5 +1,6 @@
 ---
 title: Connect NGINX Gateway Fabric with Manifests
+canonical: /nginx-one-console/k8s/add-ngf-manifests/
 toc: true
 weight: 300
 f5-content-type: how-to

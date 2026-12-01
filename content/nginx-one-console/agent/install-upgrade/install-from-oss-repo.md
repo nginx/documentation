@@ -1,5 +1,6 @@
 ---
 title: Install from Open Source repo
+canonical: /nginx-one-console/agent/install-upgrade/install-from-oss-repo/
 toc: true
 weight: 100
 f5-content-type: how-to

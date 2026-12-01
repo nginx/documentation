@@ -1,6 +1,7 @@
 ---
 description: Learn about F5 DoS for NGINX Deployment.
 title: Deployment
+canonical: /nginx-app-protect-dos/deployment-guide/learn-about-deployment/
 toc: true
 weight: 90
 f5-content-type: how-to

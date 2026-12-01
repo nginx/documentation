@@ -1,6 +1,7 @@
 ---
 description: ''
 title: Accepting the PROXY Protocol
+canonical: /nginx/admin-guide/load-balancer/using-proxy-protocol/
 toc: true
 weight: 800
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: About
+canonical: /nginx-one-console/agent/overview/about/
 weight: 100
 toc: true
 f5-content-type: concept

@@ -3,6 +3,7 @@ title: "2024"
 weight: 100
 toc: true
 url: /nginxaas-azure/changelog/archive/changelog-2024/
+canonical: /nginxaas-azure/changelog/archive/changelog-2024/
 f5-content-type: reference
 f5-product: NGINXaaS for Azure
 ---

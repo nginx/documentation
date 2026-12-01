@@ -1,5 +1,6 @@
 ---
 title: Report usage data to F5 (connected)
+canonical: /nginx-instance-manager/licensing-and-reporting/report-usage-connected-deployment/
 description: "Configure NGINX Plus to report usage data to F5 NGINX Instance Manager, and submit the report to F5 for verification in a connected (internet-accessible) environment."
 weight: 20
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: "Upgrade F5 WAF for NGINX"
+canonical: /waf/install/upgrade/
 weight: 700
 toc: false
 f5-content-type: how-to

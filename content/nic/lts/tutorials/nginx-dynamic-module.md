@@ -1,5 +1,6 @@
 ---
 title: Using NGINX Ingress Controller LTS with NGINX Dynamic Modules
+canonical: /nginx-ingress-controller/lts/tutorials/nginx-dynamic-module/
 toc: true
 weight: 1800
 f5-content-type: how-to

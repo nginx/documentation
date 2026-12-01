@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Add a file to an instance
+canonical: /nginx-one-console/nginx-configs/one-instance/add-file/
 toc: true
 weight: 300
 ---

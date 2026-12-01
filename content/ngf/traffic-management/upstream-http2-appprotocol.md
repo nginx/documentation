@@ -1,5 +1,6 @@
 ---
 title: Configure upstream HTTP/2 through Service appProtocol
+canonical: /nginx-gateway-fabric/traffic-management/upstream-http2-appprotocol/
 toc: true
 weight: 1600
 f5-content-type: how-to

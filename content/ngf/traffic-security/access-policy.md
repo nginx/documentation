@@ -1,5 +1,6 @@
 ---
 title: Define IP address allowlists and denylists
+canonical: /nginx-gateway-fabric/traffic-security/access-policy/
 description: Create an AccessPolicy to define IP address allowlists or denylists for a Gateway, HTTPRoute, or GRPCRoute.
 weight: 800
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: Advanced configuration with Snippets
+canonical: /nginx-ingress-controller/configuration/ingress-resources/advanced-configuration-with-snippets/
 toc: true
 weight: 400
 f5-content-type: how-to

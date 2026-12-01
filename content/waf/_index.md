@@ -1,6 +1,7 @@
 ---
 title: "F5 WAF for NGINX"
 url: /waf/
+canonical: /waf/
 cascade:
   logo: NGINX-App-Protect-WAF-product-icon.svg
 f5-banner:

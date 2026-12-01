@@ -2,6 +2,7 @@
 description: Load modules dynamically into F5 NGINX Plus at runtime to add specialized
   functionality, including features authored by third parties.
 title: Dynamic Modules
+canonical: /nginx/admin-guide/dynamic-modules/dynamic-modules/
 toc: true
 weight: 10
 f5-content-type: how-to

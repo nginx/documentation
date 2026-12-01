@@ -1,5 +1,6 @@
 ---
 title: Install the WAF compiler in a disconnected environment
+canonical: /nginx-instance-manager/waf-integration/configuration/install-waf-compiler/install-disconnected/
 description: Install the WAF compiler on a system without internet access by generating and transferring the package from a connected system.
 toc: true
 weight: 200

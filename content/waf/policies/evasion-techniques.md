@@ -1,5 +1,6 @@
 ---
 title: "Evasion techniques"
+canonical: /waf/policies/evasion-techniques/
 weight: 1100
 toc: true
 f5-content-type: reference

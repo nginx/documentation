@@ -1,5 +1,6 @@
 ---
 title: Secure traffic using Let's Encrypt and cert-manager
+canonical: /nginx-gateway-fabric/traffic-security/integrate-cert-manager/
 description: "Issue and manage TLS certificates for NGINX Gateway Fabric using Let's Encrypt and cert-manager."
 weight: 100
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: Routing traffic to applications
+canonical: /nginx-gateway-fabric/traffic-management/basic-routing/
 description: "Route external traffic to Kubernetes applications using NGINX Gateway Fabric."
 weight: 100
 toc: true

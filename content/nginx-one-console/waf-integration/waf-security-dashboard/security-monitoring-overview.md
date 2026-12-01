@@ -2,6 +2,7 @@
 f5-content-type: concept
 f5-product: NGINX One Console
 title: Security monitoring overview
+canonical: /nginx-one-console/waf-integration/waf-security-dashboard/security-monitoring-overview/
 description: "What the F5 WAF for NGINX security monitoring module is, the data pipeline behind it, and what you can do with the data."
 weight: 100
 toc: true

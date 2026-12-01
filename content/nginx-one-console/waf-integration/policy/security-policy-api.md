@@ -1,5 +1,6 @@
 ---
 title: "Set security policies through the API"
+canonical: /nginx-one-console/waf-integration/policy/security-policy-api/
 weight: 800
 toc: true
 f5-content-type: reference

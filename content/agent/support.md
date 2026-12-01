@@ -1,5 +1,6 @@
 ---
 title: Support
+canonical: /nginx-agent/support/
 weight: 800
 toc: false
 f5-content-type: reference

@@ -1,5 +1,6 @@
 ---
 title: Manage SSL certificates
+canonical: /nginx-instance-manager/nginx-instances/manage-certificates/
 toc: true
 weight: 650
 f5-content-type: tutorial

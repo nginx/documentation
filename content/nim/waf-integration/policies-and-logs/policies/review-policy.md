@@ -1,5 +1,6 @@
 ---
 title: Review policy
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/policies/review-policy/
 description: Review and manage stored F5 WAF for NGINX policies and their version history in F5 NGINX Instance Manager.
 toc: true
 weight: 600

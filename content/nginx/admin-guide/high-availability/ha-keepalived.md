@@ -2,6 +2,7 @@
 description: Enable high availability of F5 NGINX Plus instances in on-premises deployments,
   configuring an active-passive pair in a solution based on keepalived and VRRP.
 title: High Availability Support for NGINX Plus in On-Premises Deployments
+canonical: /nginx/admin-guide/high-availability/ha-keepalived/
 toc: true
 weight: 100
 f5-content-type: how-to

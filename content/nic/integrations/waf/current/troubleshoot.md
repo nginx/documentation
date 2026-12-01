@@ -1,5 +1,6 @@
 ---
 title: Troubleshoot the current F5 WAF for NGINX integration
+canonical: /nginx-ingress-controller/integrations/waf/current/troubleshoot/
 linkTitle: "Troubleshoot"
 description: Find and fix common problems with F5 WAF for NGINX in NGINX Ingress Controller, such as missing bundles and bundle source errors.
 weight: 700

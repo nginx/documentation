@@ -3,6 +3,7 @@ title: Migrate from Custom metrics to Platform metrics
 weight: 1000
 toc: true
 url: /nginxaas-azure/monitoring/migrate-to-platform-metrics/
+canonical: /nginxaas-azure/monitoring/migrate-to-platform-metrics/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

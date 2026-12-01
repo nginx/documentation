@@ -1,5 +1,6 @@
 ---
 title: "Virtual machine or bare metal"
+canonical: /waf/install/virtual-environment/
 weight: 100
 toc: true
 f5-banner:

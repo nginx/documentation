@@ -3,6 +3,7 @@ title: Hosting static content locally
 weight: 200
 toc: true
 url: /nginxaas-azure/quickstart/hosting-static-content/
+canonical: /nginxaas-azure/quickstart/hosting-static-content/
 f5-content-type: how-to
 f5-product: NGINXaaS for Azure
 ---

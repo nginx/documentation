@@ -1,5 +1,6 @@
 ---
 title: Publish updates to instances
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/publish/publish-to-instances/
 description: Deploy updated F5 WAF for NGINX security policies, log profiles, signatures, and threat campaigns to your NGINX instances or instance groups using the Publish API.
 toc: true
 weight: 100

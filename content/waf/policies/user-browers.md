@@ -1,5 +1,6 @@
 ---
 title: "User-defined browser control"
+canonical: /waf/policies/user-browers/
 weight: 2050
 toc: true
 f5-content-type: reference

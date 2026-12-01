@@ -2,6 +2,7 @@
 description: Crop, resize, rotate, and perform other transformations on GIF, JPEG,
   and PNG images, with the Image-Filter dynamic module supported by NGINX, Inc.
 title: Image-Filter
+canonical: /nginx/admin-guide/dynamic-modules/image-filter/
 toc: true
 weight: 100
 f5-content-type: how-to

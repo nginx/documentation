@@ -1,5 +1,6 @@
 ---
 title: Use Helm to Install NGINX Ingress Controller with NGINX Open Source
+canonical: /nginx-ingress-controller/install/helm/open-source/
 linkTitle: NGINX Open Source
 toc: true
 weight: 100

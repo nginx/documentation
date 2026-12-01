@@ -1,5 +1,6 @@
 ---
 title: UDPRoute
+canonical: /nginx-gateway-fabric/traffic-management/udp-routing/
 description: "Configure a UDPRoute to forward UDP packets from a Gateway listener to backend services."
 weight: 1300
 toc: true

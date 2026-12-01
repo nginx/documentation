@@ -1,5 +1,6 @@
 ---
 title: Command-line reference guide
+canonical: /nginx-gateway-fabric/reference/cli-help/
 description: "Reference the command-line options for the NGINX Gateway Fabric container executable."
 weight: 100
 toc: true

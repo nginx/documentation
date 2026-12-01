@@ -1,5 +1,6 @@
 ---
 title: Optimize NGINX proxy gateway for large data planes
+canonical: /nginx-instance-manager/system-configuration/configure-gateway/
 toc: true
 weight: 400
 f5-content-type: tutorial

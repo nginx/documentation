@@ -1,5 +1,6 @@
 ---
 title: Data plane configuration
+canonical: /nginx-gateway-fabric/how-to/data-plane-configuration/
 description: "Dynamically update global NGINX data plane configuration for NGINX Gateway Fabric."
 weight: 500
 toc: true

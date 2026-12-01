@@ -2,6 +2,7 @@
 description: Capture information from the client IP address in variables, using the
   MaxMind GeoIP databases, with the GeoIP dynamic module supported by NGINX, Inc.
 title: GeoIP
+canonical: /nginx/admin-guide/dynamic-modules/geoip/
 toc: true
 weight: 100
 f5-content-type: how-to

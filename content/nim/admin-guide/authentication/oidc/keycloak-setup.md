@@ -1,5 +1,6 @@
 ---
 title: 'Keycloak: Set up OIDC authentication'
+canonical: /nginx-instance-manager/admin-guide/authentication/oidc/keycloak-setup/
 toc: true
 weight: 400
 f5-content-type: tutorial

@@ -1,5 +1,6 @@
 ---
 title: About
+canonical: /nginx-ingress-controller/overview/about/
 weight: 100
 f5-content-type: reference
 f5-product: NGINX Ingress Controller

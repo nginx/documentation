@@ -1,5 +1,6 @@
 ---
 title: "Lab 5: Upgrade NGINX Plus to the latest version"
+canonical: /nginx-one-console/workshops/lab5/upgrade-nginx-plus-to-latest-version/
 weight: 500
 toc: true
 f5-content-type: tutorial

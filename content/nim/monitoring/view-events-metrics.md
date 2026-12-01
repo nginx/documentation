@@ -1,5 +1,6 @@
 ---
 title: View events and metrics
+canonical: /nginx-instance-manager/monitoring/view-events-metrics/
 description: Learn how to view events and metrics in F5 NGINX Instance Manager.
 toc: true
 weight: 300

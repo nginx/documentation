@@ -1,5 +1,6 @@
 ---
 title: "Set up security alerts"
+canonical: /nginx-one-console/secure-your-fleet/set-up-security-alerts/
 weight: 500
 toc: true
 f5-content-type: how-to

@@ -1,5 +1,6 @@
 ---
 title: Enable Service Insight
+canonical: /nginx-ingress-controller/lts/logging-and-monitoring/service-insight/
 toc: true
 weight: 600
 f5-content-type: how-to

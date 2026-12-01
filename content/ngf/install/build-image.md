@@ -1,5 +1,6 @@
 ---
 title: Build NGINX Gateway Fabric
+canonical: /nginx-gateway-fabric/install/build-image/
 description: "Build custom NGINX Gateway Fabric and NGINX container images from source."
 weight: 500
 toc: true

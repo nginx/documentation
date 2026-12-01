@@ -1,5 +1,6 @@
 ---
 title: Advanced configuration with Annotations
+canonical: /nginx-ingress-controller/configuration/ingress-resources/advanced-configuration-with-annotations/
 toc: true
 weight: 200
 f5-content-type: how-to

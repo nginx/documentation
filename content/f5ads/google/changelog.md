@@ -1,5 +1,6 @@
 ---
 title: "Changelog"
+canonical: /app-delivery/google/changelog/
 description: "Latest updates, new features, and resolved bugs in F5 Application Delivery Service for Google Cloud."
 weight: 1000
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: Use Manifests to install NGINX Gateway Fabric with NGINX Plus
+canonical: /nginx-gateway-fabric/install/manifests/plus/
 description: "Install NGINX Gateway Fabric with NGINX Plus using Kubernetes manifests."
 linkTitle: NGINX Plus
 weight: 200

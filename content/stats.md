@@ -1,5 +1,6 @@
 ---
 title: Shortcode report
+canonical: /stats/
 description: Shortcode report
 f5-content-type: reference
 toc: true

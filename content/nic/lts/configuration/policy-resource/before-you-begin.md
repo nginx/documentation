@@ -1,5 +1,6 @@
 ---
 title: Before you begin
+canonical: /nginx-ingress-controller/lts/configuration/policy-resource/before-you-begin/
 weight: 100
 toc: false
 f5-content-type: concept

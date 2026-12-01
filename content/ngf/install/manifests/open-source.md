@@ -1,5 +1,6 @@
 ---
 title: Use Manifests to install NGINX Gateway Fabric with NGINX Open Source
+canonical: /nginx-gateway-fabric/install/manifests/open-source/
 description: "Install NGINX Gateway Fabric with NGINX Open Source using Kubernetes manifests."
 linkTitle: NGINX Open Source
 weight: 100

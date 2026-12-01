@@ -1,5 +1,6 @@
 ---
 title: Create and deploy profiles (REST API)
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/log-profiles/create-log-profile/
 description: Create and upload a new F5 WAF for NGINX security log profile to F5 NGINX Instance Manager using the REST API.
 toc: true
 weight: 600

@@ -2,6 +2,7 @@
 description: Analyze your software performance by instrumenting, generating, collecting,
   and exporting telemetry data.
 title: OpenTelemetry
+canonical: /nginx/admin-guide/dynamic-modules/opentelemetry/
 toc: true
 weight: 100
 f5-content-type: how-to

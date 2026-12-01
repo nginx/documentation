@@ -1,5 +1,6 @@
 ---
 title: Deploy a Gateway for data plane instances
+canonical: /nginx-gateway-fabric/install/deploy-data-plane/
 description: "Deploy NGINX data plane instances by creating a Gateway and related custom resources."
 weight: 600
 toc: true

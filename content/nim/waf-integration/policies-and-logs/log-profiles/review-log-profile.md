@@ -1,5 +1,6 @@
 ---
 title: Review log profiles
+canonical: /nginx-instance-manager/waf-integration/policies-and-logs/log-profiles/review-log-profile/
 weight: 400
 toc: true
 f5-content-type: how-to

@@ -3,6 +3,7 @@
 title: F5 NGINX Ingress Controller
 # The URL is the base of the deployed path, becoming "docs.nginx.com/<url>/<other-pages>"
 url: /nginx-ingress-controller/
+canonical: /nginx-ingress-controller/
 # The cascade directive applies its nested parameters down the page tree until overwritten
 cascade:
   # The logo file is resolved from the theme, in the folder /static/images/icons/

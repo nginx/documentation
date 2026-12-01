@@ -2,6 +2,7 @@
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Manage certificates
+canonical: /nginx-one-console/nginx-configs/certificates/manage-certificates/
 toc: true
 weight: 100
 aliases: /nginx-one/how-to/certificates/manage-certificates/

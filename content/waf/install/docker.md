@@ -1,5 +1,6 @@
 ---
 title: "Docker"
+canonical: /waf/install/docker/
 weight: 400
 toc: true
 f5-content-type: how-to

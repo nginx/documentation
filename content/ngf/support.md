@@ -1,5 +1,6 @@
 ---
 title: Support
+canonical: /nginx-gateway-fabric/support/
 description: "Learn about support options and policies for NGINX Gateway Fabric."
 weight: 800
 toc: true

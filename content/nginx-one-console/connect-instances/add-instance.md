@@ -3,6 +3,7 @@ description: ''
 f5-content-type: how-to
 f5-product: NGINX One Console
 title: Add an NGINX instance
+canonical: /nginx-one-console/connect-instances/add-instance/
 toc: true
 weight: 300
 ---

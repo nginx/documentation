@@ -1,5 +1,6 @@
 ---
 title: Use a third-party forward proxy
+canonical: /nginx-instance-manager/system-configuration/configure-forward-proxy/
 weight: 2
 toc: true
 f5-content-type: how-to

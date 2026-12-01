@@ -1,6 +1,7 @@
 ---
 title: Deploy using the Azure portal
 url: /nginxaas-azure/getting-started/create-deployment/deploy-azure-portal/
+canonical: /nginxaas-azure/getting-started/create-deployment/deploy-azure-portal/
 toc: true
 weight: 100
 f5-content-type: how-to

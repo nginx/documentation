@@ -1,6 +1,7 @@
 ---
 title: Manage NGINX configs
 url: /nginx-instance-manager/nginx-configs/
+canonical: /nginx-instance-manager/nginx-configs/
 weight: 70
 f5-product: NGINX Instance Manager
 f5-content-type: landing-page

@@ -1,5 +1,6 @@
 ---
 title: "Set log profiles through the API"
+canonical: /nginx-one-console/waf-integration/log-profiles/log-profile-api/
 weight: 810
 toc: true
 f5-content-type: reference

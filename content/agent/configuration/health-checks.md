@@ -1,5 +1,6 @@
 ---
 title: Health checks
+canonical: /nginx-agent/configuration/health-checks/
 weight: 400
 toc: true
 f5-content-type: how-to

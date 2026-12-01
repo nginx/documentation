@@ -1,5 +1,6 @@
 ---
 title: Use NGINX Amplify Agent with Docker
+canonical: /nginx-amplify/nginx-amplify-agent/install/using-amplify-agent-docker/
 description: Learn how to use F5 NGINX Amplify Agent with Docker.
 weight: 500
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: Enable OpenTracing (Removed in v5.0.0)
+canonical: /nginx-ingress-controller/logging-and-monitoring/opentracing/
 toc: true
 weight: 700
 f5-content-type: how-to

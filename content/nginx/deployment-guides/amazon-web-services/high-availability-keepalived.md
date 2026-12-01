@@ -2,6 +2,7 @@
 description: Create a highly available active-passive deployment of F5 NGINX Plus
   on AWS with a solution combining keepalived and the AWS Elastic IP address feature.
 title: Active-Passive HA for NGINX Plus on AWS Using Elastic IP Addresses
+canonical: /nginx/deployment-guides/amazon-web-services/high-availability-keepalived/
 toc: true
 weight: 200
 f5-content-type: how-to

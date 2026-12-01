@@ -1,5 +1,6 @@
 ---
 title: "Lab 4: Config Sync Groups"
+canonical: /nginx-one-console/workshops/lab4/config-sync-groups/
 weight: 400
 toc: true
 f5-content-type: tutorial

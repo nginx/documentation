@@ -1,5 +1,6 @@
 ---
 title: Configure telemetry and web analytics
+canonical: /nginx-instance-manager/system-configuration/configure-telemetry/
 toc: true
 weight: 260
 f5-content-type: how-to

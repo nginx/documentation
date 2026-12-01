@@ -1,5 +1,6 @@
 ---
 title: Upgrade NGINX Agent
+canonical: /nginx-one-console/agent/install-upgrade/update/
 toc: true
 weight: 400
 f5-content-type: how-to

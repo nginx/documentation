@@ -1,5 +1,6 @@
 ---
 title: Overview and architecture
+canonical: /app-delivery/aws/overview/
 description: "Overview of F5 Application Delivery Service for AWS architecture, capabilities, and how it integrates with your AWS environment."
 weight: 100
 toc: true

@@ -1,5 +1,6 @@
 ---
 title: "XML and JSON content"
+canonical: /waf/policies/xml-json-content/
 weight: 2300
 toc: true
 f5-content-type: reference
