@@ -1,6 +1,6 @@
 ---
 title: Analyzer
-canonical: /nginx-amplify/user-interface/analyzer/
+canonical: /nginx-amplify/analyzer/
 description: Learn about the Analyzer page of the User Interface.
 weight: 50
 toc: false

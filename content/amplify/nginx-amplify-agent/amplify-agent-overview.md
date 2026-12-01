@@ -1,6 +1,6 @@
 ---
 title: NGINX Amplify Agent Overview
-canonical: /nginx-amplify/nginx-amplify-agent/amplify-agent-overview/
+canonical: /nginx-amplify/amplify-agent-overview/
 description: Learn about F5 NGINX Amplify Agent.
 weight: 1
 toc: true

@@ -1,6 +1,6 @@
 ---
 title: NGINX Configuration Analysis
-canonical: /nginx-amplify/nginx-amplify-agent/configuration-analysis/
+canonical: /nginx-amplify/configuration-analysis/
 description: Learn about F5 NGINX Amplify Agent's configuration analysis feature.
 weight: 600
 toc: true

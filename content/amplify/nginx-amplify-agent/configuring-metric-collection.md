@@ -1,6 +1,6 @@
 ---
 title: Configuring NGINX for Metric Collection
-canonical: /nginx-amplify/nginx-amplify-agent/configuring-metric-collection/
+canonical: /nginx-amplify/configuring-metric-collection/
 description: Learn how to configure NGINX Instances to collect data.
 weight: 400
 toc: true

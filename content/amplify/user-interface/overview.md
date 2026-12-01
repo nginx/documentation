@@ -1,6 +1,6 @@
 ---
 title: Overview
-canonical: /nginx-amplify/user-interface/overview/
+canonical: /nginx-amplify/overview/
 description: Learn about the Overview page of the User Interface.
 weight: 10
 toc: true

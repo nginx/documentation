@@ -1,6 +1,6 @@
 ---
 title: Overview and Main Components
-canonical: /nginx-amplify/overview/overview-main-components/
+canonical: /nginx-amplify/overview-main-components/
 description: Learn about F5 NGINX Amplify and its main components.
 weight: 10
 toc: true

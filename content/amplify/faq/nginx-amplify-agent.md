@@ -1,6 +1,6 @@
 ---
 title: NGINX Amplify Agent
-canonical: /nginx-amplify/faq/nginx-amplify-agent/
+canonical: /nginx-amplify/nginx-amplify-agent/
 description: Questions about F5 NGINX Amplify Agent
 weight: 20
 toc: true

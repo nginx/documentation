@@ -1,6 +1,6 @@
 ---
 title: Graphs
-canonical: /nginx-amplify/user-interface/graphs/
+canonical: /nginx-amplify/graphs/
 description: Learn about the Graphs page of the User Interface.
 weight: 20
 toc: false

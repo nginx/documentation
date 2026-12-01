@@ -1,6 +1,6 @@
 ---
 title: Metadata and Metrics Collection
-canonical: /nginx-amplify/nginx-amplify-agent/metadata-metrics-collection/
+canonical: /nginx-amplify/metadata-metrics-collection/
 description: Learn how F5 NGINX Amplify Agent collects data.
 weight: 200
 toc: true

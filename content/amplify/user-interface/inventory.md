@@ -1,6 +1,6 @@
 ---
 title: Inventory
-canonical: /nginx-amplify/user-interface/inventory/
+canonical: /nginx-amplify/inventory/
 description: Learn about the Inventory page of the User Interface.
 weight: 30
 toc: false

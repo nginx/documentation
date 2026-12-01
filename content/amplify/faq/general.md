@@ -1,6 +1,6 @@
 ---
 title: General
-canonical: /nginx-amplify/faq/general/
+canonical: /nginx-amplify/general/
 description: General questions about F5 NGINX Amplify
 weight: 10
 toc: true

@@ -1,6 +1,6 @@
 ---
 title: Detecting and Monitoring NGINX Instances
-canonical: /nginx-amplify/nginx-amplify-agent/detecting-monitoring-instances/
+canonical: /nginx-amplify/detecting-monitoring-instances/
 description: Learn how F5 NGINX Amplify Agent detects NGINX Instances.
 weight: 300
 toc: true

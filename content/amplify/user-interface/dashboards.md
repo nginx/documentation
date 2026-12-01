@@ -1,6 +1,6 @@
 ---
 title: Dashboards
-canonical: /nginx-amplify/user-interface/dashboards/
+canonical: /nginx-amplify/dashboards/
 description: Learn about the Dashboards page of the User Interface.
 weight: 40
 toc: false

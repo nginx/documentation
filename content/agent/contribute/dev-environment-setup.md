@@ -1,6 +1,6 @@
 ---
 title: "Development environment setup"
-canonical: /nginx-agent/contribute/dev-environment-setup/
+canonical: /nginx-agent/dev-environment-setup/
 toc: true
 f5-content-type: how-to
 f5-product: NGINX Agent

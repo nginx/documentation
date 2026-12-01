@@ -1,6 +1,6 @@
 ---
 title: NGINX Metrics
-canonical: /nginx-amplify/metrics-metadata/nginx-metrics/
+canonical: /nginx-amplify/nginx-metrics/
 description: List of NGINX Metrics
 weight: 30
 toc: true

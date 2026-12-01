@@ -1,6 +1,6 @@
 ---
 title: Metrics and Metadata Overview
-canonical: /nginx-amplify/metrics-metadata/metrics-overview/
+canonical: /nginx-amplify/metrics-overview/
 description: Learn about the metrics and metadata F5 NGINX Amplify collects.
 weight: 10
 toc: true

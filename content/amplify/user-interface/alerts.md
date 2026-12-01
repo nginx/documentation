@@ -1,6 +1,6 @@
 ---
 title: Alerts
-canonical: /nginx-amplify/user-interface/alerts/
+canonical: /nginx-amplify/alerts/
 description: Learn about the Alerts page of the User Interface.
 weight: 60
 toc: false

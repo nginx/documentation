@@ -1,6 +1,6 @@
 ---
 title: Troubleshooting Metrics Collection
-canonical: /nginx-amplify/nginx-amplify-agent/troubleshooting-metrics-collection/
+canonical: /nginx-amplify/troubleshooting-metrics-collection/
 description: Learn what to check if F5 NGINX Amplify Agent isn't reporting metrics.
 weight: 500
 toc: true

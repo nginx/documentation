@@ -1,6 +1,6 @@
 ---
 title: Account Settings
-canonical: /nginx-amplify/user-interface/account-settings/
+canonical: /nginx-amplify/account-settings/
 description: Learn about the Account settings for the User Interface.
 weight: 70
 toc: true
