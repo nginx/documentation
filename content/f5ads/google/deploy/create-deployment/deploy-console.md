@@ -26,10 +26,10 @@ Once you have completed the subscription process, you can access the F5 ADS Cons
 
 {{< include "/f5ads/access-console.md" >}}
 
-{{< call-out class="caution" >}}
+{{% call-out class="caution" %}}
 Select the Geography that supports the region where you plan to deploy.
 See [F5 ADS for Google Cloud supported regions]({{< ref "/f5ads/google/overview.md#supported-regions" >}}).
-{{< /call-out >}}
+{{% /call-out %}}
 
 ## Create or import an NGINX configuration
 
@@ -80,10 +80,9 @@ To connect your F5 Application Delivery Service deployment to your upstream serv
 1. Create a network attachment in your new subnet. See [Google's documentation on creating a network attachment](https://cloud.google.com/vpc/docs/create-manage-network-attachments#create-network-attachments) for a step-by-step guide. Configure the **Connection preference** on the Network Attachment resource using one of the following options:
    - **Accept connections from selected projects** (recommended): This option helps maintain security by ensuring only trusted providers can connect to your service by letting you manually approve trusted connections. Add your F5 Application Delivery Service deployment's **Project ID** to the accept list to connect it to your upstream servers.
    - **Automatically accept connections for all projects**: This option lets you skip adding your deployment's Project ID to an accept list.
-
-      {{< call-out class="caution" >}}
-      For development and testing purposes, or in scenarios where speed and simplicity are prioritized over security, you have the option to configure the **Connection Preference** to **Automatically accept connections for all projects**. Please note that this approach is inherently less secure and may expose your service to unintended or unauthorized access. We encourage you to exercise caution if using the less restrictive option and to avoid using it in production or sensitive environments.
-      {{< /call-out >}}
+   {{< call-out class="caution" >}}
+   For development and testing purposes, or in scenarios where speed and simplicity are prioritized over security, you have the option to configure the **Connection Preference** to **Automatically accept connections for all projects**. Please note that this approach is inherently less secure and may expose your service to unintended or unauthorized access. We encourage you to exercise caution if using the less restrictive option and to avoid using it in production or sensitive environments.
+   {{< /call-out >}}
 
 1. Copy the network attachment value. You can find it in the Google Cloud Console by following the steps below:
    1. Go to Network Attachments at the following link: https://console.cloud.google.com/net-services/psc/list/networkAttachments?project=my-google-project (replace `my-google-project` in the URL with your project name).
@@ -152,7 +151,7 @@ To set up public connectivity for external clients, configure a [Private Service
 
 Each listening port configured on NGINX requires its own PSC network endpoint group with a matching port. You can use the following helper script to automate these steps:
 
-{{< details summary="Show helper script" >}}
+{{% details summary="Show helper script" %}}
 
    ```bash
    #!/bin/bash
@@ -322,7 +321,7 @@ Each listening port configured on NGINX requires its own PSC network endpoint gr
 
    ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Test your deployment
 

@@ -26,7 +26,7 @@ NGINX One offers the following key benefits:
 
 If you already have accessed F5 Distributed Cloud and have NGINX instances available, you can skip these sections and start to [Add your NGINX instances to NGINX One](#add-your-nginx-instances-to-nginx-one). Otherwise, take these steps to "onboard" yourself to NGINX One Console.
 
-{{< details summary="Register for a trial" >}}
+{{% details summary="Register for a trial" %}}
 
 ### Register for a trial subscription
 
@@ -37,33 +37,33 @@ If you want to register for a trial, navigate to https://account.f5.com/myf5. If
 1. Find **F5 NGINX**. Sign up for the trial. 
 1. The trial may require approval. 
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Confirm access to the F5 Distributed Cloud" >}}
+{{% details summary="Confirm access to the F5 Distributed Cloud" %}}
 
 ### Confirm access to the F5 Distributed Cloud
 
 {{< include "/nginx-one-console/cloud-access.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Confirm access to NGINX One Console" >}}
+{{% details summary="Confirm access to NGINX One Console" %}}
 
 ### Confirm access to NGINX One Console
 
 {{< include "/nginx-one-console/cloud-access-nginx.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Install an NGINX instance" >}}
+{{% details summary="Install an NGINX instance" %}}
 
 ### Install an instance of NGINX
 
 {{< include "/nginx-one-console/install-nginx.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Check you're running a supported Linux distribution" >}}
+{{% details summary="Check you're running a supported Linux distribution" %}}
 
 ### NGINX Agent installation script: supported distributions
 
@@ -80,7 +80,7 @@ If you want to register for a trial, navigate to https://account.f5.com/myf5. If
 | Rocky Linux                  | 8, 9                 | x86_64, aarch64 |
 | Ubuntu                       | 20.04 LTS, 22.04 LTS | x86_64, aarch64 |
 
-{{< /details >}}
+{{% /details %}}
 
 ## Add your NGINX instances to NGINX One
 

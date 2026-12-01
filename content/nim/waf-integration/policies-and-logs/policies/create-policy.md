@@ -126,7 +126,7 @@ Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX I
 
 {{< /details >}}
 
-{{< details summary="JSON response" open=true >}}
+{{% details summary="JSON response" open=true %}}
 
 ```json
 {
@@ -147,7 +147,7 @@ Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX I
 
 Where `<POLICY_UID>` is the unique identifier (UID) of the security policy.
 
-{{< /details >}}
+{{% /details %}}
 
 {{%/tab%}}
 
