@@ -329,6 +329,41 @@ spec:
 
 For additional information, view the [Advanced configuration with Snippets]({{< ref "/nic/configuration/ingress-resources/advanced-configuration-with-snippets.md" >}}) topic.
 
+### TLS Passthrough socket files
+
+NGINX Ingress Controller passes the traffic for each TLS Passthrough TransportServer through a Unix socket file in `/var/lib/nginx/`.
+By default, the file name is the SHA-256 hash of `<NAMESPACE>/<NAME>`, and every socket path is 96 characters long:
+
+```text
+/var/lib/nginx/passthrough-<SHA256_HASH>.sock
+```
+
+Linux limits Unix socket paths to 107 characters, so a fixed-length path works for any namespace and name.
+Only NGINX Ingress Controller uses these socket files, so most deployments need no changes.
+
+To find the socket file of a TransportServer, get the hash of its namespace and name:
+
+```shell
+echo -n "<NAMESPACE>/<NAME>" | sha256sum
+```
+
+You can also read the `listen` directive in `/etc/nginx/stream-conf.d/ts_<NAMESPACE>_<NAME>.conf`.
+
+{{< call-out class="important" >}}
+
+If a stream snippet refers to a socket file by its `/var/lib/nginx/passthrough-<NAMESPACE>_<NAME>.sock` path, turn off hashed socket names. With hashed names, that file doesn't exist and the snippet stops working.
+
+{{< /call-out >}}
+
+To turn off hashed socket names, use one of these settings:
+
+- The [`-tls-passthrough-hashed-socket-names=false`]({{< ref "/nic/configuration/global-configuration/command-line-arguments.md#cmdoption-tls-passthrough-hashed-socket-names" >}}) command-line argument
+- The `controller.tlsPassthroughHashedSocketNames: false` Helm parameter
+
+When hashed socket names are off, NGINX Ingress Controller logs a warning at startup.
+It also rejects a TLS Passthrough TransportServer if its namespace and name together exceed 74 characters.
+A longer socket path exceeds the Linux limit, and NGINX can't load the configuration.
+
 ### Validation
 
 Two types of validation are available for the TransportServer resource:
