@@ -80,7 +80,7 @@ including supported proto3 syntax requirements and import resolution, see
 
 To upload many `.proto` files in one entry, package them with their directory structure in a `.tgz` bundle. The following steps use these sample files. Save each file to the path shown:
 
-{{< details summary="Sample files" >}}
+{{% details summary="Sample files" %}}
 
 `payment_service.proto` is the primary gRPC service definition:
 
@@ -139,7 +139,7 @@ paths:
           description: Payment details
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 1. Create a directory structure that matches the import paths:
 
@@ -281,7 +281,7 @@ curl -X POST https://<NIM_FQDN>/api/platform/v1/security/policies \
 
 Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX Instance Manager host and `<ACCESS_TOKEN>` with your access token.
 
-{{< details summary="JSON request" open=true >}}
+{{% details summary="JSON request" open=true %}}
 
 ```json
 {
@@ -305,7 +305,7 @@ Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX I
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 Each `file_references` entry has the following fields:
 

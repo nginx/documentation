@@ -26,7 +26,7 @@ The default locations of configuration files for NGINX Agent are `/etc/nginx-age
 
 Examples of the configuration files are provided below:
 
-{{< details summary="Open nginx-agent.conf example">}}
+{{% details summary="Open nginx-agent.conf example" %}}
 
 {{< call-out class="note" >}}
 In the following example `nginx-agent.conf` file, you can change the `server.host` and `server.grpcPort` to connect to the control plane.
@@ -110,9 +110,9 @@ nginx_app_protect:
   precompiled_publication: true
 ```
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Open dynamic-agent.conf example">}}
+{{% details summary="Open dynamic-agent.conf example" %}}
 
 {{< call-out class="note" >}}
 Default location in Linux environments: `/var/lib/nginx-agent/agent-dynamic.conf`
@@ -142,7 +142,7 @@ tags:
   - qa
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## CLI Flags & Environment Variables
 
@@ -235,7 +235,7 @@ Default location in FreeBSD environments: `/var/db/nginx-agent/agent-dynamic.con
 
 By default, NGINX Agent rotates logs daily using logrotate with the following configuration:
 
-{{< details summary="Logrotate configuration example" >}}
+{{% details summary="Logrotate configuration example" %}}
 
 ``` yaml
 /var/log/nginx-agent/*.log
@@ -258,7 +258,7 @@ By default, NGINX Agent rotates logs daily using logrotate with the following co
    notifempty
 }
 ```
-{{< /details >}}
+{{% /details %}}
 
 If you need to change the default configuration, update the file at `/etc/logrotate.d/nginx-agent`.
 

@@ -35,7 +35,7 @@ To remove the NGINX Gateway Fabric custom resource definitions, run:
 kubectl delete -f https://raw.githubusercontent.com/nginx/nginx-gateway-fabric/v{{< version-ngf >}}/deploy/crds.yaml
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 customresourcedefinition.apiextensions.k8s.io "authenticationfilters.gateway.nginx.org" deleted
@@ -50,7 +50,7 @@ customresourcedefinition.apiextensions.k8s.io "snippetspolicies.gateway.nginx.or
 customresourcedefinition.apiextensions.k8s.io "upstreamsettingspolicies.gateway.nginx.org" deleted
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Remove the Gateway API resources
 
@@ -76,7 +76,7 @@ kubectl kustomize "https://github.com/nginx/nginx-gateway-fabric/config/crd/gate
 
 {{< /tabs >}}
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 customresourcedefinition.apiextensions.k8s.io "backendtlspolicies.gateway.networking.k8s.io" deleted
@@ -87,4 +87,4 @@ customresourcedefinition.apiextensions.k8s.io "httproutes.gateway.networking.k8s
 customresourcedefinition.apiextensions.k8s.io "referencegrants.gateway.networking.k8s.io" deleted
 ```
 
-{{< /details >}}
+{{% /details %}}

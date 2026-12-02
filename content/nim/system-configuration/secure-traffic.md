@@ -34,7 +34,7 @@ Starting with NGINX Plus R33, you must also enable `ssl_verify` to verify the SS
 
 The example below shows how to set up SSL termination for NGINX Instance Manager:
 
-{{< details summary="/etc/nginx/conf.d/nms-http.conf" >}}
+{{% details summary="/etc/nginx/conf.d/nms-http.conf" %}}
 
 ```nginx
 # Main external HTTPS server, needs port 443
@@ -55,7 +55,7 @@ server {
     ssl_client_certificate  /etc/nms/certs/ca.pem;
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Mutual Client Certificate Authentication Setup (mTLS)
 
@@ -86,10 +86,8 @@ To generate the necessary certificates, follow these steps. You can modify these
    - Use the following example script to generate the certificates for your CA, server, and client. Save the script as `make_certs.sh`.
 
 
-    {{< details summary="make_certs.sh" >}}
-
-
-    ```shell
+   {{% details summary="make_certs.sh" %}}
+   ```shell
     #!/bin/shell
     set -e
 
@@ -181,13 +179,12 @@ To generate the necessary certificates, follow these steps. You can modify these
     make_server
     make_agent
     ```
-
-    {{< /details >}}
+    {{% /details %}}
 
 3. **Place the configuration files**:
    - Put the following OpenSSL `.cnf` files in the same directory as the `make_certs.sh` script. These files are needed to configure the certificate authority and generate the appropriate certificates.
 
-    {{< details summary="ca.cnf" >}}
+    {{% details summary="ca.cnf" %}}
 
     {{<icon "download">}} {{<link "/admin/encrypt/ca.cnf" "ca.cnf">}}
 
@@ -213,9 +210,9 @@ To generate the necessary certificates, follow these steps. You can modify these
     subjectKeyIdentifier = hash
     ```
 
-    {{< /details >}}
+    {{% /details %}}
 
-    {{< details summary="intermediate.cnf" >}}
+    {{% details summary="intermediate.cnf" %}}
 
     ``` yaml
     [req]
@@ -239,9 +236,9 @@ To generate the necessary certificates, follow these steps. You can modify these
     subjectKeyIdentifier = hash
     ```
 
-    {{< /details >}}
+    {{% /details %}}
 
-    {{< details summary="server.cnf" >}}
+    {{% details summary="server.cnf" %}}
 
     ``` yaml
     [req]
@@ -274,9 +271,9 @@ To generate the necessary certificates, follow these steps. You can modify these
 
     Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX Instance Manager host and `<NIM_IP>` with the IP address of your NGINX Instance Manager host.
 
-    {{< /details >}}
+    {{% /details %}}
 
-    {{< details summary="agent.cnf" >}}
+    {{% details summary="agent.cnf" %}}
 
     ``` yaml
     [req]
@@ -301,7 +298,7 @@ To generate the necessary certificates, follow these steps. You can modify these
     extendedKeyUsage = critical, clientAuth
     ```
 
-    {{< /details >}}
+    {{% /details %}}
 
 4. **Run the script**:
     - After saving the script, make it executable and run it to generate the certificates.
@@ -328,7 +325,7 @@ To generate the necessary certificates, follow these steps. You can modify these
 
     {{< call-out class="note" >}}For additional information about TLS configurations for the NGINX Agent, refer to the [NGINX Agent TLS Settings](https://docs.nginx.com/nginx-agent/configuration/encrypt-communication/) topic. {{< /call-out>}}
 
-   {{< details summary="/etc/nginx-agent/nginx-agent.conf" >}}
+    {{% details summary="/etc/nginx-agent/nginx-agent.conf" %}}
 
     ```yaml {hl_lines=[8,22,23,24,25]}
     #
@@ -384,7 +381,7 @@ To generate the necessary certificates, follow these steps. You can modify these
     config_dirs: "/etc/nginx:/usr/local/etc/nginx"
     ```
 
-    {{< /details >}}
+    {{% /details %}}
 
 7. Copy `ca.pem`, `server.crt`, and `server.key` to NGINX Instance Manager.
 

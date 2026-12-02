@@ -8,22 +8,22 @@ If your deployment used NGINX Plus, you should also remove the secrets created f
 kubectl delete secret nplus-license
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 secret "nplus-license" deleted
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ```shell
 kubectl delete secret regcred
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 secret "regcred" deleted
 ```
 
-{{< /details >}}
+{{% /details %}}

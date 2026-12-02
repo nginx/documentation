@@ -52,7 +52,7 @@ curl -X GET https://<NIM_FQDN>/api/platform/v1/security/policies/bundles \
 
 Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX Instance Manager host and `<ACCESS_TOKEN>` with your access token.
 
-{{< details summary="JSON response" open=true >}}
+{{% details summary="JSON response" open=true %}}
 
 ```json
 {
@@ -117,7 +117,7 @@ Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX I
 
 Where `<POLICY_UID>` is the unique identifier (UID) of the security policy and `<BUNDLE_UID>` is the unique identifier (UID) of the security policy bundle.
 
-{{< /details >}}
+{{% /details %}}
 
 {{% /tab %}}
 

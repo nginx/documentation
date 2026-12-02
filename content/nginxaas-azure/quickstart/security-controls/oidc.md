@@ -129,82 +129,81 @@ With your IdP configured, you can enable OIDC on NGINXaaS for Azure.
     }
     ```
 
+   {{% details summary="Configuration example with localhost as an upstream server" %}}
 
-    {{< details summary="Configuration example with localhost as an upstream server" >}}
-
-    ```nginx
-    http {
-        # Use a public DNS resolver for OIDC discovery
-        resolver 127.0.0.1:49153 ipv4=on valid=300s;
-        keyval_zone zone=my_store:8M state=/opt/oidc_sessions.json timeout=1h sync;
-
-        # Define OIDC provider (Microsoft Entra ID example)
-        oidc_provider entra {
-            # The issuer is typically something like:
-            # https://login.microsoftonline.com/<TENANT_ID>/v2.0
-            issuer            https://login.microsoftonline.com/<TENANT_ID>/v2.0;
-
-            # Replace with your actual Entra client_id and client_secret
-            client_id         <CLIENT_ID>;
-            client_secret     <CLIENT_SECRET>;
-            session_store      my_store;
-
-            # RP‑initiated logout
-            logout_uri        /logout;
-            post_logout_uri   https://<NGINXAAS_DEPLOYMENT_FQDN>/post_logout/;
-            logout_token_hint on;
-
-            # Fetch userinfo claims
-            userinfo          on;
-        }
-
-        server {
-            listen 443 ssl;
-            server_name <NGINXAAS_DEPLOYMENT_FQDN>;
-
-            ssl_certificate /etc/ssl/certs/fullchain.pem;
-            ssl_certificate_key /etc/ssl/private/key.pem;
-
-            location / {
-                # Protect this location with Entra OIDC
-                auth_oidc entra;
-
-                # Forward OIDC claims as headers if desired
-                proxy_set_header sub   $oidc_claim_sub;
-                proxy_set_header email $oidc_claim_email;
-                proxy_set_header name  $oidc_claim_name;
-
-                proxy_pass http://127.0.0.1:8080;
-            }
-
-            location /post_logout/ {
-                return 200 "You have been logged out.\n";
-                default_type text/plain;
-            }
-        }
-
-        server {
-            # Simple test upstream server
-            listen 8080;
-
-            location / {
-                return 200 "Hello, $http_name!\nEmail: $http_email\nEntra ID sub: $http_sub\n";
-                default_type text/plain;
-            }
-        }
-    }
-
-    stream {
-        resolver 127.0.0.1:49153 valid=20s;
-
-        server {
-            listen 9000;
-            zone_sync;
-            zone_sync_server internal.nginxaas.nginx.com:9000 resolve;
-        }
-    }
-    ```
-    {{< /details >}}
+   ```nginx
+   http {
+     # Use a public DNS resolver for OIDC discovery
+     resolver 127.0.0.1:49153 ipv4=on valid=300s;
+     keyval_zone zone=my_store:8M state=/opt/oidc_sessions.json timeout=1h sync;
+   
+     # Define OIDC provider (Microsoft Entra ID example)
+     oidc_provider entra {
+         # The issuer is typically something like:
+         # https://login.microsoftonline.com/<TENANT_ID>/v2.0
+         issuer            https://login.microsoftonline.com/<TENANT_ID>/v2.0;
+   
+         # Replace with your actual Entra client_id and client_secret
+         client_id         <CLIENT_ID>;
+         client_secret     <CLIENT_SECRET>;
+         session_store      my_store;
+   
+         # RP‑initiated logout
+         logout_uri        /logout;
+         post_logout_uri   https://<NGINXAAS_DEPLOYMENT_FQDN>/post_logout/;
+         logout_token_hint on;
+   
+         # Fetch userinfo claims
+         userinfo          on;
+     }
+   
+     server {
+         listen 443 ssl;
+         server_name <NGINXAAS_DEPLOYMENT_FQDN>;
+   
+         ssl_certificate /etc/ssl/certs/fullchain.pem;
+         ssl_certificate_key /etc/ssl/private/key.pem;
+   
+         location / {
+             # Protect this location with Entra OIDC
+             auth_oidc entra;
+   
+             # Forward OIDC claims as headers if desired
+             proxy_set_header sub   $oidc_claim_sub;
+             proxy_set_header email $oidc_claim_email;
+             proxy_set_header name  $oidc_claim_name;
+   
+             proxy_pass http://127.0.0.1:8080;
+         }
+   
+         location /post_logout/ {
+             return 200 "You have been logged out.\n";
+             default_type text/plain;
+         }
+     }
+   
+     server {
+         # Simple test upstream server
+         listen 8080;
+   
+         location / {
+             return 200 "Hello, $http_name!\nEmail: $http_email\nEntra ID sub: $http_sub\n";
+             default_type text/plain;
+         }
+     }
+   }
+   
+   stream {
+     resolver 127.0.0.1:49153 valid=20s;
+   
+     server {
+         listen 9000;
+         zone_sync;
+         zone_sync_server internal.nginxaas.nginx.com:9000 resolve;
+     }
+   }
+   ```
+   {{% /details %}}
 
 1. Upload the NGINX configurations. See [Upload an NGINX configuration]({{< ref "/nginxaas-azure/getting-started/nginx-configuration/" >}}) for more details.
 
@@ -289,7 +288,7 @@ Configuring NGINXaaS for Azure with OIDC is similar as [Configuring NGINX Plus](
 
         b. Add `include conf.d/openid_connect_configuration.conf;` in the http block before the server block.
 
-   {{< details summary="Configuration example with localhost as an upstream server" >}}
+   {{% details summary="Configuration example with localhost as an upstream server" %}}
 
     ```nginx
     load_module modules/ngx_http_js_module.so;
@@ -365,7 +364,7 @@ Configuring NGINXaaS for Azure with OIDC is similar as [Configuring NGINX Plus](
         }
     }
     ```
-    {{< /details >}}
+    {{% /details %}}
 
 3. Upload the NGINX configurations. See [Upload an NGINX configuration]({{< ref "/nginxaas-azure/getting-started/nginx-configuration/" >}}) for more details.
 

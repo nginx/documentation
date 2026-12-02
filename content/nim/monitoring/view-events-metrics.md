@@ -41,7 +41,7 @@ curl -X GET --url "https://<NIM_FQDN>/api/platform/v1/analytics/events" -H "Auth
 
 Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX Instance Manager host and `<ACCESS_TOKEN>` with your access token.
 
-{{< details summary="Example response" >}}
+{{% details summary="Example response" %}}
 
 ```json
 {
@@ -115,7 +115,7 @@ Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX I
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ### Filter Events with Query Parameters
 
@@ -237,7 +237,7 @@ Querying for a unique event requires only the event's UUID.
 curl -X GET --url "https://<NIM_FQDN>/api/platform/v1/analytics/events/7cb91de6-49ae-4ddc-a8b3-3255e00b9346" -H "Authorization: Bearer <ACCESS_TOKEN>"
 ```
 
-{{< details summary="Example response" >}}
+{{% details summary="Example response" %}}
 
 ```json
 {
@@ -257,7 +257,7 @@ curl -X GET --url "https://<NIM_FQDN>/api/platform/v1/analytics/events/7cb91de6-
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## View Metrics in the User Interface
 

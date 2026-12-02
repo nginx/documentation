@@ -42,7 +42,7 @@ To learn more, see [Google's Workload Identity Federation documentation](https:/
 
 Depending on your use case, you will need to grant certain roles on specific resources. See [Google's documentation on granting access](https://cloud.google.com/iam/docs/workload-identity-federation-with-other-providers#access) for more information.
 
-{{< details summary="Grant access to export logs to a Google project">}}
+{{% details summary="Grant access to export logs to a Google project" %}}
 
 To grant access to export logs to a Google project, `$LOG_PROJECT_ID`, in the [Google Cloud Console](https://console.cloud.google.com/),
 
@@ -60,9 +60,9 @@ gcloud projects add-iam-policy-binding "$LOG_PROJECT_ID" \
     --role='roles/logging.logWriter'
 ```
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Grant access to export metrics to a Google project">}}
+{{% details summary="Grant access to export metrics to a Google project" %}}
 
 To grant access to export metrics to a Google project, `$METRIC_PROJECT_ID` in the [Google Cloud Console](https://console.cloud.google.com/), perform the following steps.
 
@@ -80,9 +80,9 @@ gcloud projects add-iam-policy-binding "$METRIC_PROJECT_ID" \
     --role='roles/monitoring.metricWriter'
 ```
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Grant access to fetch a secret from Secret Manager">}}
+{{% details summary="Grant access to fetch a secret from Secret Manager" %}}
 
 To grant access to fetch a secret, `$SECRET_ID`, in the [Google Cloud Console](https://console.cloud.google.com/),
 
@@ -102,7 +102,7 @@ gcloud secrets add-iam-policy-binding "$SECRET_ID" \
 
 If you would like to fetch more than one secret, you will need to grant access on each secret or grant access on the project your secrets are in.
 
-{{< /details >}}
+{{% /details %}}
 
 ### Update your NGINXaaS deployment with the name of your workload identity pool provider
 

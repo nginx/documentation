@@ -44,7 +44,7 @@ spec:
 EOF
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 issuer.cert-manager.io/selfsigned-issuer created
@@ -53,7 +53,7 @@ certificate.cert-manager.io/nginx-gateway-ca created
 issuer.cert-manager.io/nginx-gateway-issuer created
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 You will then need to create a server certificate for the NGINX Gateway Fabric control plane (server):
 
@@ -117,7 +117,7 @@ You should see the Secrets created in the `nginx-gateway` namespace:
 kubectl -n nginx-gateway get secrets
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 agent-tls          kubernetes.io/tls   3      3s
@@ -125,4 +125,4 @@ nginx-gateway-ca   kubernetes.io/tls   3      15s
 server-tls         kubernetes.io/tls   3      8s
 ```
 
-{{< /details >}}
+{{% /details %}}

@@ -53,387 +53,388 @@ To help you quickly visualize important metrics and logs from your NGINXaaS depl
 
 To import the dashboard:
 
-1. Copy the dashboard JSON configuration {{< details summary="Show dashboard JSON" >}}
-
-```json
-{
-  "displayName": "NGINXaaS",
-  "dashboardFilters": [
-    {
-      "filterType": "METRIC_LABEL",
-      "labelKey": "nginxaas_deployment_name",
-      "templateVariable": "nginxaas_deployment_name",
-      "valueType": "STRING_ARRAY"
-    }
-  ],
-  "description": "",
-  "labels": {},
-  "mosaicLayout": {
-    "columns": 48,
-    "tiles": [
+1. Copy the dashboard JSON configuration 
+  {{% details summary="Show dashboard JSON" %}}
+  
+  ```json
+  {
+    "displayName": "NGINXaaS",
+    "dashboardFilters": [
       {
-        "height": 16,
-        "width": 29,
-        "widget": {
-          "title": "Request + Connection rates",
-          "id": "",
-          "xyChart": {
-            "chartOptions": {
-              "displayHorizontal": false,
-              "mode": "COLOR",
-              "showLegend": false
-            },
-            "dataSets": [
-              {
-                "breakdowns": [],
-                "dimensions": [],
-                "legendTemplate": "Connections/second",
-                "measures": [],
-                "minAlignmentPeriod": "60s",
-                "plotType": "LINE",
-                "sort": [],
-                "targetAxis": "Y2",
-                "timeSeriesQuery": {
-                  "outputFullDuration": false,
-                  "timeSeriesFilter": {
-                    "aggregation": {
-                      "alignmentPeriod": "60s",
-                      "crossSeriesReducer": "REDUCE_SUM",
-                      "groupByFields": [],
-                      "perSeriesAligner": "ALIGN_RATE"
-                    },
-                    "filter": "metric.type=\"workload.googleapis.com/nginx.http.connections\" resource.type=\"generic_node\" metric.label.\"nginx_connections_outcome\"=\"ACCEPTED\" ${nginxaas_deployment_name}"
-                  },
-                  "unitOverride": ""
-                }
-              },
-              {
-                "breakdowns": [],
-                "dimensions": [],
-                "legendTemplate": "Requests/second",
-                "measures": [],
-                "minAlignmentPeriod": "60s",
-                "plotType": "LINE",
-                "sort": [],
-                "targetAxis": "Y1",
-                "timeSeriesQuery": {
-                  "outputFullDuration": false,
-                  "timeSeriesFilter": {
-                    "aggregation": {
-                      "alignmentPeriod": "60s",
-                      "crossSeriesReducer": "REDUCE_SUM",
-                      "groupByFields": [],
-                      "perSeriesAligner": "ALIGN_RATE"
-                    },
-                    "filter": "metric.type=\"workload.googleapis.com/nginx.http.requests\" resource.type=\"generic_node\" ${nginxaas_deployment_name}"
-                  },
-                  "unitOverride": ""
-                }
-              }
-            ],
-            "thresholds": [],
-            "y2Axis": {
-              "label": "Conn/s",
-              "scale": "LINEAR"
-            },
-            "yAxis": {
-              "label": "Req/s",
-              "scale": "LINEAR"
-            }
-          }
-        }
-      },
-      {
-        "xPos": 29,
-        "height": 16,
-        "width": 18,
-        "widget": {
-          "title": "Current Connections",
-          "id": "",
-          "scorecard": {
-            "breakdowns": [],
-            "dimensions": [],
-            "measures": [],
-            "sparkChartView": {
-              "sparkChartType": "SPARK_LINE"
-            },
-            "thresholds": [],
-            "timeSeriesQuery": {
-              "outputFullDuration": false,
-              "timeSeriesFilter": {
-                "aggregation": {
-                  "alignmentPeriod": "60s",
-                  "crossSeriesReducer": "REDUCE_SUM",
-                  "groupByFields": [
-                    "metric.label.\"nginx_connections_outcome\""
-                  ],
-                  "perSeriesAligner": "ALIGN_MEAN"
-                },
-                "filter": "metric.type=\"workload.googleapis.com/nginx.http.connection.count\" resource.type=\"generic_node\" ${nginxaas_deployment_name}"
-              },
-              "unitOverride": ""
-            }
-          }
-        }
-      },
-      {
-        "yPos": 16,
-        "height": 14,
-        "width": 29,
-        "widget": {
-          "title": "Response rate by Zone + Status",
-          "id": "",
-          "xyChart": {
-            "chartOptions": {
-              "displayHorizontal": false,
-              "mode": "COLOR",
-              "showLegend": false
-            },
-            "dataSets": [
-              {
-                "breakdowns": [],
-                "dimensions": [],
-                "legendTemplate": "",
-                "measures": [],
-                "minAlignmentPeriod": "60s",
-                "plotType": "LINE",
-                "sort": [],
-                "targetAxis": "Y1",
-                "timeSeriesQuery": {
-                  "outputFullDuration": false,
-                  "timeSeriesFilter": {
-                    "aggregation": {
-                      "alignmentPeriod": "60s",
-                      "crossSeriesReducer": "REDUCE_SUM",
-                      "groupByFields": [
-                        "metric.label.\"nginx_zone_name\"",
-                        "metric.label.\"nginx_status_range\""
-                      ],
-                      "perSeriesAligner": "ALIGN_RATE"
-                    },
-                    "filter": "metric.type=\"workload.googleapis.com/nginx.http.response.status\" resource.type=\"generic_node\" ${nginxaas_deployment_name}"
-                  },
-                  "unitOverride": ""
-                }
-              }
-            ],
-            "thresholds": [],
-            "yAxis": {
-              "label": "",
-              "scale": "LINEAR"
-            }
-          }
-        }
-      },
-      {
-        "yPos": 16,
-        "xPos": 29,
-        "height": 9,
-        "width": 9,
-        "widget": {
-          "title": "Current Requests",
-          "id": "",
-          "scorecard": {
-            "breakdowns": [],
-            "dimensions": [],
-            "measures": [],
-            "sparkChartView": {
-              "sparkChartType": "SPARK_LINE"
-            },
-            "thresholds": [],
-            "timeSeriesQuery": {
-              "outputFullDuration": false,
-              "timeSeriesFilter": {
-                "aggregation": {
-                  "alignmentPeriod": "60s",
-                  "crossSeriesReducer": "REDUCE_SUM",
-                  "groupByFields": [],
-                  "perSeriesAligner": "ALIGN_MEAN"
-                },
-                "filter": "metric.type=\"workload.googleapis.com/nginx.http.request.processing.count\" resource.type=\"generic_node\" metric.label.\"nginx_zone_name\"=monitoring.regex.full_match(\"..*\") ${nginxaas_deployment_name}",
-                "pickTimeSeriesFilter": {
-                  "direction": "TOP",
-                  "numTimeSeries": 12,
-                  "rankingMethod": "METHOD_MEAN"
-                }
-              },
-              "unitOverride": ""
-            }
-          }
-        }
-      },
-      {
-        "yPos": 16,
-        "xPos": 38,
-        "height": 9,
-        "width": 9,
-        "widget": {
-          "title": "Config updates",
-          "id": "",
-          "scorecard": {
-            "breakdowns": [],
-            "dimensions": [],
-            "measures": [],
-            "sparkChartView": {
-              "sparkChartType": "SPARK_LINE"
-            },
-            "thresholds": [],
-            "timeSeriesQuery": {
-              "outputFullDuration": true,
-              "timeSeriesFilter": {
-                "aggregation": {
-                  "alignmentPeriod": "60s",
-                  "crossSeriesReducer": "REDUCE_SUM",
-                  "groupByFields": [
-                    "metric.label.\"nginxaas_deployment_name\""
-                  ],
-                  "perSeriesAligner": "ALIGN_DELTA"
-                },
-                "filter": "metric.type=\"workload.googleapis.com/nginx.config.reloads\" resource.type=\"generic_node\" ${nginxaas_deployment_name}",
-                "pickTimeSeriesFilter": {
-                  "direction": "TOP",
-                  "numTimeSeries": 12,
-                  "rankingMethod": "METHOD_MEAN"
-                }
-              },
-              "unitOverride": ""
-            }
-          }
-        }
-      },
-      {
-        "yPos": 25,
-        "xPos": 29,
-        "height": 12,
-        "width": 18,
-        "widget": {
-          "title": "Upstream Status",
-          "id": "",
-          "xyChart": {
-            "chartOptions": {
-              "displayHorizontal": false,
-              "mode": "COLOR",
-              "showLegend": false
-            },
-            "dataSets": [
-              {
-                "breakdowns": [],
-                "dimensions": [],
-                "legendTemplate": "",
-                "measures": [],
-                "minAlignmentPeriod": "60s",
-                "plotType": "STACKED_AREA",
-                "sort": [],
-                "targetAxis": "Y1",
-                "timeSeriesQuery": {
-                  "outputFullDuration": false,
-                  "timeSeriesFilter": {
-                    "aggregation": {
-                      "alignmentPeriod": "60s",
-                      "crossSeriesReducer": "REDUCE_SUM",
-                      "groupByFields": [
-                        "metric.label.\"nginx_peer_state\""
-                      ],
-                      "perSeriesAligner": "ALIGN_MEAN"
-                    },
-                    "filter": "metric.type=\"workload.googleapis.com/nginx.http.upstream.peer.count\" resource.type=\"generic_node\" ${nginxaas_deployment_name}",
-                    "pickTimeSeriesFilter": {
-                      "direction": "TOP",
-                      "numTimeSeries": 12,
-                      "rankingMethod": "METHOD_MAX"
-                    }
-                  },
-                  "unitOverride": ""
-                }
-              }
-            ],
-            "thresholds": [],
-            "yAxis": {
-              "label": "",
-              "scale": "LINEAR"
-            }
-          }
-        }
-      },
-      {
-        "yPos": 30,
-        "height": 14,
-        "width": 29,
-        "widget": {
-          "title": "Upstream Response rate by Zone + Status",
-          "id": "",
-          "xyChart": {
-            "chartOptions": {
-              "displayHorizontal": false,
-              "mode": "COLOR",
-              "showLegend": false
-            },
-            "dataSets": [
-              {
-                "breakdowns": [],
-                "dimensions": [],
-                "legendTemplate": "",
-                "measures": [],
-                "minAlignmentPeriod": "60s",
-                "plotType": "LINE",
-                "sort": [],
-                "targetAxis": "Y1",
-                "timeSeriesQuery": {
-                  "outputFullDuration": false,
-                  "timeSeriesFilter": {
-                    "aggregation": {
-                      "alignmentPeriod": "60s",
-                      "crossSeriesReducer": "REDUCE_SUM",
-                      "groupByFields": [
-                        "metric.label.\"nginx_zone_name\"",
-                        "metric.label.\"nginx_status_range\""
-                      ],
-                      "perSeriesAligner": "ALIGN_RATE"
-                    },
-                    "filter": "metric.type=\"workload.googleapis.com/nginx.http.upstream.peer.responses\" resource.type=\"generic_node\" ${nginxaas_deployment_name}"
-                  },
-                  "unitOverride": ""
-                }
-              }
-            ],
-            "thresholds": [],
-            "yAxis": {
-              "label": "",
-              "scale": "LINEAR"
-            }
-          }
-        }
-      },
-      {
-        "yPos": 44,
-        "height": 16,
-        "width": 48,
-        "widget": {
-          "title": "Error Logs",
-          "logsPanel": {
-            "filter": "resource.type=\"generic_node\"\nlabels.\"log.file.name\"=\"error.log\"\nlabels.\"log.file.path\"=~\"/var/log/nginx/.*\\.log\"",
-            "resourceNames": []
-          }
-        }
-      },
-      {
-        "yPos": 60,
-        "height": 16,
-        "width": 48,
-        "widget": {
-          "title": "Access Logs",
-          "logsPanel": {
-            "filter": "resource.type=\"generic_node\"\nlabels.\"log.file.name\"=\"access.log\"\nlabels.\"log.file.path\"=~\"/var/log/nginx/.*\\.log\"",
-            "resourceNames": []
-          }
-        }
+        "filterType": "METRIC_LABEL",
+        "labelKey": "nginxaas_deployment_name",
+        "templateVariable": "nginxaas_deployment_name",
+        "valueType": "STRING_ARRAY"
       }
-    ]
+    ],
+    "description": "",
+    "labels": {},
+    "mosaicLayout": {
+      "columns": 48,
+      "tiles": [
+        {
+          "height": 16,
+          "width": 29,
+          "widget": {
+            "title": "Request + Connection rates",
+            "id": "",
+            "xyChart": {
+              "chartOptions": {
+                "displayHorizontal": false,
+                "mode": "COLOR",
+                "showLegend": false
+              },
+              "dataSets": [
+                {
+                  "breakdowns": [],
+                  "dimensions": [],
+                  "legendTemplate": "Connections/second",
+                  "measures": [],
+                  "minAlignmentPeriod": "60s",
+                  "plotType": "LINE",
+                  "sort": [],
+                  "targetAxis": "Y2",
+                  "timeSeriesQuery": {
+                    "outputFullDuration": false,
+                    "timeSeriesFilter": {
+                      "aggregation": {
+                        "alignmentPeriod": "60s",
+                        "crossSeriesReducer": "REDUCE_SUM",
+                        "groupByFields": [],
+                        "perSeriesAligner": "ALIGN_RATE"
+                      },
+                      "filter": "metric.type=\"workload.googleapis.com/nginx.http.connections\" resource.type=\"generic_node\" metric.label.\"nginx_connections_outcome\"=\"ACCEPTED\" ${nginxaas_deployment_name}"
+                    },
+                    "unitOverride": ""
+                  }
+                },
+                {
+                  "breakdowns": [],
+                  "dimensions": [],
+                  "legendTemplate": "Requests/second",
+                  "measures": [],
+                  "minAlignmentPeriod": "60s",
+                  "plotType": "LINE",
+                  "sort": [],
+                  "targetAxis": "Y1",
+                  "timeSeriesQuery": {
+                    "outputFullDuration": false,
+                    "timeSeriesFilter": {
+                      "aggregation": {
+                        "alignmentPeriod": "60s",
+                        "crossSeriesReducer": "REDUCE_SUM",
+                        "groupByFields": [],
+                        "perSeriesAligner": "ALIGN_RATE"
+                      },
+                      "filter": "metric.type=\"workload.googleapis.com/nginx.http.requests\" resource.type=\"generic_node\" ${nginxaas_deployment_name}"
+                    },
+                    "unitOverride": ""
+                  }
+                }
+              ],
+              "thresholds": [],
+              "y2Axis": {
+                "label": "Conn/s",
+                "scale": "LINEAR"
+              },
+              "yAxis": {
+                "label": "Req/s",
+                "scale": "LINEAR"
+              }
+            }
+          }
+        },
+        {
+          "xPos": 29,
+          "height": 16,
+          "width": 18,
+          "widget": {
+            "title": "Current Connections",
+            "id": "",
+            "scorecard": {
+              "breakdowns": [],
+              "dimensions": [],
+              "measures": [],
+              "sparkChartView": {
+                "sparkChartType": "SPARK_LINE"
+              },
+              "thresholds": [],
+              "timeSeriesQuery": {
+                "outputFullDuration": false,
+                "timeSeriesFilter": {
+                  "aggregation": {
+                    "alignmentPeriod": "60s",
+                    "crossSeriesReducer": "REDUCE_SUM",
+                    "groupByFields": [
+                      "metric.label.\"nginx_connections_outcome\""
+                    ],
+                    "perSeriesAligner": "ALIGN_MEAN"
+                  },
+                  "filter": "metric.type=\"workload.googleapis.com/nginx.http.connection.count\" resource.type=\"generic_node\" ${nginxaas_deployment_name}"
+                },
+                "unitOverride": ""
+              }
+            }
+          }
+        },
+        {
+          "yPos": 16,
+          "height": 14,
+          "width": 29,
+          "widget": {
+            "title": "Response rate by Zone + Status",
+            "id": "",
+            "xyChart": {
+              "chartOptions": {
+                "displayHorizontal": false,
+                "mode": "COLOR",
+                "showLegend": false
+              },
+              "dataSets": [
+                {
+                  "breakdowns": [],
+                  "dimensions": [],
+                  "legendTemplate": "",
+                  "measures": [],
+                  "minAlignmentPeriod": "60s",
+                  "plotType": "LINE",
+                  "sort": [],
+                  "targetAxis": "Y1",
+                  "timeSeriesQuery": {
+                    "outputFullDuration": false,
+                    "timeSeriesFilter": {
+                      "aggregation": {
+                        "alignmentPeriod": "60s",
+                        "crossSeriesReducer": "REDUCE_SUM",
+                        "groupByFields": [
+                          "metric.label.\"nginx_zone_name\"",
+                          "metric.label.\"nginx_status_range\""
+                        ],
+                        "perSeriesAligner": "ALIGN_RATE"
+                      },
+                      "filter": "metric.type=\"workload.googleapis.com/nginx.http.response.status\" resource.type=\"generic_node\" ${nginxaas_deployment_name}"
+                    },
+                    "unitOverride": ""
+                  }
+                }
+              ],
+              "thresholds": [],
+              "yAxis": {
+                "label": "",
+                "scale": "LINEAR"
+              }
+            }
+          }
+        },
+        {
+          "yPos": 16,
+          "xPos": 29,
+          "height": 9,
+          "width": 9,
+          "widget": {
+            "title": "Current Requests",
+            "id": "",
+            "scorecard": {
+              "breakdowns": [],
+              "dimensions": [],
+              "measures": [],
+              "sparkChartView": {
+                "sparkChartType": "SPARK_LINE"
+              },
+              "thresholds": [],
+              "timeSeriesQuery": {
+                "outputFullDuration": false,
+                "timeSeriesFilter": {
+                  "aggregation": {
+                    "alignmentPeriod": "60s",
+                    "crossSeriesReducer": "REDUCE_SUM",
+                    "groupByFields": [],
+                    "perSeriesAligner": "ALIGN_MEAN"
+                  },
+                  "filter": "metric.type=\"workload.googleapis.com/nginx.http.request.processing.count\" resource.type=\"generic_node\" metric.label.\"nginx_zone_name\"=monitoring.regex.full_match(\"..*\") ${nginxaas_deployment_name}",
+                  "pickTimeSeriesFilter": {
+                    "direction": "TOP",
+                    "numTimeSeries": 12,
+                    "rankingMethod": "METHOD_MEAN"
+                  }
+                },
+                "unitOverride": ""
+              }
+            }
+          }
+        },
+        {
+          "yPos": 16,
+          "xPos": 38,
+          "height": 9,
+          "width": 9,
+          "widget": {
+            "title": "Config updates",
+            "id": "",
+            "scorecard": {
+              "breakdowns": [],
+              "dimensions": [],
+              "measures": [],
+              "sparkChartView": {
+                "sparkChartType": "SPARK_LINE"
+              },
+              "thresholds": [],
+              "timeSeriesQuery": {
+                "outputFullDuration": true,
+                "timeSeriesFilter": {
+                  "aggregation": {
+                    "alignmentPeriod": "60s",
+                    "crossSeriesReducer": "REDUCE_SUM",
+                    "groupByFields": [
+                      "metric.label.\"nginxaas_deployment_name\""
+                    ],
+                    "perSeriesAligner": "ALIGN_DELTA"
+                  },
+                  "filter": "metric.type=\"workload.googleapis.com/nginx.config.reloads\" resource.type=\"generic_node\" ${nginxaas_deployment_name}",
+                  "pickTimeSeriesFilter": {
+                    "direction": "TOP",
+                    "numTimeSeries": 12,
+                    "rankingMethod": "METHOD_MEAN"
+                  }
+                },
+                "unitOverride": ""
+              }
+            }
+          }
+        },
+        {
+          "yPos": 25,
+          "xPos": 29,
+          "height": 12,
+          "width": 18,
+          "widget": {
+            "title": "Upstream Status",
+            "id": "",
+            "xyChart": {
+              "chartOptions": {
+                "displayHorizontal": false,
+                "mode": "COLOR",
+                "showLegend": false
+              },
+              "dataSets": [
+                {
+                  "breakdowns": [],
+                  "dimensions": [],
+                  "legendTemplate": "",
+                  "measures": [],
+                  "minAlignmentPeriod": "60s",
+                  "plotType": "STACKED_AREA",
+                  "sort": [],
+                  "targetAxis": "Y1",
+                  "timeSeriesQuery": {
+                    "outputFullDuration": false,
+                    "timeSeriesFilter": {
+                      "aggregation": {
+                        "alignmentPeriod": "60s",
+                        "crossSeriesReducer": "REDUCE_SUM",
+                        "groupByFields": [
+                          "metric.label.\"nginx_peer_state\""
+                        ],
+                        "perSeriesAligner": "ALIGN_MEAN"
+                      },
+                      "filter": "metric.type=\"workload.googleapis.com/nginx.http.upstream.peer.count\" resource.type=\"generic_node\" ${nginxaas_deployment_name}",
+                      "pickTimeSeriesFilter": {
+                        "direction": "TOP",
+                        "numTimeSeries": 12,
+                        "rankingMethod": "METHOD_MAX"
+                      }
+                    },
+                    "unitOverride": ""
+                  }
+                }
+              ],
+              "thresholds": [],
+              "yAxis": {
+                "label": "",
+                "scale": "LINEAR"
+              }
+            }
+          }
+        },
+        {
+          "yPos": 30,
+          "height": 14,
+          "width": 29,
+          "widget": {
+            "title": "Upstream Response rate by Zone + Status",
+            "id": "",
+            "xyChart": {
+              "chartOptions": {
+                "displayHorizontal": false,
+                "mode": "COLOR",
+                "showLegend": false
+              },
+              "dataSets": [
+                {
+                  "breakdowns": [],
+                  "dimensions": [],
+                  "legendTemplate": "",
+                  "measures": [],
+                  "minAlignmentPeriod": "60s",
+                  "plotType": "LINE",
+                  "sort": [],
+                  "targetAxis": "Y1",
+                  "timeSeriesQuery": {
+                    "outputFullDuration": false,
+                    "timeSeriesFilter": {
+                      "aggregation": {
+                        "alignmentPeriod": "60s",
+                        "crossSeriesReducer": "REDUCE_SUM",
+                        "groupByFields": [
+                          "metric.label.\"nginx_zone_name\"",
+                          "metric.label.\"nginx_status_range\""
+                        ],
+                        "perSeriesAligner": "ALIGN_RATE"
+                      },
+                      "filter": "metric.type=\"workload.googleapis.com/nginx.http.upstream.peer.responses\" resource.type=\"generic_node\" ${nginxaas_deployment_name}"
+                    },
+                    "unitOverride": ""
+                  }
+                }
+              ],
+              "thresholds": [],
+              "yAxis": {
+                "label": "",
+                "scale": "LINEAR"
+              }
+            }
+          }
+        },
+        {
+          "yPos": 44,
+          "height": 16,
+          "width": 48,
+          "widget": {
+            "title": "Error Logs",
+            "logsPanel": {
+              "filter": "resource.type=\"generic_node\"\nlabels.\"log.file.name\"=\"error.log\"\nlabels.\"log.file.path\"=~\"/var/log/nginx/.*\\.log\"",
+              "resourceNames": []
+            }
+          }
+        },
+        {
+          "yPos": 60,
+          "height": 16,
+          "width": 48,
+          "widget": {
+            "title": "Access Logs",
+            "logsPanel": {
+              "filter": "resource.type=\"generic_node\"\nlabels.\"log.file.name\"=\"access.log\"\nlabels.\"log.file.path\"=~\"/var/log/nginx/.*\\.log\"",
+              "resourceNames": []
+            }
+          }
+        }
+      ]
+    }
   }
-}
-```
+  ```
 
-{{< /details >}}
+  {{% /details %}}
 
 2. Go to the [Google Cloud Console](https://console.cloud.google.com/).
 3. Go to your metrics project.

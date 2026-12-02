@@ -203,6 +203,17 @@ Timeout in milliseconds which NGINX Ingress Controller will wait for a successfu
 
 Default is 60000.
 
+### -batch-reload-window <value> {#cmdoption-batch-reload-window}
+
+The maximum time in milliseconds that NGINX Ingress Controller waits to apply a pending reload during a batch of updates. When many changes arrive at once, NGINX Ingress Controller pauses reloads and processes the changes as a batch. For more information, see [When NGINX Ingress Controller reloads NGINX]({{< ref "/nic/overview/design.md#when-nginx-ingress-controller-reloads-nginx" >}}).
+
+- A higher value means fewer reloads, but NGINX can keep an outdated configuration for longer.
+- A lower value applies configuration changes sooner, but NGINX Ingress Controller reloads NGINX more often.
+
+The value can't be negative. If you set it to `0`, NGINX Ingress Controller applies a pending reload only when the task queue is empty. During continuous changes, a configuration change then waits for its reload until the changes stop.
+
+Default is 2000.
+
 ### -nginx-status {#cmdoption-nginx-status}
 
 Enable the NGINX stub_status, or the NGINX Plus API.
@@ -347,7 +358,9 @@ For more information, see [Set up topology-aware routing]({{< ref "/nic/configur
 
 ### -enable-app-protect {#cmdoption-enable-app-protect}
 
-Enables support for App Protect.
+Enables support for F5 WAF for NGINX.
+
+**Applies to:** Current and legacy F5 WAF for NGINX integrations. For the differences, see [Choose an F5 WAF for NGINX deployment]({{< ref "/nic/integrations/waf/choose-deployment.md" >}}).
 
 Requires [-nginx-plus](#cmdoption-nginx-plus).
 
@@ -355,7 +368,9 @@ Requires [-nginx-plus](#cmdoption-nginx-plus).
 
 ### -app-protect-log-level <string> {#cmdoption-app-protect-log-level}
 
-Sets log level for App Protect. Allowed values: fatal, error, warn, info, debug, trace.
+Sets log level for F5 WAF for NGINX. Allowed values: fatal, error, warn, info, debug, trace.
+
+**Applies to:** Legacy F5 WAF for NGINX integration.
 
 Requires [-nginx-plus](#cmdoption-nginx-plus) and [-enable-app-protect](#cmdoption-enable-app-protect).
 
@@ -409,13 +424,19 @@ Requires [-nginx-plus](#cmdoption-nginx-plus) and [-enable-app-protect-dos](#cmd
 
 ### -enable-app-protect-ip-intelligence {#cmdoption-enable-app-protect-ip-intelligence}
 
-Enables App Protect IP Intelligence. Defaults to `false`. *Only applies to WAF single-container deployments*.
+Enables F5 WAF for NGINX IP Intelligence. Defaults to `false`.
+
+**Applies to:** Legacy F5 WAF for NGINX integration. The current integration runs IP intelligence in the `waf-ip-intelligence` container instead.
 
 Requires [-nginx-plus](#cmdoption-nginx-plus) and [-enable-app-protect](#cmdoption-enable-app-protect).
 
 ### -plm-storage-url {#cmdoption-plm-storage-url}
 
 SeaweedFS S3 endpoint from which NGINX Ingress Controller fetches the policy and logconf bundle. Leave empty to turn off PLM support.
+
+When set, CRD-based policies use Policy Lifecycle Management (PLM) instead of in-pod compilation. NGINX Ingress Controller watches the `appprotect.f5.com/v1` CRDs that the PLM Helm chart installs, instead of the `v1beta1` CRDs.
+
+**Applies to:** Current F5 WAF for NGINX integration. For details, see [Install F5 WAF for NGINX with Policy Lifecycle Management]({{< ref "/nic/integrations/waf/current/plm-installation.md" >}}).
 
 ### -plm-storage-credentials-secret {#cmdoption-plm-storage-credentials-secret}
 

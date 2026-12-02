@@ -57,7 +57,7 @@ terraform apply --auto-approve
 
 Each region requires its own VNet, subnet(s), public IP and network security group.
 
-{{< details summary="Terraform code for necessary resources" >}}
+{{% details summary="Terraform code for necessary resources" %}}
 
 ```hcl
 # Primary Region
@@ -160,13 +160,13 @@ resource "azurerm_subnet_network_security_group_association" "secondary_virtual_
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ### Step 3: Configure app servers (upstreams)
 
 You may already have upstreams in the primary region that you wish to reverse proxy using NGINXaaS. For the sake of completion, the following example shows creation of Primary Subnet 2, NICs for the upstreams and the upstreams themselves. The upstream VMs need to be in a subnet separate from the NGINXaaS deployment subnet in the **primary region**.
 
-{{< details summary="Terraform code for creating and configuring upstreams" >}}
+{{% details summary="Terraform code for creating and configuring upstreams" %}}
 
 ```hcl
 resource "azurerm_subnet" "primary_subnet_2" {
@@ -218,7 +218,7 @@ resource "azurerm_linux_virtual_machine" "nginx_upstream_vm" {
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 {{< call-out class="note" >}}
 
@@ -230,7 +230,7 @@ As a best practice, maintain identical upstream resources in your secondary regi
 
 Peer the virtual networks so that the upstream app servers are accessible from either primary or secondary NGINXaaS deployment.
 
-{{< details summary="Terraform code for configuring virtual network peering" >}}
+{{% details summary="Terraform code for configuring virtual network peering" %}}
 
 ```hcl
 resource "azurerm_virtual_network_peering" "primary_vnet_to_secondary_vnet" {
@@ -248,7 +248,7 @@ resource "azurerm_virtual_network_peering" "secondary_vnet_to_primary_vnet" {
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 - **Subnet Peering for Overlapping VNets:**
 If overlapping address spaces are unavoidable, use subnet-level peering to selectively peer only the required subnets.
@@ -260,7 +260,7 @@ If overlapping address spaces are unavoidable, use subnet-level peering to selec
 
 Reverse proxy your upstreams using NGINXaaS. Since the virtual networks are peered, both deployments would be able to access the upstreams.
 
-{{< details summary="Terraform code for deploying and configuring primary and secondary NGINXaaS deployments" >}}
+{{% details summary="Terraform code for deploying and configuring primary and secondary NGINXaaS deployments" %}}
 
 ```hcl
 resource "azurerm_nginx_deployment" "primary_nginxaas_deployment" {
@@ -392,14 +392,14 @@ EOT
 
 Replace `<UPSTREAM_1_PRIVATE_IP>` with the private IP address of the first upstream server and `<UPSTREAM_2_PRIVATE_IP>` with the private IP address of the second upstream server.
 
-{{< /details >}}
+{{% /details %}}
 
 ### Step 6: DNS and failover
 
 - Use Azure Traffic Manager to direct traffic to the primary NGINXaaS deployment.
 - When the primary deployment is detected as being unhealthy, Azure Traffic Manager updates the public DNS record of your service to point to the public IP of the NGINXaaS deployment in the secondary region.
 
-{{< details summary="Terraform code for configuring Azure Traffic Manager to point to both NGINXaaS deployments" >}}
+{{% details summary="Terraform code for configuring Azure Traffic Manager to point to both NGINXaaS deployments" %}}
 
 ```hcl
 resource "azurerm_traffic_manager_profile" "nginxaas_failover_monitor" {
@@ -440,7 +440,7 @@ resource "azurerm_traffic_manager_external_endpoint" "secondary" {
 
 Replace `<RELATIVE_NAME>` with the relative DNS name of your Traffic Manager profile.
 
-{{< /details >}}
+{{% /details %}}
 
 ## Failover process
 

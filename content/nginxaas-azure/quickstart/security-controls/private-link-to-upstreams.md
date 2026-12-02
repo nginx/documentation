@@ -26,7 +26,7 @@ A Private Link service is an Azure resource that enables Private Link access to 
 
 The following example demonstrates this process using an existing virtual machine as the upstream.
 
-{{< details summary="Create a Private Link service with the CLI" >}}
+{{% details summary="Create a Private Link service with the CLI" %}}
 
 ### Prerequisites
 
@@ -136,7 +136,7 @@ $ az network private-link-service create \
     --location $APP_LOCATION
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Create a private endpoint
 
@@ -148,7 +148,7 @@ A private endpoint is a network interface that connects to a service powered by 
 
 The following example demonstrates this process using an existing NGINXaaS deployment and a Private Link service.
 
-{{< details summary="Create a private endpoint with the CLI" >}}
+{{% details summary="Create a private endpoint with the CLI" %}}
 
 ### Prerequisites
 
@@ -220,7 +220,7 @@ upstream {
 
 Replace `<PRIVATE_ENDPOINT_IP_ADDRESS>` with the IP address of your private endpoint.
 
-{{< /details >}}
+{{% /details %}}
 
 ## Additional Resources
 

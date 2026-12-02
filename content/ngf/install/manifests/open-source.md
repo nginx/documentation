@@ -131,7 +131,7 @@ kubectl apply -f https://raw.githubusercontent.com/nginx/nginx-gateway-fabric/v{
 
 {{< /tabs >}}
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 namespace/nginx-gateway configured
@@ -149,7 +149,7 @@ nginxgateway.gateway.nginx.org/nginx-gateway-config created
 nginxproxy.gateway.nginx.org/nginx-gateway-proxy-config created
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Verify the deployment
 

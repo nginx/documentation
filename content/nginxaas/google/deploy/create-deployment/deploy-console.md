@@ -158,7 +158,7 @@ To set up public connectivity for external clients, configure a [Private Service
 
 Each listening port configured on NGINX requires its own PSC network endpoint group with a matching port. You can use the following helper script to automate these steps:
 
-{{< details summary="Show helper script" >}}
+{{% details summary="Show helper script" %}}
 
    ```bash
    #!/bin/bash
@@ -328,7 +328,7 @@ Each listening port configured on NGINX requires its own PSC network endpoint gr
 
    ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Test your deployment
 

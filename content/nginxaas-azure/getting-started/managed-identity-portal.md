@@ -94,7 +94,7 @@ To provide the role assignments necessary for the deployment:
 Use the following Azure Resource Graph query to identify NGINXaaS deployments that do not have a system-assigned managed identity.
 
 
-{{< details summary="Azure Resource Graph Query" >}}
+{{% details summary="Azure Resource Graph Query" %}}
 
 You can run this query in the Azure Portal by navigating to **Azure Resource Graph Explorer** or by using the search bar and typing "Resource Graph Explorer".
 
@@ -107,7 +107,7 @@ Resources
 
 The query lists the name, location, resource type, resource ID, and current identity configuration of the NGINXaaS deployments that do not have a system assigned managed identity.
 
-{{< /details >}}
+{{% /details %}}
 
 ## What's next
 

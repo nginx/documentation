@@ -5,7 +5,7 @@ f5-files:
 - content/nim/licensing-and-reporting/report-usage-disconnected-deployment.md
 ---
 
-{{< details summary="Full license_usage_offline.sh script" >}}
+{{% details summary="Full license_usage_offline.sh script" %}}
 
 ```shell
 #!/bin/bash
@@ -438,4 +438,4 @@ The script's usage output uses these placeholders for values you supply as comma
 - `<PASSWORD>`: your password
 - `<MODE>`: the script execution mode, `initial` or `telemetry`
 
-{{< /details >}}
+{{% /details %}}

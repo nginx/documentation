@@ -57,7 +57,7 @@ After you download the JWT license, deploy it to your NGINX Plus instances in on
 
 Choose the option that fits your environment:  
 
-{{< details summary="Deploy with a group sync feature (recommended)" >}}
+{{% details summary="Deploy with a group sync feature (recommended)" %}}
 
 ### Deploy with a group sync feature
 
@@ -68,9 +68,9 @@ In NGINX Instance Manager, **instance groups** provide the same sync functionali
 See [Manage instance groups]({{< ref "/nim/nginx-instances/manage-instance-groups.md" >}}) for setup instructions.
 {{< /call-out >}}
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Deploy manually" >}}
+{{% details summary="Deploy manually" %}}
 
 ### Deploy manually
 
@@ -78,15 +78,15 @@ Copy the JWT license file to each NGINX Plus instance.
 
 {{< include "/licensing-and-reporting/apply-jwt.md" >}}  
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Use custom paths" >}}
+{{% details summary="Use custom paths" %}}
 
 ### Custom paths {#custom-paths}
 
 {{< include "licensing-and-reporting/custom-paths-jwt.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ## Prepare your environment for reporting {#set-up-environment}
 
@@ -94,7 +94,7 @@ NGINX Plus R33 and later must send usage reports.
 
 Choose the setup steps that match your environment:
 
-{{< details summary="Configure reporting in internet-connected environments" >}}
+{{% details summary="Configure reporting in internet-connected environments" %}}
 
 ### Internet-connected environments {#internet-connected}
 
@@ -118,9 +118,9 @@ Allow the necessary outbound traffic so reports can reach F5.
    }
    ```
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Configure reporting in network-restricted environments" >}}
+{{% details summary="Configure reporting in network-restricted environments" %}}
 
 ### Network-restricted environments {#network-restricted}
 
@@ -132,7 +132,7 @@ To configure NGINX Plus to send usage reports to NGINX Instance Manager:
 
 {{< call-out class="note" title="Forwarding reports in network-restricted environments" >}} For instructions on forwarding usage reports from NGINX Instance Manager to F5, see [Report usage data to F5 (disconnected)]({{< ref "/nim/licensing-and-reporting/report-usage-disconnected-deployment.md" >}}).{{< /call-out >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ### Postpone reporting enforcement {#postpone-reporting-enforcement}
 
@@ -160,7 +160,7 @@ How you update the JWT license depends on your NGINX Plus release and environmen
 
 {{< include "licensing-and-reporting/fcp-renewal-caution.md" >}}
 
-{{< details summary="Update the license automatically (R35 and later)" >}}
+{{% details summary="Update the license automatically (R35 and later)" %}}
 
 ### Automatic update (R35 and later) {#automatic-renewal}
 
@@ -183,9 +183,9 @@ Automatic updates only work if:
 
 If these conditions aren’t met, you must [update the JWT license manually](#manually-update-license).  
 {{< /call-out >}}
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Update the license manually (all releases)" >}}
+{{% details summary="Update the license manually (all releases)" %}}
 
 ### Manual update (all releases) {#manually-update-license}
 
@@ -198,9 +198,9 @@ If automatic updates are not available (for example, in disconnected environment
 If you manually updated your JWT license after subscription renewal, you may see this [error log message](#log-monitoring): `[notice] renewed license does not match the original one; using original license`. You don't need to take action. You can safely ignore this message. For details, see [K000159013](https://my.f5.com/manage/s/article/K000159013).
 {{< /call-out >}}
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Deferred license update" >}}
+{{% details summary="Deferred license update" %}}
 
 ### Deferred license update {#deferred-update-license}
 
@@ -228,7 +228,7 @@ The renewed JWT license token can be saved to a specified file without being app
 If you manually updated your JWT license after subscription renewal, you may see this [error log message](#log-monitoring): `[notice] renewed license does not match the original one; using original license`. You don't need to take action. You can safely ignore this message. For details, see [K000159013](https://my.f5.com/manage/s/article/K000159013).
 {{< /call-out >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ## Error log location and monitoring {#log-monitoring}
 

@@ -104,7 +104,7 @@ Be aware of the following propagation delays when making changes:
 
 Create a JSON file named `trust-policy.json` with the following content. Replace `$ORG_ID` with your organization ID, `$DEPLOYMENT_AWS_ACCOUNT_ID` with the F5 ADS AWS Account ID from the **Deployment Data** section of the **Details** tab, and `$DEPLOYMENT_ID` with your deployment ID (Option 3 only):
 
-{{< details summary="Trust policy for Option 1 or 2 (shared role)">}}
+{{% details summary="Trust policy for Option 1 or 2 (shared role)" %}}
 
 ```json
 {
@@ -135,9 +135,9 @@ Create a JSON file named `trust-policy.json` with the following content. Replace
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Trust policy for Option 3 (per-deployment role)">}}
+{{% details summary="Trust policy for Option 3 (per-deployment role)" %}}
 
 For per-deployment roles, restrict the **Principal** to the specific IAM role ARN that F5 ADS uses for your deployment:
 
@@ -170,7 +170,7 @@ For per-deployment roles, restrict the **Principal** to the specific IAM role AR
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ### Step 2: Create the IAM role
 
@@ -206,7 +206,7 @@ Record the role ARN for use in your F5 ADS deployment configuration.
 
 Add inline policies to your role to grant the permissions your deployment requires. The following sections provide example policies for common use cases.
 
-{{< details summary="Policy for CloudWatch Logs">}}
+{{% details summary="Policy for CloudWatch Logs" %}}
 
 For a full guide on monitoring and logging with F5 ADS, see [Enable monitoring]({{< ref "/f5ads/aws/monitoring/enable-monitoring.md" >}}) and [Enable NGINX logs]({{< ref "/f5ads/aws/monitoring/enable-nginx-logs.md" >}}).
 
@@ -250,9 +250,9 @@ aws iam put-role-policy --role-name $ROLE_NAME \
 }'
 ```
 
-{{< /details >}}
+{{% /details %}}
 
-{{< details summary="Policy for Secrets Manager">}}
+{{% details summary="Policy for Secrets Manager" %}}
 
 Replace `$SECRET_ARN` with the ARN of your secret. For a full guide on using AWS Secrets Manager with F5 ADS, see [Add certificates from AWS Secrets Manager]({{< ref "/f5ads/aws/deploy/ssl-tls-certificates/ssl-tls-certificates-secrets-manager.md" >}}).
 
@@ -292,7 +292,7 @@ aws iam put-role-policy --role-name $ROLE_NAME \
 }'
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ### Step 4: Add the role ARN to your F5 ADS deployment
 

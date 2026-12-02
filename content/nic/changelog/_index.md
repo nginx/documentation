@@ -13,7 +13,7 @@ This changelog lists all of the information for F5 NGINX Ingress Controller rele
 
 For older releases, check the changelogs for previous years: [2025]({{< ref "/nic/changelog/2025.md" >}}), [2024]({{< ref "/nic/changelog/2024.md" >}}), [2023]({{< ref "/nic/changelog/2023.md" >}}), [2022]({{< ref "/nic/changelog/2022.md" >}}), [2021]({{< ref "/nic/changelog/2021.md" >}}), [2020]({{< ref "/nic/changelog/2020.md" >}}), [2019]({{< ref "/nic/changelog/2019.md" >}}).
 
-{{< details summary="NGINX Ingress Controller compatibility matrix" open=false >}}
+{{% details summary="NGINX Ingress Controller compatibility matrix" open=false %}}
 
 {{< include "/nic/compatibility-tables/nic-k8s.md" >}}
 
@@ -23,7 +23,7 @@ For older releases, check the changelogs for previous years: [2025]({{< ref "/ni
 
 {{< include "/nic/compatibility-tables/nic-nap.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ## 5.8.1
 

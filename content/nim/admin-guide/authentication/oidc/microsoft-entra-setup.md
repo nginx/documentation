@@ -145,7 +145,7 @@ Configure NGINX Plus to use Microsoft Entra as the identity provider.
    - `{tenant_key}`: Replace with the **Directory (tenant) ID** obtained when [registering the application](#az-ad-register-app).
    - `{client_secret}`: Replace with the encoded client secret that was generated when [creating the client secret](#az-ad-client-secret).
 
-    {{< details summary="Example openid_configuration.conf" >}}
+    {{% details summary="Example openid_configuration.conf" %}}
 
     ```yaml
     # NGINX Instance Manager - OpenID Connect configuration
@@ -176,11 +176,11 @@ Configure NGINX Plus to use Microsoft Entra as the identity provider.
     }
     ```
 
-    {{< /details >}}
+    {{% /details %}}
 
 4. Using a text editor, open the `/etc/nginx/conf.d/nms-http.conf` configuration file and uncomment the OIDC settings starting with `#OIDC`. Comment out the Basic Authentication settings. Save the changes.
 
-    {{< details summary="Example nms-http.conf" >}}
+    {{% details summary="Example nms-http.conf" %}}
 
     ```yaml
     # NGINX Instance Manager - Instance Manager configuration
@@ -196,7 +196,7 @@ Configure NGINX Plus to use Microsoft Entra as the identity provider.
     include /etc/nms/nginx/oidc/openid_connect.conf;
     ```
 
-    {{< /details >}}
+    {{% /details %}}
 
 5. Verify that the configuration file does not contain any errors:
    ```shell

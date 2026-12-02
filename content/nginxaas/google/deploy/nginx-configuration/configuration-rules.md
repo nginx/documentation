@@ -89,7 +89,7 @@ NGINXaaS supports a limited set of NGINX directives. The directives with the "ap
 
 NGINXaaS does not yet support F5 WAF for NGINX custom security policies or logging profiles. Support is limited to the [prebuilt policies]({{< ref "/waf/policies/configuration.md#default-policy" >}}) and the [default logging profiles]({{< ref "/waf/logging/logs-overview.md#default-logging-profile-bundles" >}}).
 
-{{< details summary="Alphabetical index of directives">}}
+{{% details summary="Alphabetical index of directives" %}}
 
 [absolute_redirect](https://nginx.org/en/docs/http/ngx_http_core_module.html#absolute_redirect)\
 [accept_mutex](https://nginx.org/en/docs/ngx_core_module.html#accept_mutex)\
@@ -907,4 +907,4 @@ NGINXaaS does not yet support F5 WAF for NGINX custom security policies or loggi
 [zone (ngx_http_upstream_module)](https://nginx.org/en/docs/http/ngx_http_upstream_module.html#zone)\
 [zone (ngx_stream_upstream_module)](https://nginx.org/en/docs/stream/ngx_stream_upstream_module.html#zone)\
 
-{{< /details >}}
+{{% /details %}}

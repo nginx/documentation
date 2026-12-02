@@ -22,47 +22,47 @@ Before you install NGINX Agent for the first time on your system, you need to se
 
 ### Installing NGINX Agent on RHEL, CentOS, Rocky Linux, AlmaLinux, and Oracle Linux
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 {{< include "/agent/installation/oss/oss-rhel.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on Ubuntu
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 {{< include "/agent/installation/oss/oss-ubuntu.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on Debian
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 {{< include "/agent/installation/oss/oss-debian.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on SLES
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 {{< include "/agent/installation/oss/oss-sles.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on Alpine Linux
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 {{< include "/agent/installation/oss/oss-alpine.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on Amazon Linux 2023
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 1. Install the prerequisites:
 
@@ -100,7 +100,7 @@ Before you install NGINX Agent for the first time on your system, you need to se
     sudo nginx-agent -v
     ```
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on Amazon Linux 2
 
@@ -112,7 +112,7 @@ Before you install NGINX Agent for the first time on your system, you need to se
 
 ### Installing NGINX Agent on FreeBSD
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 1. To setup the pkg repository create the file named `/etc/pkg/nginx-agent.conf` with the following content:
 
@@ -136,4 +136,4 @@ Before you install NGINX Agent for the first time on your system, you need to se
     sudo nginx-agent -v
     ```
 
-{{< /details >}}
+{{% /details %}}

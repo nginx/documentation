@@ -79,7 +79,7 @@ To view the status of your SSL/TLS certificates, [enable monitoring]({{< ref "/n
 
 The following section describes common errors you might encounter while adding SSL/TLS certificates to your NGINXaaS deployment and how to resolve them.
 
-{{< details summary="Common certificate errors" >}}
+{{% details summary="Common certificate errors" %}}
 
 #### Error code: `ForbiddenByRbac`
 
@@ -87,7 +87,7 @@ The following section describes common errors you might encounter while adding S
 
 **Resolution:** Assign the [Key Vault Secrets User](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles#key-vault-secrets-user) role to the managed identity associated with your NGINXaaS deployment.
 
-{{< details summary="Create a role assignment using the CLI" >}}
+{{% details summary="Create a role assignment using the CLI" %}}
 
 1. Get the principal ID of the user or system assigned managed identity.
 
@@ -129,7 +129,7 @@ The following section describes common errors you might encounter while adding S
       --scope $key_vault_id
    ```
 
-{{< /details >}}
+{{% /details %}}
 
 #### Error code: `AccessDenied`
 
@@ -137,7 +137,7 @@ The following section describes common errors you might encounter while adding S
 
 **Resolution:** Assign an access policy to the managed identity associated with your NGINXaaS deployment with *Get secrets* permissions or higher. If you are using the Azure portal, assign an additional access policy to your user with *List certificates* permissions or higher.
 
-{{< details summary="Create an access policy using the CLI" >}}
+{{% details summary="Create an access policy using the CLI" %}}
 
 1. Get the principal ID of the user or system assigned managed identity.
 
@@ -175,7 +175,7 @@ The following section describes common errors you might encounter while adding S
       --secret-permissions get
    ```
 
-{{< /details >}}
+{{% /details %}}
 
 #### Error code: `ForbiddenByFirewall` or `ForbiddenByConnection`
 
@@ -187,7 +187,7 @@ Allow NGINXaaS to access the key vault through one of these mechanisms:
 
 1. [Configure Network Security Perimeter]({{< ref "/nginxaas-azure/quickstart/security-controls/certificates.md#configure-network-security-perimeter-nsp" >}}) to allow the subscription of the NGINXaaS deployment to access the key vault.
 
-{{< details summary="Create a network security perimeter using the CLI" >}}
+{{% details summary="Create a network security perimeter using the CLI" %}}
 
 1. Create a network security perimeter.
 
@@ -243,11 +243,11 @@ Allow NGINXaaS to access the key vault through one of these mechanisms:
       --subscriptions [0].id="/subscriptions/$DEP_SUBSCRIPTION_ID"
    ```
 
-{{< /details >}}
+{{% /details %}}
 
 2. Integrate with a Private Endpoint to allow NGINXaaS to fetch certificates via Azure Private Link.
 
-{{< details summary="Create a private link using the CLI" >}}
+{{% details summary="Create a private link using the CLI" %}}
 
 1. Get the resource ID of the key vault.
 
@@ -315,11 +315,11 @@ Allow NGINXaaS to access the key vault through one of these mechanisms:
       --zone-name $ZONE_NAME
    ```
 
-{{< /details >}}
+{{% /details %}}
 
 3. Allow access from Virtual Network delegated to NGINXaaS.
 
-{{< details summary="Allow Virtual Network access using the CLI" >}}
+{{% details summary="Allow Virtual Network access using the CLI" %}}
 
 1. Get the resource ID of the virtual network.
 
@@ -356,7 +356,7 @@ Allow NGINXaaS to access the key vault through one of these mechanisms:
 
 {{< call-out class="note" >}} Ensure that the Network Security Group on the subnet delegated to the NGINXaaS deployment allows outbound traffic to the internet{{< /call-out >}}
 
-{{< /details >}}
+{{% /details %}}
 
 #### Error code: `AnotherOperationInProgress`
 
@@ -382,7 +382,7 @@ Allow NGINXaaS to access the key vault through one of these mechanisms:
 
 **Resolution:** Assign an access policy to the managed identity associated with your NGINXaaS deployment with *Get secrets* permissions or higher. If you are using the Azure portal, assign an additional access policy to your user with *List certificates* permissions or higher.
 
-{{< details summary="Create an access policy using the CLI" >}}
+{{% details summary="Create an access policy using the CLI" %}}
 
 1. Get the principal ID of the user or system assigned managed identity.
 
@@ -420,7 +420,7 @@ Allow NGINXaaS to access the key vault through one of these mechanisms:
       --secret-permissions get
    ```
 
-{{< /details >}}
+{{% /details %}}
 
 #### Error code: `DuplicateFilePathError`
 
@@ -434,7 +434,7 @@ Allow NGINXaaS to access the key vault through one of these mechanisms:
 
 **Resolution:** Enable the certificate in the key vault.
 
-{{< details summary="Enable a certificate in the key vault using the CLI" >}}
+{{% details summary="Enable a certificate in the key vault using the CLI" %}}
 
 1. Get the resource ID of the certificate.
 
@@ -452,7 +452,7 @@ Allow NGINXaaS to access the key vault through one of these mechanisms:
    az keyvault certificate set-attributes --enabled true --id $certificate_id
    ```
 
-{{< /details >}}
+{{% /details %}}
 
 #### Error code: `NoCertificateContent`
 
@@ -484,4 +484,4 @@ Allow NGINXaaS to access the key vault through one of these mechanisms:
 
 **Resolution:** Ensure the file is not empty and contains properly formatted PEM certificate data.
 
-{{< /details >}}
+{{% /details %}}

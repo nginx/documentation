@@ -17,6 +17,7 @@ F5 Application Delivery Service deployment, restrictions, and available directiv
 You can upload NGINX configurations to your ${product} deployment using the F5 ADS Console:
 
 - [Upload using the console]({{< ref "/f5ads/platform/nginx-configuration/nginx-configuration-console.md" >}})
+- [Import from a tar.gz archive]({{< ref "/f5ads/platform/nginx-configuration/import-export-configuration.md" >}})
 
 The topics below explain NGINX configuration restrictions and which directives are supported, unsupported, or cannot be overridden.
 
@@ -104,7 +105,7 @@ F5 ADS supports a limited set of NGINX directives. The directives with the "app_
 
 F5 ADS does not yet support F5 WAF for NGINX custom security policies or logging profiles. Support is limited to the [prebuilt policies]({{< ref "/waf/policies/configuration.md#default-policy" >}}) and the [default logging profiles]({{< ref "/waf/logging/logs-overview.md#default-logging-profile-bundles" >}}).
 
-{{< details summary="Alphabetical index of directives">}}
+{{% details summary="Alphabetical index of directives" %}}
 
 [absolute_redirect](https://nginx.org/en/docs/http/ngx_http_core_module.html#absolute_redirect)\
 [accept_mutex](https://nginx.org/en/docs/ngx_core_module.html#accept_mutex)\
@@ -920,4 +921,4 @@ F5 ADS does not yet support F5 WAF for NGINX custom security policies or logging
 [zone (ngx_http_upstream_module)](https://nginx.org/en/docs/http/ngx_http_upstream_module.html#zone)\
 [zone (ngx_stream_upstream_module)](https://nginx.org/en/docs/stream/ngx_stream_upstream_module.html#zone)\
 
-{{< /details >}}
+{{% /details %}}
