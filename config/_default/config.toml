@@ -23,6 +23,23 @@ enableGitInfo = true
   unit = '/nginx-unit/:sections[1:]/:contentbasename'
   waf = '/waf/:sections[1:]/:contentbasename'
 
+[permalinks.section]
+  agent = '/nginx-agent/:sections[1:]/'
+  amplify = '/nginx-amplify/:sections[1:]/'
+  controller = '/nginx-controller/:sections[1:]/'
+  f5ads = '/app-delivery/:sections[1:]/'
+  mesh = '/nginx-service-mesh/:sections[1:]/'
+  modsec-waf = '/nginx-waf/:sections[1:]/'
+  nap-dos = '/nginx-app-protect-dos/:sections[1:]/'
+  nap-waf = '/nginx-app-protect-waf/:sections[1:]/'
+  nginxaas = '/nginxaas/azure/:sections[1:]/'
+  ngf = '/nginx-gateway-fabric/:sections[1:]/'
+  nic = '/nginx-ingress-controller/:sections[1:]/'
+  nim = '/nginx-instance-manager/:sections[1:]/'
+  nms = '/nginx-management-suite/:sections[1:]/'
+  unit = '/nginx-unit/:sections[1:]/'
+  waf = '/waf/:sections[1:]/'
+
 [caches]
   [caches.modules]
     maxAge = -1
