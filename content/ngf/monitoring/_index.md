@@ -1,6 +1,7 @@
 ---
 title: "Monitoring"
 description: "Monitor NGINX Gateway Fabric with dashboards, Prometheus, Grafana, and tracing."
+url: /nginx-gateway-fabric/monitoring/
 weight: 600
 f5-product: F5 NGINX Gateway Fabric
 f5-summary: >

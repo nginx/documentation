@@ -1,6 +1,7 @@
 ---
 title: "Manifests"
 description: "Install or uninstall NGINX Gateway Fabric using Kubernetes manifests."
+url: /nginx-gateway-fabric/install/manifests
 weight: 200
 f5-product: F5 NGINX Gateway Fabric
 f5-summary: >

@@ -1,6 +1,7 @@
 ---
 title: "How-to guides"
 description: "Operational how-to guides for configuring and running NGINX Gateway Fabric."
+url: /nginx-gateway-fabric/how-to/
 weight: 550
 f5-product: F5 NGINX Gateway Fabric
 f5-summary: >

@@ -2,6 +2,7 @@
 title: "GatewayLink"
 description: "Use GatewayLink to configure F5 BIG-IP as the external load balancer for NGINX Gateway Fabric."
 weight: 100
+url: /nginx-gateway-fabric/external-loadbalancers/gatewaylink
 f5-product: F5 NGINX Gateway Fabric
 f5-summary: >
   GatewayLink integrates NGINX Gateway Fabric with F5 BIG-IP Container Ingress Services.

@@ -1,6 +1,7 @@
 ---
 title: "Install"
 description: "Install NGINX Gateway Fabric using Helm, manifests, OpenShift, or NGINX Plus options."
+url: /nginx-gateway-fabric/install/
 weight: 300
 f5-product: F5 NGINX Gateway Fabric
 f5-summary: >
