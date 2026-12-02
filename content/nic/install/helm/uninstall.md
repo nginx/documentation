@@ -49,7 +49,7 @@ Then use _kubectl_ to delete the CRDs:
 kubectl delete -f crds/
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 customresourcedefinition.apiextensions.k8s.io "aplogconfs.appprotect.f5.com" deleted
@@ -66,7 +66,7 @@ customresourcedefinition.apiextensions.k8s.io "virtualserverroutes.k8s.nginx.org
 customresourcedefinition.apiextensions.k8s.io "virtualservers.k8s.nginx.org" deleted
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 {{< call-out class="caution" title="Shared resource versions">}}
 

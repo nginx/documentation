@@ -235,7 +235,7 @@ Default location in FreeBSD environments: `/var/db/nginx-agent/agent-dynamic.con
 
 By default, NGINX Agent rotates logs daily using logrotate with the following configuration:
 
-{{< details summary="Logrotate configuration example" >}}
+{{% details summary="Logrotate configuration example" %}}
 
 ``` yaml
 /var/log/nginx-agent/*.log
@@ -258,7 +258,7 @@ By default, NGINX Agent rotates logs daily using logrotate with the following co
    notifempty
 }
 ```
-{{< /details >}}
+{{% /details %}}
 
 If you need to change the default configuration, update the file at `/etc/logrotate.d/nginx-agent`.
 

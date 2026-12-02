@@ -22,43 +22,43 @@ Before you install NGINX Agent for the first time on your system, you need to se
 
 ### Installing NGINX Agent on RHEL, CentOS, Rocky Linux, AlmaLinux, and Oracle Linux
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 {{< include "/agent/installation/oss/oss-rhel.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on Ubuntu
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 {{< include "/agent/installation/oss/oss-ubuntu.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on Debian
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 {{< include "/agent/installation/oss/oss-debian.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on SLES
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 {{< include "/agent/installation/oss/oss-sles.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on Alpine Linux
 
-{{< details summary="Expand instructions" >}}
+{{% details summary="Expand instructions" %}}
 
 {{< include "/agent/installation/oss/oss-alpine.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 ### Installing NGINX Agent on Amazon Linux 2023
 

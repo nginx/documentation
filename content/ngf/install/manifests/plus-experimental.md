@@ -76,7 +76,7 @@ You can verify the creation of the secrets using `kubectl get`:
 kubectl get -n nginx-gateway secrets
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 NAME                         TYPE                             DATA   AGE
@@ -84,7 +84,7 @@ nginx-plus-registry-secret   kubernetes.io/dockerconfigjson   1      8s
 nplus-license                Opaque                           1      21s
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Install the Gateway API resources
 
@@ -114,7 +114,7 @@ If you want to deploy it in another namespace, you must modify the Manifest file
 kubectl apply -f https://raw.githubusercontent.com/nginx/nginx-gateway-fabric/v{{< version-ngf >}}/deploy/experimental-nginx-plus/deploy.yaml
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 namespace/nginx-gateway configured
@@ -132,7 +132,7 @@ nginxgateway.gateway.nginx.org/nginx-gateway-config created
 nginxproxy.gateway.nginx.org/nginx-gateway-proxy-config created
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Verify the deployment
 

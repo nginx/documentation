@@ -87,7 +87,7 @@ The following section describes common errors you might encounter while adding S
 
 **Resolution:** Assign the [Key Vault Secrets User](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles#key-vault-secrets-user) role to the managed identity associated with your NGINXaaS deployment.
 
-{{< details summary="Create a role assignment using the CLI" >}}
+{{% details summary="Create a role assignment using the CLI" %}}
 
 1. Get the principal ID of the user or system assigned managed identity.
 
@@ -129,7 +129,7 @@ The following section describes common errors you might encounter while adding S
       --scope $key_vault_id
    ```
 
-{{< /details >}}
+{{% /details %}}
 
 #### Error code: `AccessDenied`
 

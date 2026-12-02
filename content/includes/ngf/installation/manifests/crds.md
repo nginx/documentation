@@ -8,7 +8,7 @@ Deploy the NGINX Gateway Fabric CRDs using `kubectl apply`:
 kubectl apply --server-side -f https://raw.githubusercontent.com/nginx/nginx-gateway-fabric/v{{< version-ngf >}}/deploy/crds.yaml
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 customresourcedefinition.apiextensions.k8s.io/authenticationfilters.gateway.nginx.org serverside-applied
@@ -23,4 +23,4 @@ customresourcedefinition.apiextensions.k8s.io/snippetspolicies.gateway.nginx.org
 customresourcedefinition.apiextensions.k8s.io/upstreamsettingspolicies.gateway.nginx.org serverside-applied
 ```
 
-{{< /details >}}
+{{% /details %}}

@@ -166,7 +166,7 @@ resource "azurerm_subnet_network_security_group_association" "secondary_virtual_
 
 You may already have upstreams in the primary region that you wish to reverse proxy using NGINXaaS. For the sake of completion, the following example shows creation of Primary Subnet 2, NICs for the upstreams and the upstreams themselves. The upstream VMs need to be in a subnet separate from the NGINXaaS deployment subnet in the **primary region**.
 
-{{< details summary="Terraform code for creating and configuring upstreams" >}}
+{{% details summary="Terraform code for creating and configuring upstreams" %}}
 
 ```hcl
 resource "azurerm_subnet" "primary_subnet_2" {
@@ -218,7 +218,7 @@ resource "azurerm_linux_virtual_machine" "nginx_upstream_vm" {
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 {{< call-out class="note" >}}
 
@@ -230,7 +230,7 @@ As a best practice, maintain identical upstream resources in your secondary regi
 
 Peer the virtual networks so that the upstream app servers are accessible from either primary or secondary NGINXaaS deployment.
 
-{{< details summary="Terraform code for configuring virtual network peering" >}}
+{{% details summary="Terraform code for configuring virtual network peering" %}}
 
 ```hcl
 resource "azurerm_virtual_network_peering" "primary_vnet_to_secondary_vnet" {
@@ -248,7 +248,7 @@ resource "azurerm_virtual_network_peering" "secondary_vnet_to_primary_vnet" {
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 - **Subnet Peering for Overlapping VNets:**
 If overlapping address spaces are unavoidable, use subnet-level peering to selectively peer only the required subnets.

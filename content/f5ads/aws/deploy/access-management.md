@@ -104,7 +104,7 @@ Be aware of the following propagation delays when making changes:
 
 Create a JSON file named `trust-policy.json` with the following content. Replace `$ORG_ID` with your organization ID, `$DEPLOYMENT_AWS_ACCOUNT_ID` with the F5 ADS AWS Account ID from the **Deployment Data** section of the **Details** tab, and `$DEPLOYMENT_ID` with your deployment ID (Option 3 only):
 
-{{< details summary="Trust policy for Option 1 or 2 (shared role)">}}
+{{% details summary="Trust policy for Option 1 or 2 (shared role)" %}}
 
 ```json
 {
@@ -135,7 +135,7 @@ Create a JSON file named `trust-policy.json` with the following content. Replace
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 {{% details summary="Trust policy for Option 3 (per-deployment role)" %}}
 

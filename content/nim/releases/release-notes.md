@@ -12,11 +12,11 @@ f5-summary: >
 
 The release notes for F5 NGINX Instance Manager highlight the latest features, improvements, and bug fixes in each release.
 
-{{< details summary="Support for F5 WAF for NGINX" >}}
+{{% details summary="Support for F5 WAF for NGINX" %}}
 
 {{< include "nim/tech-specs/nim-app-protect-support.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 
 Using the navigation on the left, select a release to see the full release notes, including new features, improvements, resolved issues, and upgrade notes for that version. For known issues and workarounds, see [Known issues]({{< ref "known-issues.md" >}}).

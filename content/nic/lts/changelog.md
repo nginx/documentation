@@ -16,11 +16,11 @@ Since June 4, 2026, NGINX Ingress Controller follows a new release model: Long-T
 
 **NGINX Ingress Controller Continuous Releases (CR)** are published multiple times during the life of the latest LTS release and include the newest features and performance improvements
 
-{{< details summary="NGINX Ingress Controller LTS compatibility matrix" open=false >}}
+{{% details summary="NGINX Ingress Controller LTS compatibility matrix" open=false %}}
 
 {{< include "/nic/compatibility-tables/nic-lts-k8s.md" >}}
 
-{{< /details >}}
+{{% /details %}}
 
 {{< call-out "note" "Important" >}} Since June 3, 2026, NGINX Ingress Controller transitions to a new release model: Long-Term Support Releases (LTS) and Continuous Releases (CR). {{< /call-out >}}
 

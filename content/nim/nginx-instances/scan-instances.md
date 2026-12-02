@@ -87,7 +87,7 @@ curl -X GET "https://<NIM_FQDN>/api/v1/servers" -H  "accept: application/json" -
 
 The result looks similar to the following:
 
-{{< details summary="Scan JSON response" >}}
+{{% details summary="Scan JSON response" %}}
 
 ```json
 {
@@ -264,7 +264,7 @@ The result looks similar to the following:
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Troubleshooting
 
