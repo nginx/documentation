@@ -94,7 +94,7 @@ Replace the placeholders as follows:
 
 {{% /details %}}
 
-{{< details summary="JSON response" open=true >}}
+{{% details summary="JSON response" open=true %}}
 
 ```json
 {
@@ -110,4 +110,4 @@ Replace the placeholders as follows:
 }
 ```
 
-{{< /details >}}
+{{% /details %}}

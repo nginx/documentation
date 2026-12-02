@@ -103,13 +103,13 @@ Once you have obtained your license JWT, create a Kubernetes secret using `kubec
 kubectl create secret generic nplus-license --from-file=license.jwt
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 secret/nplus-license created
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 Then create another Kubernetes secret to allow interactions with the F5 registry:
 
@@ -120,13 +120,13 @@ kubectl create secret docker-registry regcred \
   --docker-password=none
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 secret/regcred created
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Install the Helm chart
 
@@ -146,7 +146,7 @@ helm install <RELEASE_NAME> oci://ghcr.io/nginx/charts/nginx-ingress \
   --set controller.mgmt.licenseTokenSecretName=nplus-license
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 Pulled: ghcr.io/nginx/charts/nginx-ingress:{{< nic-helm-version >}}
@@ -166,7 +166,7 @@ For release notes for this version please see: https://docs.nginx.com/nginx-ingr
 Installation and upgrade instructions: https://docs.nginx.com/nginx-ingress-controller/installation/installing-nic/installation-with-helm/
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ### From source
 
@@ -176,14 +176,14 @@ To install NGINX Ingress Controller from source, first pull the chart by running
 helm pull oci://ghcr.io/nginx/charts/nginx-ingress --untar --version {{< nic-helm-version >}}
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 Pulled: ghcr.io/nginx/charts/nginx-ingress:{{< nic-helm-version >}}
 Digest: sha256:bb452d593c31b6be39f459f9604882e170227429821bac01e7ddd7da16d91ba1
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 Then use the `cd` command to change your working directory to _nginx-ingress_:
 
@@ -197,7 +197,7 @@ Finally, install the chart with your release name with `helm install`:
 helm install <RELEASE_NAME> . --set controller.image.repository=private-registry.nginx.com/nginx-ic/nginx-plus-ingress --set controller.nginxplus=true
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 NAME: h4-plus-source
@@ -215,7 +215,7 @@ For release notes for this version please see: https://docs.nginx.com/nginx-ingr
 Installation and upgrade instructions: https://docs.nginx.com/nginx-ingress-controller/installation/installing-nic/installation-with-helm/
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Verify the deployment
 
@@ -225,14 +225,14 @@ To verify that NGINX Ingress Controller has been installed correctly, you can re
 kubectl get ingressclasses
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 NAME    CONTROLLER                     PARAMETERS   AGE
 nginx   nginx.org/ingress-controller   <none>       33s
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 ## Custom Resource Definitions
 

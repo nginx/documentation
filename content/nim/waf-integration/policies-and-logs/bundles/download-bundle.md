@@ -62,7 +62,7 @@ curl -X GET "https://<NIM_FQDN>/api/platform/v1/security/policies/{policy_uid}/b
   -H "Authorization: Bearer <ACCESS_TOKEN>" | jq -r '.content' | base64 -d > security-policy-bundle.tgz
 ```
 
-{{< details summary="JSON response" open=true >}}
+{{% details summary="JSON response" open=true %}}
 
 ```json
 {

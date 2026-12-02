@@ -281,7 +281,7 @@ curl -X POST https://<NIM_FQDN>/api/platform/v1/security/policies \
 
 Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX Instance Manager host and `<ACCESS_TOKEN>` with your access token.
 
-{{< details summary="JSON request" open=true >}}
+{{% details summary="JSON request" open=true %}}
 
 ```json
 {
@@ -305,7 +305,7 @@ Replace `<NIM_FQDN>` with the fully qualified domain name (FQDN) of your NGINX I
 }
 ```
 
-{{< /details >}}
+{{% /details %}}
 
 Each `file_references` entry has the following fields:
 

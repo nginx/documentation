@@ -14,7 +14,7 @@ To install API resources from the experimental channel, use `kubectl kustomize`:
 kubectl kustomize "https://github.com/nginx/nginx-gateway-fabric/config/crd/gateway-api/experimental?ref=v{{< version-ngf >}}" | kubectl apply --server-side -f -
 ```
 
-{{< details summary="Example output" >}}
+{{% details summary="Example output" %}}
 
 ```text
 customresourcedefinition.apiextensions.k8s.io/backendtlspolicies.gateway.networking.k8s.io serverside-applied
@@ -30,4 +30,4 @@ customresourcedefinition.apiextensions.k8s.io/xbackendtrafficpolicies.gateway.ne
 customresourcedefinition.apiextensions.k8s.io/xlistenersets.gateway.networking.x-k8s.io serverside-applied
 ```
 
-{{< /details >}}
+{{% /details %}}
