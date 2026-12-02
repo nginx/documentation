@@ -35,4 +35,4 @@ Before sharing this pull request, I completed the following checklist:
 When you review this PR, select from these options:
 - **Comment**: Suggest changes, but don't block the PR.
 - **Approve**: You're OK with merging once all the suggestions have been addressed You can still suggest minor changes that must be applied before merge.
-- **Request changes**: You want to block the PR. Authors won't be able to merge until you update your review to **Comment** or **Approve**.
+- **Request changes**: You want to block the PR. Authors won't be able to merge until you update your review to **Comment** or **Approve**. You will make sure to re-review the PR once your concerns have been addressed.
