@@ -1,14 +1,14 @@
 ---
 title: F5 DoS for NGINX 4.14
-description: "Release notes for F5 DoS for NGINX 4.14, which adds support for NGINX Plus PLS.37.3.1.1 CR and includes bug fixes."
-f5-keywords: "F5 DoS for NGINX, release notes, 4.14, NGINX Plus PLS.37.3.1.1 CR"
+description: "Release notes for F5 DoS for NGINX 4.14, which adds support for NGINX Plus PLS.37.3.2.1 CR and includes bug fixes."
+f5-keywords: "F5 DoS for NGINX, release notes, 4.14, NGINX Plus PLS.37.3.2.1 CR"
 toc: true
 weight: 2
 f5-content-type: reference
 f5-product: F5 DoS for NGINX
 f5-summary: >
   Review what changed in F5 DoS for NGINX 4.14 and check whether your platform and NGINX Plus version are supported.
-  Version 4.14 adds support for NGINX Plus PLS.37.3.1.1 CR and includes bug fixes.
+  Version 4.14 adds support for NGINX Plus PLS.37.3.2.1 CR and includes bug fixes.
 ---
 
 F5 DoS for NGINX provides behavioral protection against denial-of-service (DoS) attacks for your web applications.
@@ -19,7 +19,7 @@ November 18, 2026
 
 ### New features
 
-- NGINX Plus PLS.37.3.1.1 CR support
+- NGINX Plus PLS.37.3.2.1 CR support
 
 ### Resolved issues
 
