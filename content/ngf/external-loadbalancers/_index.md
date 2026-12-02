@@ -2,7 +2,6 @@
 title: "External load balancers"
 description: "Use an external load balancer, such as F5 BIG-IP, in front of NGINX Gateway Fabric."
 weight: 520
-url: /nginx-gateway-fabric/external-loadbalancers
 f5-product: F5 NGINX Gateway Fabric
 f5-summary: >
   Place an external load balancer in front of NGINX Gateway Fabric Gateways.
