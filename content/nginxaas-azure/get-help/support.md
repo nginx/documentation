@@ -52,3 +52,23 @@ To provide or update the preferred support contact email:
 3. Select the **Edit** button next to the **Support Contact Email** field.
 
 4. Provide a new email address in the field and select **Submit**.
+
+## How to self-audit patch version
+
+If you need to know the patch version of NGINX Plus that your deployment is using and when the deployment was upgraded, follow the steps outlined below.
+
+1. In the Azure Portal, navigate to **Metrics** under **Monitoring** in the sidebar for your deployment.
+
+1. Click on **Add metric**.
+
+1. Pick a metric, we recommend **Active Connections**.
+
+1. Click **Apply splitting** and then select **Build** in the **Values** field.
+
+1. Pick the timeframe you are interested in.
+
+A color-coded line graph shows which NGINX Plus version was running over time. You can zoom in to see more precisely when version changes occurred.
+
+Below is an example of a deployment that was upgraded multiple times in a 7-day period.
+
+{{< img src="nginxaas-azure/self-audit.png" alt="Screenshot of the Azure portal showing NGINX patch versions" >}}
