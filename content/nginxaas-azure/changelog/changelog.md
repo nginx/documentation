@@ -13,6 +13,12 @@ To see a list of currently active issues, visit the [Known issues]({{< ref "/ngi
 
 To review older entries, visit the [Changelog archive]({{< ref "/nginxaas-azure/changelog/archive" >}}) section.
 
+  {{< call-out class="important" >}}
+
+  Patch versions of NGINX Plus are not listed in this changelog.  Your deployment will automatically update to the latest patch version as new versions become available. To see which version your deployment is using, view the deployment **Overview** page on the Azure portal. If you would like to see the history of the NGINX Plus version your deployment was running, visit the [Support]({{< ref "/nginxaas-azure/get-help/support.md#how-to-self-audit-patch-levels" >}}) page.
+  {{< /call-out >}}
+
+
 ## August 17, 2026
 
 - {{% icon-feature %}} **NGINXaaS is now running NGINX Plus PLS.37.0 LTS in the Stable Upgrade Channel**
@@ -25,13 +31,6 @@ To review older entries, visit the [Changelog archive]({{< ref "/nginxaas-azure/
   Upstream response time histogram metrics are now available in Azure Monitor. For more information, see the [Metrics catalog]({{< ref "/nginxaas-azure/monitoring/metrics-catalog.md" >}}). However, the [ACME protocol support](https://nginx.org/en/docs/http/ngx_http_acme_module.html) feature is not supported in NGINXaaS due to the use of active-active deployments.
 
  For a complete list of allowed directives, see the [Configuration Directives List]({{< ref "/nginxaas-azure/getting-started/nginx-configuration/overview.md#configuration-directives-list" >}}).
-
-  {{< call-out class="important" >}}
-
-  Patch versions of NGINX Plus are not listed in this changelog.  Your deployment will automatically update to the latest patch version as new versions become available. To see which version your deployment is using, view the deployment **Overview** page on the Azure portal.
-
-  {{< /call-out >}}
-
 
 ## July 29, 2026
   NGINX Plus 37.0.4 is now available on the **Preview** [upgrade channel]({{< ref "/nginxaas-azure/quickstart/upgrade-channels" >}}) and will be promoted to the **Stable** upgrade channel starting the week of August 17, 2026.
