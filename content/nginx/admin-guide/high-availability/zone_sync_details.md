@@ -73,6 +73,10 @@ The functional modules control whether the record lifetime is extended upon acce
 
 The data becomes consistent `eventually`: there is always a time span when an updated value varies between the cluster nodes. The span can be reduced (but not eliminated) by tuning the [zone synchronization interval](https://nginx.org/en/docs/stream/ngx_stream_zone_sync_module.html#zone_sync_interval). In terms of the [CAP theorem](https://en.wikipedia.org/wiki/CAP_theorem), the zone sync cluster can be categorized as an AP system.
 
+{{< call-out class="note" title="Note" >}}
+Because zone synchronization ([`zone_sync`](https://nginx.org/en/docs/stream/ngx_stream_zone_sync_module.html#zone_sync)) is asynchronous and eventually consistent, combining it with rate limiting ([`limit_req`](https://nginx.org/en/docs/http/ngx_http_limit_req_module.html#limit_req)) allows concurrent requests reaching different cluster nodes to temporarily exceed the configured cluster-wide rate limit during the [`zone_sync_interval`](https://nginx.org/en/docs/stream/ngx_stream_zone_sync_module.html#zone_sync_interval) propagation window before state updates synchronize across peers.
+{{< /call-out >}}
+
 Consistency is ensured by the fact that each node eventually receives all events that have happened in the cluster ordered by timestamp, processes them using a common algorithm, and arrives at the same state as other nodes.
 
 Obviously, the algorithm depends on proper temporal synchronization of all cluster nodes, so it is important to setup NTP or similar technology on all nodes.
