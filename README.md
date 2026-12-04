@@ -6,6 +6,10 @@
 
 # NGINX documentation
 
+> [!IMPORTANT]
+> The content in this repository and the production pages at [docs.nginx.com](https://docs.nginx.com) have moved to [docs.f5.com](https://docs.f5.com). 
+> Changes to this repository are no longer are published to docs.nginx.com, nor is this content synced to docs.f5.com.
+
 This repository contains the user documentation for NGINX's products, as well as the requirements to build and publish the documentation website.
 
 Documentation is written in [Markdown](https://daringfireball.net/projects/markdown/basics), then transformed into HTML using the [Hugo](https://gohugo.io/) static site generator.
