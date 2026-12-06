@@ -1,10 +1,16 @@
 ---
 title: "Changelog"
+description: >
+  Review F5 WAF for NGINX releases in 2026, including new features and resolved issues.
+  Use this changelog to identify changes before you upgrade.
 url: /waf/changelog/
+canonical: /waf/changelog/
 weight: 600
 f5-landing-page: true
 f5-content-type: reference
 f5-product: F5 WAF for NGINX
+f5-keywords: "F5 WAF for NGINX, changelog, release notes, 2026, 5.16.4, 5.14.6, resolved issues"
+f5-personas: [devops, netops, secops, support]
 cascade:
   nollms: true
 ---
@@ -12,6 +18,21 @@ cascade:
 This changelog lists all of the information for F5 WAF for NGINX releases in 2026.
 
 For older releases, check the changelogs for previous years: [2025]({{< ref "/waf/changelog/2025.md" >}}), [2024]({{< ref "/waf/changelog/2024.md" >}}), [2023]({{< ref "/waf/changelog/2023.md" >}}).
+
+## F5 WAF for NGINX 5.16.4
+
+Release date: _December 9, 2026_.
+
+### Important notes
+
+- This is a patch release, not a full feature release.
+- This release uses F5 NGINX Plus R37.3 and NGINX Open Source 1.31.11.
+
+### Resolved issues
+
+- Fixed an issue where the enforcer stopped unexpectedly.
+  The issue occurred with bot defense, JSON security logs, and large browser version numbers.
+- Updated NGINX Open Source to version 1.31.11.
 
 ## F5 WAF for NGINX 5.16.3
 
@@ -109,6 +130,21 @@ Released _September 2nd, 2026_.
 | RHEL 10 and Rocky Linux 10     | _app-protect-module-oss-1.31.4+5.715.0-1.el10.ngx.x86_64.rpm_          | _app-protect-module-plus-37.1+5.715.0-1.el10.ngx.x86_64.rpm_        | _app-protect-37.1+5.715.0-1.el10.ngx.x86_64.rpm_         |
 
 {{< /table >}}
+
+## F5 WAF for NGINX 5.14.6
+
+Release date: _December 9, 2026_.
+
+### Important notes
+
+- This is a patch release, not a full feature release.
+- This release uses NGINX Plus R37.0 and NGINX Open Source 1.31.11.
+
+### Resolved issues
+
+- Fixed an issue where the enforcer stopped unexpectedly.
+  The issue occurred with bot defense, JSON security logs, and large browser version numbers.
+- Updated NGINX Open Source to version 1.31.11.
 
 ## F5 WAF for NGINX 5.14.5
 
