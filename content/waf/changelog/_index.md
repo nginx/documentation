@@ -32,7 +32,6 @@ Release date: _December 9, 2026_.
 
 - Fixed an issue where the enforcer stopped unexpectedly.
   The issue occurred with bot defense, JSON security logs, and large browser version numbers.
-- Updated NGINX Open Source to version 1.31.11.
 
 ## F5 WAF for NGINX 5.16.3
 
@@ -144,7 +143,6 @@ Release date: _December 9, 2026_.
 
 - Fixed an issue where the enforcer stopped unexpectedly.
   The issue occurred with bot defense, JSON security logs, and large browser version numbers.
-- Updated NGINX Open Source to version 1.31.11.
 
 ## F5 WAF for NGINX 5.14.5
 
