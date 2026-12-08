@@ -169,7 +169,7 @@ Add a `grpc-profiles` section to your policy JSON. For each `.proto` file, add a
 | `idlFiles[].primaryIdlFileName` | Yes, for a `.tgz` bundle | The entry-point `.proto` file inside the bundle, as a relative path as it appears in the bundle, for example `grpc_files/payment_service.proto`. |
 | `idlFiles[].importUrl` | Required for non-primary files that other files import. Not needed with a `.tgz` bundle | The directory portion of the path used in `import` statements. See [Set importUrl](#set-importurl). |
 
-The following example defines a profile with one primary file and four imported files:
+The following example defines a profile with one primary file and two imported files:
 ```json
 {
   "policy": {
@@ -236,6 +236,18 @@ When you upload a `.tgz` bundle, reference the bundle in a single `idlFiles` ent
   }
 }
 ```
+In the above example, we see that payment_bundle.tgz is expected tobe present at '/grpc_files' location of the uploaded bundle. So, make sure upload-bundle has structure as follows
+
+ ```shell
+   tar -tvf uploaded-bundle.tar.gz
+
+   #Must yield 
+   # grpc_files/
+   # grpc_files/payment_bundle.tgz
+   ```
+
+  The entries should look like as shown above with no other additional extra files.
+
 
 ## Create the policy with the files
 
