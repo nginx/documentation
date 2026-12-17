@@ -59,6 +59,8 @@ The Security Event detail panel surfaces every field stored on the event:
 - **Threat campaigns** — any threat campaigns matched by the event.
 - **Policy and outcome** — the F5 WAF for NGINX policy that produced the event, the request status (`blocked`, `alerted`, or `passed`), and the outcome reason.
 
+With [gRPC traffic observability]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/grpc-traffic-observability.md" >}}) on, a gRPC event shows **gRPC Service** and **gRPC Method** instead of the method and URI fields.
+
 ---
 
 ## Where to find a Support ID
@@ -97,5 +99,6 @@ For more on querying events through the API, see [Query security events through 
 For more information, see:
 
 - [Security dashboard reference]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/dashboard-metrics-reference.md" >}})
+- [gRPC traffic observability]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/grpc-traffic-observability.md" >}})
 - [Query security events through the API]({{< ref "/nginx-one-console/api/query-events-api.md" >}})
 - [Set up security monitoring]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/set-up-security-monitoring.md" >}})

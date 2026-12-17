@@ -52,11 +52,14 @@ Applies one or more filter expressions to every widget on every tab. The dashboa
 | **Config Sync Group** | Scope events to instances belonging to a specific Config Sync Group. |
 | **Country** | Two-letter country code derived from the client IP. |
 | **Destination Hostname** | The HTTP `Host` header sent by the client. Use this to scope by the application being attacked. |
+| **gRPC Method** | The gRPC method name targeted by a request, for example `GetProduct`. Available with [gRPC traffic observability]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/grpc-traffic-observability.md" >}}). |
+| **gRPC Service** | The gRPC service name targeted by a request, for example `catalog.ProductService`. Available with gRPC traffic observability. |
 | **Hostname** | The NGINX instance hostname (the data plane host). Use this to scope by the data plane producing the events. |
 | **Instance** | Scope events to a specific NGINX instance by object identity rather than hostname. |
 | **IP Address** | The originating client IP. |
 | **Outcome Reason** | The reason F5 WAF for NGINX produced its decision, such as a matched violation or a blocking rule. |
 | **Policy** | The F5 WAF for NGINX policy that produced the event. |
+| **Protocol** | The request protocol: `HTTP` or `gRPC`. Available with [gRPC traffic observability]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/grpc-traffic-observability.md" >}}). |
 | **Request Method** | The HTTP request method (`GET`, `POST`, and so on). |
 | **Response Code** | The HTTP response code returned for the request. |
 | **Signature Accuracy** | The accuracy level of a triggered signature: `low`, `medium`, or `high`. |
@@ -89,7 +92,7 @@ Each widget on the Main tab has a tooltip describing what it displays. The table
 |:--- |:--- |
 | **All Web Attacks** | Total count of security events for the selected window and filters. |
 | **Threat Intelligence** | Unique counts of threat campaigns and signatures observed in the window. |
-| **Attack Requests Over Time** | Stacked time series of `blocked` and `alerted` events. Bucket size depends on the selected window. |
+| **Attack Requests Over Time** | Stacked time series of `blocked` and `alerted` events. Bucket size depends on the selected window. With [gRPC traffic observability]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/grpc-traffic-observability.md" >}}) on and gRPC event data present, the chart also plots **gRPC Blocked** and **gRPC Alerted** series. |
 | **Top Attack Geolocations** | Highest-volume client countries in the window. |
 | **Top WAF Policies** | Each row shows hits, distinct URIs, IPs, and violations for the policy. |
 | **Top Attack IP Addresses** | Each row shows hits, distinct URIs, violations, and policies for the client IP. |
@@ -97,6 +100,8 @@ Each widget on the Main tab has a tooltip describing what it displays. The table
 | **Top Signatures** | Each row shows hits, distinct URIs, IPs, violations, and policies for the signature. |
 | **Top Subviolations** | Each row shows hits, distinct IPs, URIs, and policies for the sub-violation. |
 | **Top Attack URIs** | Each row shows hits, distinct IPs, violations, and policies for the URI. |
+| **Top Attack gRPC Services** | Each row shows hits, distinct IPs, violations, and policies for the gRPC service. Appears only when [gRPC traffic observability]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/grpc-traffic-observability.md" >}}) is on and gRPC event data is present. |
+| **Top Attack gRPC Methods** | Each row shows hits, distinct IPs, violations, and policies for the gRPC method. Appears only when gRPC traffic observability is on and gRPC event data is present. |
 | **Request Methods** | Donut chart showing the share of events for each HTTP method observed in the window. |
 | **Response Codes** | Donut chart showing the share of events for each response code observed in the window. |
 
@@ -145,6 +150,8 @@ The Event Logs tab lists individual security events matching the global filters 
 
 To list events with the same columns through the analytics API, see [Query security events through the API]({{< ref "/nginx-one-console/api/query-events-api.md" >}}).
 
+{{< call-out class="note" >}}With [gRPC traffic observability]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/grpc-traffic-observability.md" >}}) on, the **Security Events** table splits into two tables. **HTTP Security Events** keeps the columns above. **gRPC Security Events** replaces the URI column with gRPC Service and gRPC Method. See [gRPC traffic observability]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/grpc-traffic-observability.md" >}}) for the full column list and behavior.{{< /call-out >}}
+
 ### Pagination
 
 The table is paginated. Use the controls in the bottom-right of the table to:
@@ -162,6 +169,7 @@ Selecting a row opens the event detail panel. The panel surfaces every field sto
 - **Request context** — method, URL, host, client IP, X-Forwarded-For chain, country, response code, and request status.
 - **Raw matched request** — the captured request payload, when available.
 
+With [gRPC traffic observability]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/grpc-traffic-observability.md" >}}) on, a gRPC event shows **gRPC Service** and **gRPC Method** instead of the response code, method, and URI fields.
 
 ---
 
@@ -171,5 +179,6 @@ For more information, see:
 
 - [Security monitoring overview]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/security-monitoring-overview.md" >}})
 - [Set up security monitoring]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/set-up-security-monitoring.md" >}})
+- [gRPC traffic observability]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/grpc-traffic-observability.md" >}})
 - [Find a security event by Support ID]({{< ref "/nginx-one-console/waf-integration/waf-security-dashboard/find-event-by-support-id.md" >}})
 - [Query security events through the API]({{< ref "/nginx-one-console/api/query-events-api.md" >}})
